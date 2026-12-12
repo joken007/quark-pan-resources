@@ -1,21 +1,213 @@
-<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>免费大模型API渠道清单｜GPT-6.2 Astra免费、DeepSeek免费额度、Qwen4免费、MiniMax M4限免临期提醒</title>
 <meta name="description" content="每天更新的免费大模型API渠道清单：GPT-6.2 Astra免费通道、DeepSeek每天100M免费额度、Qwen4-35B免费延期、SenseNova免费公测、TRAE MiniMax M4限免，含额度、门槛、截止倒计时与一键复制配置。">
-<style>body{font-family:system-ui,sans-serif;background:#f2faf5;color:#123;margin:0;padding:16px}h1{color:#0a7a3d;font-size:22px}.card{background:#fff;border:1px solid #cfe8d8;border-radius:12px;padding:14px;margin:10px 0}.red{border-color:#e33;background:#fff5f5}.tag{display:inline-block;background:#e6f6ec;color:#0a7a3d;border-radius:6px;padding:2px 8px;font-size:12px;margin-right:6px}.dead{opacity:.55}button{background:#0a7a3d;color:#fff;border:0;border-radius:8px;padding:8px 14px;margin:6px 6px 0 0}input,select{padding:10px;border-radius:8px;border:1px solid #bbb;width:100%;box-sizing:border-box;margin:6px 0}a{color:#0a7a3d}</style></head>
-<body><h1>免费大模型 API 渠道清单</h1><p>每天核实更新 · 今日新增置顶 · 3天内临期标红</p>
-<p>QQ群「夸克网盘资源分享群」1131762267 每天20条资源 · 公众号「默里思安」后台回复「资源」获取全部索引</p>
-<input id="q" placeholder="搜索模型/渠道，如 DeepSeek、Qwen、GPT">
-<select id="f"><option value="">全部类型</option><option>API</option><option>客户端</option></select>
-<div id="list">加载中…</div>
+<style>
+:root{
+  --bg:#f5f5f7; --surface:#ffffff; --text:#1d1d1f; --muted:#6e6e73;
+  --hairline:rgba(0,0,0,.08); --accent:#0066cc; --accent-fill:#0071e3;
+  --red:#d70015; --nav-bg:rgba(251,251,253,.8);
+  --shadow:0 4px 24px rgba(0,0,0,.06);
+  --text-heading:21px; --text-body:17px; --text-sm:14px;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#000000; --surface:#1c1c1e; --text:#f5f5f7; --muted:#98989f;
+    --hairline:rgba(255,255,255,.12); --accent:#2997ff; --accent-fill:#0071e3;
+    --red:#ff453a; --nav-bg:rgba(22,22,23,.8);
+    --shadow:0 4px 24px rgba(0,0,0,.4);
+  }
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue","PingFang SC","Microsoft YaHei",sans-serif;
+  background:var(--bg); color:var(--text);
+  font-size:var(--text-body); line-height:1.47;
+  font-variant-numeric:tabular-nums;
+  -webkit-font-smoothing:antialiased;
+}
+nav{
+  position:sticky; top:0; z-index:10;
+  background:var(--nav-bg);
+  -webkit-backdrop-filter:saturate(180%) blur(20px);
+  backdrop-filter:saturate(180%) blur(20px);
+  border-bottom:1px solid var(--hairline);
+}
+.nav-inner{
+  max-width:980px; margin:0 auto; padding:0 22px; height:48px;
+  display:flex; align-items:center; justify-content:space-between;
+  font-size:var(--text-sm);
+}
+.brand{font-weight:600; letter-spacing:-.01em}
+.nav-inner a{color:var(--muted); text-decoration:none; transition:color 160ms cubic-bezier(.22,1,.36,1)}
+.nav-inner a:hover{color:var(--text)}
+main{max-width:980px; margin:0 auto; padding:0 22px 96px}
+header{padding:72px 0 40px; text-align:center}
+h1{
+  font-size:clamp(40px,6vw,56px); font-weight:700;
+  letter-spacing:-.025em; line-height:1.08;
+}
+.sub{margin-top:14px; color:var(--muted); font-size:var(--text-heading); letter-spacing:-.01em}
+.controls{
+  display:flex; flex-direction:column; align-items:center; gap:16px;
+  padding:8px 0 48px;
+}
+.search{
+  width:100%; max-width:520px; height:44px; padding:0 20px;
+  border:none; border-radius:980px; background:var(--surface);
+  box-shadow:var(--shadow); color:var(--text);
+  font:inherit; font-size:var(--text-body); text-align:center; outline:none;
+  transition:box-shadow 180ms cubic-bezier(.22,1,.36,1);
+}
+.search::placeholder{color:var(--muted)}
+.search:focus{box-shadow:0 0 0 4px rgba(0,113,227,.25)}
+.segmented{
+  display:inline-flex; padding:2px; border-radius:980px;
+  background:rgba(120,120,128,.16);
+}
+.segmented button{
+  border:none; background:transparent; color:var(--text);
+  font:inherit; font-size:var(--text-sm); padding:6px 22px;
+  border-radius:980px; cursor:pointer;
+  transition:background 160ms cubic-bezier(.22,1,.36,1),box-shadow 160ms cubic-bezier(.22,1,.36,1);
+}
+.segmented button[aria-pressed="true"]{
+  background:var(--surface); font-weight:600;
+  box-shadow:0 2px 8px rgba(0,0,0,.12);
+}
+#list{display:flex; flex-direction:column; gap:20px}
+.card{
+  background:var(--surface); border-radius:18px; box-shadow:var(--shadow);
+  padding:32px;
+}
+.card h2{
+  font-size:var(--text-heading); font-weight:600;
+  letter-spacing:-.015em; line-height:1.25;
+}
+.meta{margin-top:6px; color:var(--muted); font-size:var(--text-sm)}
+.dot{
+  display:inline-block; width:7px; height:7px; border-radius:50%;
+  background:var(--red); margin-right:7px; vertical-align:1px;
+}
+.soon{color:var(--red); font-weight:600}
+.rows{margin-top:20px; border-top:1px solid var(--hairline)}
+.row{
+  display:flex; gap:24px; padding:12px 0;
+  border-bottom:1px solid var(--hairline);
+  font-size:var(--text-sm);
+}
+.row dt{flex:0 0 44px; color:var(--muted)}
+.row dd{flex:1}
+.actions{margin-top:24px; display:flex; align-items:center; gap:24px; flex-wrap:wrap}
+.copy{
+  border:none; background:var(--accent-fill); color:#fff;
+  font:inherit; font-size:var(--text-sm); font-weight:500;
+  padding:9px 22px; border-radius:980px; cursor:pointer;
+  transition:background 160ms cubic-bezier(.22,1,.36,1),transform 160ms cubic-bezier(.22,1,.36,1);
+}
+.copy:hover{background:#0077ed}
+.copy:active{transform:scale(.97)}
+.site{color:var(--accent); text-decoration:none; font-size:var(--text-sm)}
+.site:hover{text-decoration:underline}
+.dead{opacity:.45}
+.empty{text-align:center; color:var(--muted); padding:64px 0}
+footer{
+  margin-top:72px; padding-top:28px; border-top:1px solid var(--hairline);
+  color:var(--muted); font-size:var(--text-sm); text-align:center; line-height:1.8;
+}
+footer a{color:var(--accent); text-decoration:none}
+footer a:hover{text-decoration:underline}
+@media (max-width:640px){
+  header{padding:48px 0 32px}
+  .card{padding:24px 22px; border-radius:16px}
+  .row{gap:16px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important}
+}
+</style>
+</head>
+<body>
+<nav><div class="nav-inner">
+  <span class="brand">免费大模型</span>
+  <a href="../">全部资源索引</a>
+</div></nav>
+<main>
+  <header>
+    <h1>免费大模型<br>API 渠道清单</h1>
+    <p class="sub">每天核实更新。今日新增置顶，临期一眼可见。</p>
+  </header>
+  <div class="controls">
+    <input class="search" id="q" type="search" placeholder="搜索模型或渠道" aria-label="搜索模型或渠道">
+    <div class="segmented" role="group" aria-label="类型筛选">
+      <button type="button" data-f="" aria-pressed="true">全部</button>
+      <button type="button" data-f="API" aria-pressed="false">API</button>
+      <button type="button" data-f="客户端" aria-pressed="false">客户端</button>
+    </div>
+  </div>
+  <div id="list"><p class="empty">加载中</p></div>
+  <footer>
+    <p>QQ群「夸克网盘资源分享群」1131762267，每天 20 条免费资料</p>
+    <p>公众号「默里思安」后台回复「资源」，获取全部资源索引</p>
+  </footer>
+</main>
 <script>
-let D=[];const today=new Date();today.setHours(0,0,0,0);
+let D=[],filter='';
+const today=new Date();today.setHours(0,0,0,0);
+const todayStr=new Date().toISOString().slice(0,10);
 function days(d){if(!d)return null;return Math.round((new Date(d)-today)/864e5)}
 function cfg(c){return `base_url: ${c.base_url||'以官网控制台为准'}\nmodel: ${c.model_id||c.model}\n# Claude Code / OpenCode / Cline 配置中填入以上两项，API Key 在官网创建`}
-function render(){const q=document.getElementById('q').value.toLowerCase(),f=document.getElementById('f').value;
-let items=D.filter(c=>(!f||c.type===f)&&(!q||(c.name+c.model).toLowerCase().includes(q)));
-items.sort((a,b)=>{const da=days(a.deadline),db=days(b.deadline);const ea=da!==null&&da<0,eb=db!==null&&db<0;if(ea!==eb)return ea?1:-1;const ta=a.updated===new Date().toISOString().slice(0,10),tb=b.updated===new Date().toISOString().slice(0,10);if(ta!==tb)return ta?-1:1;return (da??999)-(db??999)});
-document.getElementById('list').innerHTML=items.map(c=>{const d=days(c.deadline);const exp=d!==null&&d<0,soon=d!==null&&d>=0&&d<=3;
-return `<div class="card ${soon?'red':''} ${exp?'dead':''}"><h3>${c.name}</h3><span class="tag">${c.verified}</span><span class="tag">${c.type}</span>${d!==null?`<span class="tag">${exp?'已失效':d===0?'今天截止':'还剩'+d+'天'}</span>`:''}<p>模型：${c.model}<br>额度：${c.quota}<br>门槛：${c.threshold}</p>${c.url?`<a href="${c.url}" target="_blank" rel="noopener">官网</a>`:''}<button onclick="navigator.clipboard.writeText(${JSON.stringify('')}+this.dataset.c);this.textContent='已复制'" data-c="${cfg(c).replace(/"/g,'&quot;')}">一键复制配置</button></div>`}).join('')||'无匹配渠道'}
+function esc(s){return String(s??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]))}
+function render(){
+  const q=document.getElementById('q').value.trim().toLowerCase();
+  let items=D.filter(c=>(!filter||c.type===filter)&&(!q||(c.name+c.model).toLowerCase().includes(q)));
+  items.sort((a,b)=>{
+    const da=days(a.deadline),db=days(b.deadline);
+    const ea=da!==null&&da<0,eb=db!==null&&db<0;
+    if(ea!==eb)return ea?1:-1;
+    const ta=a.updated===todayStr,tb=b.updated===todayStr;
+    if(ta!==tb)return ta?-1:1;
+    return (da??9999)-(db??9999);
+  });
+  document.getElementById('list').innerHTML=items.map(c=>{
+    const d=days(c.deadline);
+    const exp=d!==null&&d<0, soon=d!==null&&d>=0&&d<=3;
+    const when=exp?'已失效':d===null?'长期有效':d===0?'今天截止':'还剩 '+d+' 天';
+    const meta=[esc(c.verified),esc(c.type),
+      soon?`<span class="soon"><span class="dot"></span>${when}</span>`:when
+    ].join(' · ');
+    return `<article class="card${exp?' dead':''}">
+      <h2>${esc(c.name)}</h2>
+      <p class="meta">${meta}</p>
+      <dl class="rows">
+        <div class="row"><dt>模型</dt><dd>${esc(c.model)}</dd></div>
+        <div class="row"><dt>额度</dt><dd>${esc(c.quota)}</dd></div>
+        <div class="row"><dt>门槛</dt><dd>${esc(c.threshold)}</dd></div>
+      </dl>
+      <div class="actions">
+        <button class="copy" type="button" data-c="${esc(cfg(c))}">复制配置</button>
+        ${c.url?`<a class="site" href="${esc(c.url)}" target="_blank" rel="noopener">前往官网 &rsaquo;</a>`:''}
+      </div>
+    </article>`;
+  }).join('')||'<p class="empty">没有匹配的渠道</p>';
+  document.querySelectorAll('.copy').forEach(b=>b.onclick=()=>{
+    navigator.clipboard.writeText(b.dataset.c).then(()=>{
+      b.textContent='已复制';
+      setTimeout(()=>b.textContent='复制配置',1600);
+    });
+  });
+}
 fetch('channels.json').then(r=>r.json()).then(d=>{D=d.channels;render()});
-document.getElementById('q').oninput=render;document.getElementById('f').onchange=render;
-</script></body></html>
+document.getElementById('q').addEventListener('input',render);
+document.querySelectorAll('.segmented button').forEach(b=>b.onclick=()=>{
+  filter=b.dataset.f;
+  document.querySelectorAll('.segmented button').forEach(x=>x.setAttribute('aria-pressed',x===b?'true':'false'));
+  render();
+});
+</script>
+</body>
+</html>
