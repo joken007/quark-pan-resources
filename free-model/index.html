@@ -1,0 +1,21 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>免费大模型API渠道清单｜GPT-6.2 Astra免费、DeepSeek免费额度、Qwen4免费、MiniMax M4限免临期提醒</title>
+<meta name="description" content="每天更新的免费大模型API渠道清单：GPT-6.2 Astra免费通道、DeepSeek每天100M免费额度、Qwen4-35B免费延期、SenseNova免费公测、TRAE MiniMax M4限免，含额度、门槛、截止倒计时与一键复制配置。">
+<style>body{font-family:system-ui,sans-serif;background:#f2faf5;color:#123;margin:0;padding:16px}h1{color:#0a7a3d;font-size:22px}.card{background:#fff;border:1px solid #cfe8d8;border-radius:12px;padding:14px;margin:10px 0}.red{border-color:#e33;background:#fff5f5}.tag{display:inline-block;background:#e6f6ec;color:#0a7a3d;border-radius:6px;padding:2px 8px;font-size:12px;margin-right:6px}.dead{opacity:.55}button{background:#0a7a3d;color:#fff;border:0;border-radius:8px;padding:8px 14px;margin:6px 6px 0 0}input,select{padding:10px;border-radius:8px;border:1px solid #bbb;width:100%;box-sizing:border-box;margin:6px 0}a{color:#0a7a3d}</style></head>
+<body><h1>免费大模型 API 渠道清单</h1><p>每天核实更新 · 今日新增置顶 · 3天内临期标红</p>
+<p>QQ群「夸克网盘资源分享群」1131762267 每天20条资源 · 公众号「默里思安」后台回复「资源」获取全部索引</p>
+<input id="q" placeholder="搜索模型/渠道，如 DeepSeek、Qwen、GPT">
+<select id="f"><option value="">全部类型</option><option>API</option><option>客户端</option></select>
+<div id="list">加载中…</div>
+<script>
+let D=[];const today=new Date();today.setHours(0,0,0,0);
+function days(d){if(!d)return null;return Math.round((new Date(d)-today)/864e5)}
+function cfg(c){return `base_url: ${c.base_url||'以官网控制台为准'}\nmodel: ${c.model_id||c.model}\n# Claude Code / OpenCode / Cline 配置中填入以上两项，API Key 在官网创建`}
+function render(){const q=document.getElementById('q').value.toLowerCase(),f=document.getElementById('f').value;
+let items=D.filter(c=>(!f||c.type===f)&&(!q||(c.name+c.model).toLowerCase().includes(q)));
+items.sort((a,b)=>{const da=days(a.deadline),db=days(b.deadline);const ea=da!==null&&da<0,eb=db!==null&&db<0;if(ea!==eb)return ea?1:-1;const ta=a.updated===new Date().toISOString().slice(0,10),tb=b.updated===new Date().toISOString().slice(0,10);if(ta!==tb)return ta?-1:1;return (da??999)-(db??999)});
+document.getElementById('list').innerHTML=items.map(c=>{const d=days(c.deadline);const exp=d!==null&&d<0,soon=d!==null&&d>=0&&d<=3;
+return `<div class="card ${soon?'red':''} ${exp?'dead':''}"><h3>${c.name}</h3><span class="tag">${c.verified}</span><span class="tag">${c.type}</span>${d!==null?`<span class="tag">${exp?'已失效':d===0?'今天截止':'还剩'+d+'天'}</span>`:''}<p>模型：${c.model}<br>额度：${c.quota}<br>门槛：${c.threshold}</p>${c.url?`<a href="${c.url}" target="_blank" rel="noopener">官网</a>`:''}<button onclick="navigator.clipboard.writeText(${JSON.stringify('')}+this.dataset.c);this.textContent='已复制'" data-c="${cfg(c).replace(/"/g,'&quot;')}">一键复制配置</button></div>`}).join('')||'无匹配渠道'}
+fetch('channels.json').then(r=>r.json()).then(d=>{D=d.channels;render()});
+document.getElementById('q').oninput=render;document.getElementById('f').onchange=render;
+</script></body></html>
