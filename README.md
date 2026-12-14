@@ -1,3 +1,17 @@
+# quark-pan-resources
+
+An actively maintained, open-source static index site for free learning resources (exam prep, primary/secondary school, skills, reading, AI tools), built with plain HTML/JS and hosted on GitHub Pages: https://joken007.github.io/quark-pan-resources/
+
+- `index.html` / `gb.js` — the site code (search, category browsing, guestbook)
+- `data.json` — the curated index data, updated daily by the maintainer; every entry is verified to be reachable before it is listed
+- `free-model/` — a companion page tracking free LLM API channels
+
+Maintained daily since 2026-09. Issues and pull requests for dead links or miscategorized entries are welcome — see CONTRIBUTING.md.
+
+> Note: the index links to third-party resources; rights to those resources belong to their respective owners. The MIT license in this repo covers only the site code in this repository.
+
+---
+
 ## 网盘资源
 
 > 夸克网盘分类资源库 · 14 个分类 · **884 条**资源
