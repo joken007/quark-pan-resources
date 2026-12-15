@@ -3215,7 +3215,7 @@ function advance(now){ // 阶段推进（动画计时）
   if(S.prog>=1){S.prog=0;S.tPhase=now;S.phase=S.phase===1?2:S.phase===3?4:0;
    if(S.phase===2)burst(W/2,560,['#f6cd78','#ffe9b0','#e58bb1'],60,'star');}}
  if(S.tpl===8){if(S.phase===1||S.phase===3){S.prog=clamp(S.prog+.009,0,1);
-   if(S.prog>=1){S.prog=0;if(S.phase===1)S.phase=2;else{S.phase=4;XM.letterT=now;}}}
+   if(S.prog>=1){S.prog=0;if(S.phase===1)S.phase=2;else S.phase=4;}}
   if(S.phase===2&&XM.autoAt&&now>=XM.autoAt){XM.autoAt=0;S.phase=3;S.prog=0;XM.letterT=now+700;sfx('chime');}}
  if(S.tpl===2&&S.phase===1&&!S.drag.active){ // 松手回弹或完成
    if(S.drag.val>.72){S.phase=2;S.tPhase=now;S.drag.val=1;burst(W/2,760,['#e58bb1','#f6c453','#7d9cc4','#f4a9c4'],90);}
