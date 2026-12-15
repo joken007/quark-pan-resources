@@ -39,7 +39,7 @@ textarea{resize:vertical;min-height:64px;line-height:1.6}
 .phone{width:min(400px,92vw);aspect-ratio:9/16;border-radius:36px;padding:10px;background:#221d18;box-shadow:0 24px 60px rgba(60,45,25,.28)}
 canvas#stage{width:100%;height:100%;display:block;border-radius:28px;touch-action:none;cursor:pointer}
 .hint{font-size:13px;color:#8a7f6d;text-align:center;min-height:20px}
-#tplList{display:grid;grid-template-columns:repeat(7,1fr);gap:12px}
+#tplList{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
 .tpl{position:relative;display:block;width:100%;text-align:left;padding:10px;border:2px solid #e7dfd0;border-radius:14px;background:#fff;color:#2b2620;cursor:pointer}
 .tpl:hover{background:#fbf6ea;border-color:#c3a15d;color:#2b2620}
 .tpl .thumb{height:74px;border-radius:9px;display:flex;align-items:center;justify-content:center;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:34px;color:#fff8ee;margin-bottom:9px;text-shadow:0 2px 10px rgba(0,0,0,.25)}
@@ -74,7 +74,7 @@ body.recv .hint{display:none}
 </style></head><body>
 <button id="musicFab" title="音乐开关">♪</button>
 <div id="cover"><div class="big" id="coverTitle">为你准备了一份惊喜</div><div class="sub" id="coverSub"></div><button id="coverBtn">点开看看</button><button class="skip" id="coverSkip" style="display:none">演示跳过倒计时</button></div>
-<header><h1>贺卡工作台</h1><span>7 套精品模板 · 有音乐有互动 · 生成链接发客户，点开就能玩</span></header>
+<header><h1>贺卡工作台</h1><span>8 套精品模板 · 有音乐有互动 · 生成链接发客户，点开就能玩</span></header>
 <section class="panel tplBar"><h2>选 模 板 · 点一套，下方预览立即切换</h2><div id="tplList"></div></section>
 <main>
 <section class="panel"><h2>填 心 意</h2>
@@ -2442,7 +2442,8 @@ const TPLS=[
  {name:'星夜连线 · 许愿',desc:'划过夜空点亮星星，连成一颗心，亮灯弹出愿望',dot:'#2c3a63',hint:'依次点亮夜空里的星星，连成一颗心'},
  {name:'双翼彩带卡 · 星章',desc:'点金色星章，双翼翻开喷射星星彩带，拍立得登场',dot:'#d9a441',hint:'点中间的金色星章'},
  {name:'绒面相册 · 单摆星星',desc:'翻开深蓝绒面相册，左页拍立得右页长信，星星可拨动',dot:'#33415e',hint:'点相册翻开，划过顶部的星星可以拨动它们'},
- {name:'烫金折叠卡 · 随光流动',desc:'卡片摇曳烫金随光流动，点开手写祝福，再点翻到背面',dot:'#d9a441',hint:'移动手指看烫金流动，点卡片打开，再点翻背面'}];
+ {name:'烫金折叠卡 · 随光流动',desc:'卡片摇曳烫金随光流动，点开手写祝福，再点翻到背面',dot:'#d9a441',hint:'移动手指看烫金流动，点卡片打开，再点翻背面'},
+ {name:'雪花水晶球 · 摇一摇',desc:'按住左右摇晃水晶球，雪花漫天飞舞，摇够了灯亮祝福现',dot:'#7d9cc4',hint:'按住水晶球左右来回摇，摇得越欢雪越大'}];
 const S={name:'小满',from:'默里思安',fest:'birthday',wish:'',avatar:null,tpl:0,phase:0,prog:0,tPhase:0,
  pointer:{x:0,y:0,down:false},drag:{active:false,startY:0,val:0},tilt:{x:0,y:0},starsLit:0,pend:[],bursts:[],demo:null,erasePts:[],
  watermark:true,musicOn:true,recv:false,covered:false,cdTo:null,hearts:[],zoomAv:0,clicks:[],lpTimer:null,lpAt:null};
@@ -2929,10 +2930,149 @@ function drawTpl7(now){
  ctx.restore();
  if(S.phase===0)hintPulse('移动手指，烫金会跟着光走 · 点卡片打开',1086,'rgba(243,228,207,.9)');
 }
-const DRAW=[drawTpl1,drawTpl2,drawTpl3,drawTpl4,drawTpl5,drawTpl6,drawTpl7];
+
+/* ============ 模板8 雪花水晶球·摇一摇 ============
+   灵感来源（2026-12-15 市场信号）：TikTok/Reels 水晶球圣诞趋势、
+   shake-to-open 水晶球贺卡模板、虚拟圣诞树挂饰留言。
+   机制：拖拽摇晃注入雪粒物理能量，摇够阈值亮灯揭晓。代码原创。 */
+const GLOBE={cx:360,cy:520,r:252,snow:[],energy:0,shakes:0,grab:false,lastX:0,lastDir:0,tilt:0,lit:0};
+function initGlobe(){GLOBE.snow=[];GLOBE.energy=0;GLOBE.shakes=0;GLOBE.lit=0;GLOBE.tilt=0;
+ for(let i=0;i<260;i++){const a=Math.random()*Math.PI*2,d=Math.sqrt(Math.random())*(GLOBE.r-14);
+  GLOBE.snow.push({x:GLOBE.cx+Math.cos(a)*d,y:GLOBE.cy+Math.abs(Math.sin(a))*d*.55+40,
+   vx:0,vy:0,r:1.6+Math.random()*3.2,ph:Math.random()*7});}}
+function shakeGlobe(x){const dx=x-GLOBE.lastX;GLOBE.lastX=x;
+ GLOBE.tilt=clamp(dx*.004,-.16,.16);
+ GLOBE.travel=(GLOBE.travel||0)+Math.abs(dx);
+ const dir=Math.abs(dx)>2?Math.sign(dx):0;
+ if(dir&&GLOBE.lastDir&&dir!==GLOBE.lastDir&&GLOBE.travel>70){GLOBE.travel=0;
+   GLOBE.shakes++;GLOBE.energy=clamp(GLOBE.energy+.30,0,1.6);
+   for(const p of GLOBE.snow){p.vx+=(Math.random()-.5)*9;p.vy-=2.5+Math.random()*6.5;}
+   sfx('pop');
+   if(GLOBE.shakes>=5&&S.phase===0){S.phase=2;S.tPhase=performance.now();GLOBE.lit=1;
+     burst(GLOBE.cx,GLOBE.cy-160,['#f6cd78','#ffe9b0','#e58bb1','#a9c3e2'],80,'star');sfx('burst');}}
+ if(dir)GLOBE.lastDir=dir;}
+function tapGlass(x,y){if(Math.hypot(x-GLOBE.cx,y-GLOBE.cy)<GLOBE.r){
+  for(const p of GLOBE.snow)if(Math.hypot(p.x-x,p.y-y)<150){p.vy-=2+Math.random()*3.5;p.vx+=(Math.random()-.5)*4;}
+  GLOBE.energy=clamp(GLOBE.energy+.12,0,1.6);}}
+function globeTree(now,lit){const cx=GLOBE.cx,base=GLOBE.cy+168;
+ // 雪地
+ ctx.fillStyle='rgba(240,246,252,.95)';
+ ctx.beginPath();ctx.ellipse(cx,base+34,300,66,0,0,7);ctx.fill();
+ if(S.fest==='birthday'){ // 生日：蛋糕
+  ctx.fillStyle='#f3b8d2';rr(cx-104,base-58,208,64,12);ctx.fill();
+  ctx.fillStyle='#fff3f6';rr(cx-104,base-58,208,22,11);ctx.fill();
+  ctx.fillStyle='#e58bb1';rr(cx-74,base-118,148,62,12);ctx.fill();
+  ctx.fillStyle='#fff3f6';rr(cx-74,base-118,148,20,10);ctx.fill();
+  for(let i=-1;i<=1;i++){const fx=cx+i*46;
+   ctx.fillStyle='#f6cd78';ctx.fillRect(fx-3,base-152,6,34);
+   const fl=1+Math.sin(now/130+i*2)*.18;
+   ctx.fillStyle=lit?'#ffb84d':'rgba(255,184,77,.45)';
+   ctx.beginPath();ctx.ellipse(fx,base-166,8*fl,15*fl,0,0,7);ctx.fill();
+   if(lit){ctx.fillStyle='rgba(255,200,110,.28)';ctx.beginPath();ctx.arc(fx,base-166,30,0,7);ctx.fill();}}
+ }else{ // 圣诞/元旦：松树
+  ctx.fillStyle='#5a4632';ctx.fillRect(cx-13,base-26,26,40);
+  const greens=['#2e5d4b','#35705a','#3f8266'];
+  for(let i=0;i<3;i++){const w=252-i*62,top=base-238+i*74;
+   ctx.fillStyle=greens[i];ctx.beginPath();
+   ctx.moveTo(cx,top);ctx.quadraticCurveTo(cx+w*.28,top+86,cx+w/2,top+118);
+   ctx.quadraticCurveTo(cx,top+92,cx-w/2,top+118);
+   ctx.quadraticCurveTo(cx-w*.28,top+86,cx,top);ctx.fill();}
+  // 雪盖
+  ctx.fillStyle='rgba(255,255,255,.55)';
+  for(let i=0;i<3;i++){const w=252-i*62,top=base-238+i*74;
+   ctx.beginPath();ctx.ellipse(cx,top+13,w*.13,7,0,0,7);ctx.fill();}
+  // 彩灯
+  const cols=['#f6cd78','#e58bb1','#a9c3e2','#f4a9c4'];
+  for(let i=0;i<26;i++){const t=i/25,yy=base-208+t*196,ww=26+t*96;
+   const xx=cx+Math.sin(t*9.4)*ww;
+   const on=lit&&Math.sin(now/260+i*1.9)>-.35;
+   ctx.fillStyle=on?cols[i%4]:'rgba(230,225,210,.5)';
+   ctx.beginPath();ctx.arc(xx,yy,on?6.5:4.5,0,7);ctx.fill();
+   if(on){ctx.fillStyle='rgba(255,230,170,.30)';ctx.beginPath();ctx.arc(xx,yy,15,0,7);ctx.fill();}}
+  // 树顶星
+  ctx.fillStyle=lit?'#f6cd78':'rgba(246,205,120,.55)';
+  starPath(cx,base-256,lit?24+Math.sin(now/400)*3:20);ctx.fill();
+  if(lit){ctx.fillStyle='rgba(246,205,120,.25)';ctx.beginPath();ctx.arc(cx,base-256,46,0,7);ctx.fill();}
+ }
+ // 头像挂饰（挂在场景一侧，不挡主体）
+ const ax=cx+158,ay=GLOBE.cy-64+Math.sin(now/900)*5;
+ ctx.strokeStyle='rgba(217,164,65,.8)';ctx.lineWidth=2;
+ ctx.beginPath();ctx.moveTo(ax,GLOBE.cy-196);ctx.lineTo(ax,ay-44);ctx.stroke();
+ avatarCircle(ax,ay,44);
+ ctx.strokeStyle='rgba(217,164,65,.95)';ctx.lineWidth=3.5;
+ ctx.beginPath();ctx.arc(ax,ay,48,0,7);ctx.stroke();
+ ctx.fillStyle='#d9a441';ctx.beginPath();ctx.arc(ax,ay-52,7,0,7);ctx.fill();
+}
+function drawTpl8(now){const F=FEST[S.fest];
+ ctx.fillStyle=grad(0,0,0,H,[[0,'#1d2745'],[1,'#10182e']]);ctx.fillRect(0,0,W,H);
+ // 背景星点（球外）
+ for(let i=0;i<46;i++){const x=(i*167)%W,y=(i*281)%H;
+  if(Math.hypot(x-GLOBE.cx,y-GLOBE.cy)<GLOBE.r+26)continue;
+  ctx.save();ctx.globalAlpha=.25+.4*Math.abs(Math.sin(now/800+i));
+  ctx.fillStyle='#ffe9b0';starPath(x,y,3.5);ctx.fill();ctx.restore();}
+ // 顶部标题（安全区：球上方）
+ ctx.textAlign='center';ctx.fillStyle='rgba(246,205,120,.85)';
+ ctx.font=`21px ${SANS}`;ctx.fillText(F.en.split('').join(' '),W/2,96);
+ goldText(F.title,W/2,168,`600 58px ${SERIF}`);
+ const sway=Math.sin(now/1900)*.012+GLOBE.tilt;GLOBE.tilt*=.92;
+ ctx.save();ctx.translate(GLOBE.cx,GLOBE.cy+300);ctx.rotate(sway);ctx.translate(-GLOBE.cx,-(GLOBE.cy+300));
+ // 球内场景
+ ctx.save();ctx.beginPath();ctx.arc(GLOBE.cx,GLOBE.cy,GLOBE.r,0,7);ctx.clip();
+ ctx.fillStyle=grad(0,GLOBE.cy-GLOBE.r,0,GLOBE.cy+GLOBE.r,[[0,'#31457a'],[.6,'#22335c'],[1,'#182647']]);
+ ctx.fillRect(GLOBE.cx-GLOBE.r,GLOBE.cy-GLOBE.r,GLOBE.r*2,GLOBE.r*2);
+ ctx.fillStyle='#f6ead2';ctx.beginPath();ctx.arc(GLOBE.cx-138,GLOBE.cy-150,34,0,7);ctx.fill();
+ ctx.fillStyle='rgba(246,234,210,.22)';ctx.beginPath();ctx.arc(GLOBE.cx-138,GLOBE.cy-150,58,0,7);ctx.fill();
+ globeTree(now,GLOBE.lit);
+ // 雪粒物理
+ GLOBE.energy=Math.max(0,GLOBE.energy-.004);
+ for(const p of GLOBE.snow){
+  p.vy+=.045;p.vx+=Math.sin(now/700+p.ph)*.012;
+  p.vx*=.985;p.vy*=.99;
+  p.x+=p.vx;p.y+=p.vy;
+  const dx=p.x-GLOBE.cx,dy=p.y-GLOBE.cy,d=Math.hypot(dx,dy);
+  if(d>GLOBE.r-10){const nx=dx/d,ny=dy/d;
+   p.x=GLOBE.cx+nx*(GLOBE.r-10);p.y=GLOBE.cy+ny*(GLOBE.r-10);
+   const vn=p.vx*nx+p.vy*ny;p.vx-=1.55*vn*nx;p.vy-=1.55*vn*ny;
+   if(ny>.55&&Math.abs(p.vy)<.7)p.vy=0;}
+  if(p.y>GLOBE.cy+196&&GLOBE.energy<.06){p.y=GLOBE.cy+196+((p.ph*37)%26);p.vy=0;p.vx*=.8;}
+  ctx.fillStyle='rgba(255,255,255,.92)';
+  ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,7);ctx.fill();}
+ ctx.restore();
+ // 玻璃高光与球框
+ ctx.strokeStyle='rgba(200,222,248,.55)';ctx.lineWidth=3;
+ ctx.beginPath();ctx.arc(GLOBE.cx,GLOBE.cy,GLOBE.r,0,7);ctx.stroke();
+ ctx.save();ctx.translate(GLOBE.cx-96,GLOBE.cy-128);ctx.rotate(-.6);
+ ctx.fillStyle='rgba(255,255,255,.20)';
+ ctx.beginPath();ctx.ellipse(0,0,42,96,0,0,7);ctx.fill();ctx.restore();
+ ctx.save();ctx.translate(GLOBE.cx+128,GLOBE.cy+118);ctx.rotate(-.6);
+ ctx.fillStyle='rgba(255,255,255,.10)';
+ ctx.beginPath();ctx.ellipse(0,0,20,52,0,0,7);ctx.fill();ctx.restore();
+ // 底座
+ const by=GLOBE.cy+GLOBE.r-26;
+ ctx.fillStyle=grad(0,by,0,by+118,[[0,'#8a6526'],[.35,'#c39a4a'],[1,'#6d4f1e']]);
+ ctx.beginPath();ctx.moveTo(GLOBE.cx-168,by+118);ctx.lineTo(GLOBE.cx-128,by);
+ ctx.quadraticCurveTo(GLOBE.cx,by+30,GLOBE.cx+128,by);
+ ctx.lineTo(GLOBE.cx+168,by+118);ctx.closePath();ctx.fill();
+ ctx.fillStyle='rgba(60,42,14,.85)';rr(GLOBE.cx-196,by+118,392,20,9);ctx.fill();
+ // 铭牌名字
+ ctx.fillStyle='#fff3cf';ctx.font=`600 34px ${SERIF}`;ctx.textAlign='center';
+ ctx.fillText('送给 '+S.name,GLOBE.cx,by+78);
+ ctx.restore();
+ // 底部祝福区（安全区：底座下方）
+ if(S.phase===2){const a=clamp((now-S.tPhase)/900,0,1);
+  ctx.save();ctx.globalAlpha=a;ctx.textAlign='center';
+  ctx.fillStyle='#f3e4cf';ctx.font=`30px ${SERIF}`;
+  drawLines(wrap(S.wish,520,`30px ${SERIF}`),W/2,1018,46);
+  ctx.fillStyle='rgba(243,228,207,.75)';ctx.font=`26px ${SERIF}`;
+  ctx.fillText('—— '+S.from,W/2,1018+wrap(S.wish,520,`30px ${SERIF}`).length*46+16);
+  ctx.restore();}
+ else hintPulse(GLOBE.shakes>0?('再摇 '+(5-GLOBE.shakes)+' 下，惊喜就亮了'):'按住水晶球，左右摇一摇',1046,'rgba(243,228,207,.92)');
+}
+
+const DRAW=[drawTpl1,drawTpl2,drawTpl3,drawTpl4,drawTpl5,drawTpl6,drawTpl7,drawTpl8];
 /* ============ 状态与互动 ============ */
 function resetTpl(){S.phase=0;S.prog=0;S.drag.val=0;S.drag.active=false;S.starsLit=0;S.bursts=[];
- S.tilt={x:0,y:0};maskReady=false;eraseCover=1;initPend();
+ S.tilt={x:0,y:0};maskReady=false;eraseCover=1;initPend();initGlobe();
  document.getElementById('hint').textContent=TPLS[S.tpl].hint+' · 到处点一点、长按、连点3次都有小惊喜';}
 function advance(now){ // 阶段推进（动画计时）
  if(S.tpl===0&&S.phase===1)S.prog=clamp(S.prog+.016,0,1);
@@ -2959,6 +3099,7 @@ function onDown(x,y,now){
    burst(W/2,700,['#f6cd78','#e58bb1','#fff3f6'],90,'star');}
  if(S.tpl===5&&S.phase===0){S.phase=1;S.prog=0;}
  if(S.tpl===6){if(S.phase===0){S.phase=1;S.prog=0;}else if(S.phase===2){S.phase=3;S.prog=0;}else if(S.phase===4){S.phase=5;S.prog=0;}}
+ if(S.tpl===7){GLOBE.grab=true;GLOBE.lastX=x;GLOBE.lastDir=0;GLOBE.travel=0;tapGlass(x,y);}
 }
 function onMove(x,y,now){
  const dx=x-S.pointer.x,dy=y-S.pointer.y;S.pointer.x=x;S.pointer.y=y;
@@ -2967,9 +3108,10 @@ function onMove(x,y,now){
  if(S.tpl===1&&S.phase===2&&S.pointer.down){S.tilt.x=clamp(S.tilt.x+dx/300,-.7,.7);S.tilt.y=clamp(S.tilt.y+dy/400,-.5,.5);}
  if(S.tpl===2&&S.drag.active)S.drag.val=clamp(S.drag.base+(S.drag.startY-y)/380,0,1);
  if(S.tpl===3)lightStar(x,y,now);
+ if(S.tpl===7&&GLOBE.grab)shakeGlobe(x);
  if(S.tpl===5)S.pend.forEach(p=>{if(p.x!==undefined&&Math.hypot(x-p.x,y-p.y)<70)p.v+=clamp(dx,-14,14)*.004;});
 }
-function onUp(){S.pointer.down=false;clearTimeout(S.lpTimer);if(S.tpl===2)S.drag.active=false;}
+function onUp(){S.pointer.down=false;clearTimeout(S.lpTimer);if(S.tpl===2)S.drag.active=false;GLOBE.grab=false;}
 function eraseAt(x,y){if(!maskReady)resetMask();const c=maskCv.getContext('2d');
  c.save();c.globalCompositeOperation='destination-out';
  const g=c.createRadialGradient(x,y,4,x,y,64);g.addColorStop(0,'rgba(0,0,0,1)');g.addColorStop(1,'rgba(0,0,0,0)');
@@ -3000,6 +3142,7 @@ function demoScript(){const t=S.tpl;const steps=[];
  if(t===3){HEART.forEach(([x,y],i)=>tap(x,y,600+i*330));}
  if(t===4){tap(W/2,760,800);}
  if(t===6){tap(W/2,646,900);tap(W/2,646,4200);tap(W/2,646,7600);}
+ if(t===7){steps.push({at:700,fn:()=>{onDown(240,540,performance.now());const t0=performance.now();const iv=setInterval(()=>{const k=(performance.now()-t0)/2600;if(k>=1){clearInterval(iv);onUp();return;}onMove(360+Math.sin(k*Math.PI*7)*170,540,performance.now());},24);}});}
  if(t===5){tap(W/2,650,700);
    steps.push({at:3000,fn:()=>{onDown(120,240,performance.now());
      const t0=performance.now();const iv=setInterval(()=>{const k=(performance.now()-t0)/1600;
@@ -3079,7 +3222,7 @@ function extraTap(x,y,now){
   for(let i=0;i<10;i++)S.hearts.push({x:x+(Math.random()-.5)*260,y:y+Math.random()*60,v:1.4+Math.random()*1.6,s:13+Math.random()*13,life:1,sw:Math.random()*7});}
  // 揭晓后点头像区放大
  const revealed=S.phase>=2||S.starsLit>=HEART.length;
- if(revealed&&S.tpl!==6&&Math.hypot(x-W/2,y-560)<330)S.zoomAv=S.zoomAv?0:1;
+ if(revealed&&S.tpl!==6&&S.tpl!==7&&Math.hypot(x-W/2,y-560)<330)S.zoomAv=S.zoomAv?0:1;
  // 长按出爱心
  clearTimeout(S.lpTimer);S.lpAt=[x,y];
  S.lpTimer=setTimeout(()=>{if(S.pointer.down&&S.lpAt&&Math.hypot(S.pointer.x-x,S.pointer.y-y)<36){
@@ -3182,7 +3325,7 @@ document.getElementById('coverSkip').onclick=()=>{S.cdTo=null;
 const tplList=document.getElementById('tplList');
 const THUMBS=[['信','linear-gradient(135deg,#cdaea9,#684b53)'],['派','linear-gradient(135deg,#a9c3e2,#7d9cc4)'],
  ['礼','linear-gradient(135deg,#f3b8d2,#e58bb1)'],['星','linear-gradient(135deg,#46598c,#1d2745)'],
- ['翼','linear-gradient(135deg,#f6cd78,#d9a441)'],['册','linear-gradient(135deg,#4a5a7d,#26334d)'],['金','linear-gradient(135deg,#f6cd78,#9a742f)']];
+ ['翼','linear-gradient(135deg,#f6cd78,#d9a441)'],['册','linear-gradient(135deg,#4a5a7d,#26334d)'],['金','linear-gradient(135deg,#f6cd78,#9a742f)'],['球','linear-gradient(135deg,#a9c3e2,#46598c)']];
 TPLS.forEach((t,i)=>{const b=document.createElement('button');b.className='tpl'+(i===0?' on':'');
  b.innerHTML=`<span class="badge">已选</span><span class="thumb" style="background:${THUMBS[i][1]}">${THUMBS[i][0]}</span><b>${t.name}</b><small>${t.desc}</small>`;
  b.onclick=()=>{S.tpl=i;document.querySelectorAll('.tpl').forEach((el,j)=>el.classList.toggle('on',j===i));resetTpl();
