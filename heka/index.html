@@ -39,7 +39,7 @@ textarea{resize:vertical;min-height:64px;line-height:1.6}
 .phone{width:min(400px,92vw);aspect-ratio:9/16;border-radius:36px;padding:10px;background:#221d18;box-shadow:0 24px 60px rgba(60,45,25,.28)}
 canvas#stage{width:100%;height:100%;display:block;border-radius:28px;touch-action:none;cursor:pointer}
 .hint{font-size:13px;color:#8a7f6d;text-align:center;min-height:20px}
-#tplList{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+#tplList{display:grid;grid-template-columns:repeat(7,1fr);gap:12px}
 .tpl{position:relative;display:block;width:100%;text-align:left;padding:10px;border:2px solid #e7dfd0;border-radius:14px;background:#fff;color:#2b2620;cursor:pointer}
 .tpl:hover{background:#fbf6ea;border-color:#c3a15d;color:#2b2620}
 .tpl .thumb{height:74px;border-radius:9px;display:flex;align-items:center;justify-content:center;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:34px;color:#fff8ee;margin-bottom:9px;text-shadow:0 2px 10px rgba(0,0,0,.25)}
@@ -74,7 +74,7 @@ body.recv .hint{display:none}
 </style></head><body>
 <button id="musicFab" title="音乐开关">♪</button>
 <div id="cover"><div class="big" id="coverTitle">为你准备了一份惊喜</div><div class="sub" id="coverSub"></div><button id="coverBtn">点开看看</button><button class="skip" id="coverSkip" style="display:none">演示跳过倒计时</button></div>
-<header><h1>贺卡工作台</h1><span>6 套精品模板 · 有音乐有互动 · 生成链接发客户，点开就能玩</span></header>
+<header><h1>贺卡工作台</h1><span>7 套精品模板 · 有音乐有互动 · 生成链接发客户，点开就能玩</span></header>
 <section class="panel tplBar"><h2>选 模 板 · 点一套，下方预览立即切换</h2><div id="tplList"></div></section>
 <main>
 <section class="panel"><h2>填 心 意</h2>
@@ -2441,7 +2441,8 @@ const TPLS=[
  {name:'抽拉礼物盒 · 一笔一画',desc:'向上拖拽抽拉，礼花炸开，祝福一笔一画写出来',dot:'#e58bb1',hint:'按住礼物盒向上拖，拖到位松手'},
  {name:'星夜连线 · 许愿',desc:'划过夜空点亮星星，连成一颗心，亮灯弹出愿望',dot:'#2c3a63',hint:'依次点亮夜空里的星星，连成一颗心'},
  {name:'双翼彩带卡 · 星章',desc:'点金色星章，双翼翻开喷射星星彩带，拍立得登场',dot:'#d9a441',hint:'点中间的金色星章'},
- {name:'绒面相册 · 单摆星星',desc:'翻开深蓝绒面相册，左页拍立得右页长信，星星可拨动',dot:'#33415e',hint:'点相册翻开，划过顶部的星星可以拨动它们'}];
+ {name:'绒面相册 · 单摆星星',desc:'翻开深蓝绒面相册，左页拍立得右页长信，星星可拨动',dot:'#33415e',hint:'点相册翻开，划过顶部的星星可以拨动它们'},
+ {name:'烫金折叠卡 · 随光流动',desc:'卡片摇曳烫金随光流动，点开手写祝福，再点翻到背面',dot:'#d9a441',hint:'移动手指看烫金流动，点卡片打开，再点翻背面'}];
 const S={name:'小满',from:'默里思安',fest:'birthday',wish:'',avatar:null,tpl:0,phase:0,prog:0,tPhase:0,
  pointer:{x:0,y:0,down:false},drag:{active:false,startY:0,val:0},tilt:{x:0,y:0},starsLit:0,pend:[],bursts:[],demo:null,erasePts:[],
  watermark:true,musicOn:true,recv:false,covered:false,cdTo:null,hearts:[],zoomAv:0,clicks:[],lpTimer:null,lpAt:null};
@@ -2809,7 +2810,126 @@ function drawTpl6(now){
   p.x=x;p.y=y;
  });
 }
-const DRAW=[drawTpl1,drawTpl2,drawTpl3,drawTpl4,drawTpl5,drawTpl6];
+/* ============ 模板7 烫金折叠卡 ============
+   机制借鉴 annnguyentt/interactive-greeting-card-skill（MIT）：
+   折叠卡摇曳、烫金随光流动、点开手写祝福、翻到背面。代码原创 canvas 实现。 */
+const FOIL={mx:.5,my:.5};
+function foilParticles(now){ // 特效层：只在卡外飘落，低透明，不进文字安全区
+ const kind=S.fest==='christmas'?'snow':S.fest==='birthday'?'heart':'star';
+ for(let i=0;i<42;i++){const seed=i*137.5;
+  const x=((seed*7)%W)+Math.sin(now/1400+i)*22;
+  const y=((seed+now*(.018+(i%5)*.006))%(H+80))-40;
+  if(x>96&&x<624&&y>286&&y<1006)continue; // 卡面安全区不落粒子
+  ctx.save();ctx.globalAlpha=.28+.3*Math.abs(Math.sin(now/900+i));
+  if(kind==='snow'){ctx.fillStyle='#ffffff';ctx.beginPath();ctx.arc(x,y,2.5+(i%4),0,7);ctx.fill();}
+  else if(kind==='heart'){ctx.fillStyle='#e58bb1';heartPath(x,y,7+(i%4)*2);ctx.fill();}
+  else{ctx.fillStyle='#f6cd78';starPath(x,y,6+(i%4)*2);ctx.fill();}
+  ctx.restore();}}
+function foilShine(x,y,w,h,now){ // 烫金光泽：高光带随指针+摇曳流动
+ const pos=clamp(FOIL.mx*.75+.25+.18*Math.sin(now/1600),0,1.15);
+ const g=ctx.createLinearGradient(x+w*(pos-.55),y,x+w*(pos+.25),y+h*.55);
+ g.addColorStop(0,'rgba(255,225,160,0)');g.addColorStop(.42,'rgba(255,225,160,.10)');
+ g.addColorStop(.5,'rgba(255,244,205,.42)');g.addColorStop(.58,'rgba(255,225,160,.10)');
+ g.addColorStop(1,'rgba(255,225,160,0)');
+ ctx.save();rr(x,y,w,h,16);ctx.clip();ctx.fillStyle=g;ctx.fillRect(x,y,w,h);
+ // 烫金细闪点
+ for(let i=0;i<26;i++){const sx=x+((i*173)%w),sy=y+((i*271)%h);
+  const tw=Math.max(0,Math.sin(now/500+i*1.7));
+  ctx.globalAlpha=tw*.5;ctx.fillStyle='#ffe9b0';
+  starPath(sx,sy,3+tw*4);ctx.fill();}
+ ctx.restore();ctx.globalAlpha=1;}
+function goldText(text,x,y,font){ctx.font=font;ctx.textAlign='center';
+ const g=ctx.createLinearGradient(x-190,y-40,x+190,y+16);
+ g.addColorStop(0,'#9a742f');g.addColorStop(.35,'#e8c877');g.addColorStop(.52,'#fff3cf');
+ g.addColorStop(.68,'#d9a441');g.addColorStop(1,'#8a6526');
+ ctx.fillStyle=g;ctx.fillText(text,x,y);}
+function foilCardBase(x,y,w,h,dark){ctx.save();
+ ctx.shadowColor='rgba(30,22,40,.38)';ctx.shadowBlur=46;ctx.shadowOffsetY=22;
+ ctx.fillStyle=dark?grad(x,y,x+w,y+h,[[0,'#2b3350'],[1,'#1a2038']])
+                    :grad(x,y,x+w,y+h,[[0,'#fdf8ec'],[1,'#f3e7cf']]);
+ rr(x,y,w,h,16);ctx.fill();ctx.restore();
+ ctx.strokeStyle='rgba(217,164,65,.9)';ctx.lineWidth=3;rr(x+16,y+16,w-32,h-32,12);ctx.stroke();
+ ctx.strokeStyle='rgba(217,164,65,.45)';ctx.lineWidth=1.5;rr(x+26,y+26,w-52,h-52,9);ctx.stroke();}
+function drawFoilCover(now,x,y,w,h){const F=FEST[S.fest];
+ foilCardBase(x,y,w,h,true);
+ // 顶部小图案
+ ctx.fillStyle='#f6cd78';
+ if(S.fest==='birthday')heartPath(W/2,y+96,20);
+ else starPath(W/2,y+96,22);
+ ctx.fill();
+ ctx.fillStyle='rgba(246,205,120,.85)';ctx.font=`21px ${SANS}`;ctx.textAlign='center';
+ ctx.fillText(F.en.split('').join(' '),W/2,y+150);
+ avatarCircle(W/2,y+292,104);
+ ctx.strokeStyle='rgba(217,164,65,.95)';ctx.lineWidth=4;
+ ctx.beginPath();ctx.arc(W/2,y+292,112,0,7);ctx.stroke();
+ goldText(F.title,W/2,y+492,`600 66px ${SERIF}`);
+ ctx.fillStyle='#f3e4cf';ctx.font=`32px ${SERIF}`;ctx.textAlign='center';
+ ctx.fillText('送给 '+S.name,W/2,y+556);
+ ctx.fillStyle='rgba(243,228,207,.65)';ctx.font=`23px ${SANS}`;
+ ctx.fillText('点一下打开',W/2,y+h-58);
+ foilShine(x,y,w,h,now);}
+function drawFoilInside(now,x,y,w,h){const F=FEST[S.fest];
+ foilCardBase(x,y,w,h,false);
+ ctx.fillStyle='#a08b62';ctx.font=`21px ${SANS}`;ctx.textAlign='center';
+ ctx.fillText(F.en.split('').join(' '),W/2,y+92);
+ goldText(F.title,W/2,y+162,`600 56px ${SERIF}`);
+ ctx.fillStyle='#5a5044';ctx.font=`italic 32px ${SERIF}`;ctx.textAlign='center';
+ ctx.fillText(S.name+'：',W/2,y+238);
+ // 祝福逐字浮现（手写感）
+ const lines=wrap(S.wish,380,`34px ${SERIF}`);
+ const shown=clamp((now-S.tPhase)/70,0,999);let idx=0;
+ ctx.font=`italic 34px ${SERIF}`;ctx.fillStyle='#43392c';
+ lines.forEach((line,li)=>{const lw=ctx.measureText(line).width;let cx=W/2-lw/2;
+  ctx.textAlign='left';
+  for(const ch of line){ctx.save();ctx.globalAlpha=clamp(shown-idx,0,1);
+   ctx.fillText(ch,cx,y+330+li*58);ctx.restore();
+   cx+=ctx.measureText(ch).width;idx++;}});
+ ctx.textAlign='center';ctx.fillStyle='#7a6a58';ctx.font=`italic 28px ${SERIF}`;
+ ctx.fillText('—— '+S.from,W/2,y+h-118);
+ ctx.fillStyle='rgba(138,111,90,.8)';ctx.font=`23px ${SANS}`;
+ ctx.fillText('再点一下，看看背面',W/2,y+h-58);
+ foilShine(x,y,w,h,now);}
+function drawFoilBack(now,x,y,w,h){const F=FEST[S.fest];
+ foilCardBase(x,y,w,h,true);
+ // 背面金点纹（边缘装饰，不压文字）
+ ctx.fillStyle='rgba(217,164,65,.35)';
+ for(let i=0;i<30;i++){const px=x+44+(i%6)*(w-88)/5,py=y+54+Math.floor(i/6)*46;
+  ctx.beginPath();ctx.arc(px,py,3,0,7);ctx.fill();
+  ctx.beginPath();ctx.arc(px,y+h-54-Math.floor(i/6)*46,3,0,7);ctx.fill();}
+ ctx.fillStyle='#f6cd78';
+ if(S.fest==='birthday')heartPath(W/2,y+300,34);else starPath(W/2,y+300,38);
+ ctx.fill();
+ goldText('愿你被这个世界温柔以待',W/2,y+420,`600 38px ${SERIF}`);
+ ctx.fillStyle='#f3e4cf';ctx.font=`27px ${SERIF}`;ctx.textAlign='center';
+ ctx.fillText(S.name+' · '+F.title,W/2,y+478);
+ ctx.fillStyle='rgba(243,228,207,.65)';ctx.font=`23px ${SANS}`;
+ ctx.fillText('再点一下合上',W/2,y+h-58);
+ foilShine(x,y,w,h,now);}
+function drawTpl7(now){
+ ctx.fillStyle=grad(0,0,0,H,[[0,'#232a44'],[1,'#141a30']]);ctx.fillRect(0,0,W,H);
+ foilParticles(now);
+ const cw=480,ch=672,cx=W/2,cy=646;
+ const sway=Math.sin(now/1700)*.022+(FOIL.mx-.5)*.05;
+ const bob=Math.sin(now/2100)*7;
+ // 翻页进度：phase1 打开 3 翻背面 5 合上
+ let face=S.phase===4?'back':S.phase===2?'inside':'cover';
+ let flip=1; // 1 正面完整 0 侧面
+ if(S.phase===1||S.phase===3||S.phase===5){
+  const p=easeInOut(clamp(S.prog,0,1));
+  flip=Math.abs(p-.5)*2; // 1->0->1 压缩比
+  face=p<.5?(S.phase===1?'cover':S.phase===3?'inside':'back')
+           :(S.phase===1?'inside':S.phase===3?'back':'cover');}
+ const sx=.22+.78*flip;
+ ctx.save();ctx.translate(cx,cy+bob);ctx.rotate(sway);ctx.scale(sx,1);
+ ctx.translate(-cx,-cy);
+ const x=cx-cw/2,y=cy-ch/2;
+ if(face==='cover')drawFoilCover(now,x,y,cw,ch);
+ else if(face==='inside')drawFoilInside(now,x,y,cw,ch);
+ else drawFoilBack(now,x,y,cw,ch);
+ ctx.restore();
+ if(S.phase===0)hintPulse('移动手指，烫金会跟着光走 · 点卡片打开',1086,'rgba(243,228,207,.9)');
+}
+const DRAW=[drawTpl1,drawTpl2,drawTpl3,drawTpl4,drawTpl5,drawTpl6,drawTpl7];
 /* ============ 状态与互动 ============ */
 function resetTpl(){S.phase=0;S.prog=0;S.drag.val=0;S.drag.active=false;S.starsLit=0;S.bursts=[];
  S.tilt={x:0,y:0};maskReady=false;eraseCover=1;initPend();
@@ -2819,6 +2939,9 @@ function advance(now){ // 阶段推进（动画计时）
  if(S.tpl===1&&S.phase===1){S.prog=clamp(S.prog+.02,0,1);if(S.prog>=1){S.phase=2;burst(W/2,560,['#e58bb1','#7d9cc4','#f6c453','#a9c3e2'],80);}}
  if(S.tpl===4&&S.phase===1){S.prog=clamp(S.prog+.022,0,1);if(S.prog>=1)S.phase=2;}
  if(S.tpl===5&&S.phase===1){S.prog=clamp(S.prog+.018,0,1);if(S.prog>=1)S.phase=2;}
+ if(S.tpl===6&&(S.phase===1||S.phase===3||S.phase===5)){S.prog=clamp(S.prog+.02,0,1);
+  if(S.prog>=1){S.prog=0;S.tPhase=now;S.phase=S.phase===1?2:S.phase===3?4:0;
+   if(S.phase===2)burst(W/2,560,['#f6cd78','#ffe9b0','#e58bb1'],60,'star');}}
  if(S.tpl===2&&S.phase===1&&!S.drag.active){ // 松手回弹或完成
    if(S.drag.val>.72){S.phase=2;S.tPhase=now;S.drag.val=1;burst(W/2,760,['#e58bb1','#f6c453','#7d9cc4','#f4a9c4'],90);}
    else S.drag.val=Math.max(0,S.drag.val-.05),S.phase=S.drag.val>0?1:0;}
@@ -2835,9 +2958,11 @@ function onDown(x,y,now){
  if(S.tpl===4&&S.phase===0&&Math.hypot(x-W/2,y-760)<120){S.phase=1;S.prog=0;S.tPhase=now+500;
    burst(W/2,700,['#f6cd78','#e58bb1','#fff3f6'],90,'star');}
  if(S.tpl===5&&S.phase===0){S.phase=1;S.prog=0;}
+ if(S.tpl===6){if(S.phase===0){S.phase=1;S.prog=0;}else if(S.phase===2){S.phase=3;S.prog=0;}else if(S.phase===4){S.phase=5;S.prog=0;}}
 }
 function onMove(x,y,now){
  const dx=x-S.pointer.x,dy=y-S.pointer.y;S.pointer.x=x;S.pointer.y=y;
+ if(S.tpl===6){FOIL.mx=clamp(x/W,0,1);FOIL.my=clamp(y/H,0,1);}
  if(S.tpl===0&&S.phase===2&&S.pointer.down)eraseAt(x,y);
  if(S.tpl===1&&S.phase===2&&S.pointer.down){S.tilt.x=clamp(S.tilt.x+dx/300,-.7,.7);S.tilt.y=clamp(S.tilt.y+dy/400,-.5,.5);}
  if(S.tpl===2&&S.drag.active)S.drag.val=clamp(S.drag.base+(S.drag.startY-y)/380,0,1);
@@ -2874,6 +2999,7 @@ function demoScript(){const t=S.tpl;const steps=[];
  if(t===2){drag(W/2,980,560,700,1300);}
  if(t===3){HEART.forEach(([x,y],i)=>tap(x,y,600+i*330));}
  if(t===4){tap(W/2,760,800);}
+ if(t===6){tap(W/2,646,900);tap(W/2,646,4200);tap(W/2,646,7600);}
  if(t===5){tap(W/2,650,700);
    steps.push({at:3000,fn:()=>{onDown(120,240,performance.now());
      const t0=performance.now();const iv=setInterval(()=>{const k=(performance.now()-t0)/1600;
@@ -2953,7 +3079,7 @@ function extraTap(x,y,now){
   for(let i=0;i<10;i++)S.hearts.push({x:x+(Math.random()-.5)*260,y:y+Math.random()*60,v:1.4+Math.random()*1.6,s:13+Math.random()*13,life:1,sw:Math.random()*7});}
  // 揭晓后点头像区放大
  const revealed=S.phase>=2||S.starsLit>=HEART.length;
- if(revealed&&Math.hypot(x-W/2,y-560)<330)S.zoomAv=S.zoomAv?0:1;
+ if(revealed&&S.tpl!==6&&Math.hypot(x-W/2,y-560)<330)S.zoomAv=S.zoomAv?0:1;
  // 长按出爱心
  clearTimeout(S.lpTimer);S.lpAt=[x,y];
  S.lpTimer=setTimeout(()=>{if(S.pointer.down&&S.lpAt&&Math.hypot(S.pointer.x-x,S.pointer.y-y)<36){
@@ -3056,7 +3182,7 @@ document.getElementById('coverSkip').onclick=()=>{S.cdTo=null;
 const tplList=document.getElementById('tplList');
 const THUMBS=[['信','linear-gradient(135deg,#cdaea9,#684b53)'],['派','linear-gradient(135deg,#a9c3e2,#7d9cc4)'],
  ['礼','linear-gradient(135deg,#f3b8d2,#e58bb1)'],['星','linear-gradient(135deg,#46598c,#1d2745)'],
- ['翼','linear-gradient(135deg,#f6cd78,#d9a441)'],['册','linear-gradient(135deg,#4a5a7d,#26334d)']];
+ ['翼','linear-gradient(135deg,#f6cd78,#d9a441)'],['册','linear-gradient(135deg,#4a5a7d,#26334d)'],['金','linear-gradient(135deg,#f6cd78,#9a742f)']];
 TPLS.forEach((t,i)=>{const b=document.createElement('button');b.className='tpl'+(i===0?' on':'');
  b.innerHTML=`<span class="badge">已选</span><span class="thumb" style="background:${THUMBS[i][1]}">${THUMBS[i][0]}</span><b>${t.name}</b><small>${t.desc}</small>`;
  b.onclick=()=>{S.tpl=i;document.querySelectorAll('.tpl').forEach((el,j)=>el.classList.toggle('on',j===i));resetTpl();
