@@ -1,4 +1,67 @@
 {
- "sent": {},
+ "sent": {
+  "1": {
+   "person": "王楚然",
+   "styleTags": [
+    "抹胸",
+    "肩颈线条"
+   ],
+   "message_id": 2,
+   "sent_at": "2026-12-17T15:40:11.229682+00:00",
+   "sha256": "55b1882347ce4fca73dcc83690c7f3c2dca54dec058fd83c02885ec1cd96cb59"
+  },
+  "21": {
+   "person": "王楚然",
+   "styleTags": [
+    "露肩",
+    "肩颈线条"
+   ],
+   "message_id": 3,
+   "sent_at": "2026-12-17T15:40:11.229682+00:00",
+   "sha256": "4dae9666f948f9e62731b7f17ad9d5edbc8278dfa76a9f2376885c7dbd6e9a64"
+  },
+  "22": {
+   "person": "王楚然",
+   "styleTags": [
+    "露肩",
+    "肩颈线条"
+   ],
+   "message_id": 4,
+   "sent_at": "2026-12-17T15:40:11.229682+00:00",
+   "sha256": "4dae9666f948f9e62731b7f17ad9d5edbc8278dfa76a9f2376885c7dbd6e9a64"
+  },
+  "23": {
+   "person": "王楚然",
+   "styleTags": [
+    "露肩",
+    "礼服",
+    "长裙"
+   ],
+   "message_id": 5,
+   "sent_at": "2026-12-17T15:40:11.229682+00:00",
+   "sha256": "afae238a43618e376aacb3507e4631ba5292919971fa1bafd0cb0bc7d3890155"
+  },
+  "24": {
+   "person": "王楚然",
+   "styleTags": [
+    "短裙",
+    "肩颈线条"
+   ],
+   "message_id": 6,
+   "sent_at": "2026-12-17T15:40:11.229682+00:00",
+   "sha256": "a7d8dd9413d0d25106700b9adeccaa49726afbde8f519d5b8112cdfeabff0ff1"
+  },
+  "30": {
+   "person": "王楚然",
+   "styleTags": [
+    "吊带",
+    "短裙",
+    "肩颈线条"
+   ],
+   "message_id": 7,
+   "sent_at": "2026-12-17T15:40:11.229682+00:00",
+   "sha256": "743bd60225c9bcc23140b887bcf5a073a9719fa33c514bfa549b3553facbf5fc"
+  }
+ },
  "failed": {}
 }
