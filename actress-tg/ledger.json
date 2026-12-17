@@ -3272,24 +3272,51 @@
    "message_id": 315,
    "sent_at": "2026-12-17T16:54:18.768275+00:00",
    "sha256": "0bcd08739d0c3048fe26b6a572f2418b0adc75ae4843cb8d09e59557877353f9"
-  }
- },
- "failed": {
-  "300": {
-   "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-17T16:42:47.613640+00:00"
   },
   "287": {
-   "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
-   "at": "2026-12-17T16:43:59.652797+00:00"
+   "person": "祝绪丹",
+   "styleTags": [
+    "吊带",
+    "长裙",
+    "肩颈线条"
+   ],
+   "message_id": 316,
+   "sent_at": "2026-12-17T16:55:33.502236+00:00",
+   "sha256": "ef55d940417a087f4489cdec2f8761277d1f114d62e99836c28b37c9b033d31c"
   },
   "296": {
-   "error": "URLError: <urlopen error timed out>",
-   "at": "2026-12-17T16:52:21.270523+00:00"
+   "person": "孟子义",
+   "styleTags": [
+    "吊带",
+    "长裙",
+    "肩颈线条"
+   ],
+   "message_id": 317,
+   "sent_at": "2026-12-17T16:55:39.095361+00:00",
+   "sha256": "d7d2263aef32eeb602cf2157fa1a68b93da0c4b910eef58d842488d25d6ea289"
+  },
+  "300": {
+   "person": "章若楠",
+   "styleTags": [
+    "露背",
+    "吊带",
+    "肩颈线条"
+   ],
+   "message_id": 318,
+   "sent_at": "2026-12-17T16:55:44.212200+00:00",
+   "sha256": "2710aefeaef53f97e32703848df81df7890c391553eb153e505637952efba609"
   },
   "315": {
-   "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
-   "at": "2026-12-17T16:54:12.698854+00:00"
+   "person": "张雪迎",
+   "styleTags": [
+    "抹胸",
+    "露肩",
+    "肩颈线条"
+   ],
+   "message_id": 319,
+   "sent_at": "2026-12-17T16:55:49.547093+00:00",
+   "sha256": "12855863436d2c28c7ae85f0a21ca67713dcf049ffb5730d62d303c3c03aa058"
   }
- }
+ },
+ "failed": {}
 }
