@@ -137,6 +137,8 @@ def api_call(method, fields, files):
             return json.loads(e.read().decode("utf-8"))
         except Exception:
             return {"ok": False, "error_code": e.code, "description": "unreadable error"}
+    except Exception as exc:
+        return {"ok": False, "error_code": 0, "description": f"network: {type(exc).__name__}: {exc}"[:300]}
 
 
 def send_album(person, chunk, ledger):
@@ -192,6 +194,11 @@ def send_album(person, chunk, ledger):
             save_ledger(ledger)
             print(f"  sent {len(prepared)} photos ({person}) message_ids={[m.get('message_id') for m in messages]}")
             return len(prepared)
+        if result.get("error_code") in (0, 429) and attempt < 3:
+            wait = int((result.get("parameters") or {}).get("retry_after", 10)) + 1 if result.get("error_code") == 429 else 15
+            print(f"  retryable error {result.get('error_code')} {result.get('description')}, waiting {wait}s (attempt {attempt + 1})")
+            time.sleep(wait)
+            continue
         if result.get("error_code") == 429:
             wait = int((result.get("parameters") or {}).get("retry_after", 10)) + 1
             print(f"  429 rate limited, waiting {wait}s (attempt {attempt + 1})")
