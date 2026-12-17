@@ -6,6 +6,7 @@ Reads actress-tg/queue.json, skips photo_ids already in actress-tg/ledger.json,
 groups pending photos by person into albums of at most 10, sends via Bot API.
 Token comes only from env TG_BOT_TOKEN (GitHub secret); never printed.
 """
+import hashlib
 import io
 import json
 import os
@@ -19,9 +20,10 @@ from collections import OrderedDict
 from datetime import datetime, timezone
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent  # repo root
-QUEUE_PATH = ROOT / "actress-tg" / "queue.json"
-LEDGER_PATH = ROOT / "actress-tg" / "ledger.json"
+ROOT = Path(__file__).resolve().parent.parent  # repo root (main: script+ledger only)
+QUEUE_PATH = Path(os.environ.get("QUEUE_PATH", ROOT / "actress-tg" / "queue.json"))
+LEDGER_PATH = Path(os.environ.get("LEDGER_PATH", ROOT / "actress-tg" / "ledger.json"))
+QUEUE_ROOT = Path(os.environ.get("QUEUE_ROOT", ROOT))  # temp queue branch checkout
 CHAT = os.environ.get("TG_CHAT", "@nuxingtuji")
 TOKEN = os.environ.get("TG_BOT_TOKEN", "").strip()
 DRY_RUN = os.environ.get("DRY_RUN", "false").lower() in ("1", "true", "yes")
@@ -84,7 +86,7 @@ def caption_for(person, chunk):
 def fetch_bytes(photo):
     local = photo.get("file")
     if local:
-        return (ROOT / local).read_bytes()
+        return (QUEUE_ROOT / local).read_bytes()
     url = photo.get("image_url")
     if not url:
         raise RuntimeError("no image_url and no file")
@@ -99,6 +101,8 @@ def to_jpeg(raw):
     img.load()
     if img.mode != "RGB":
         img = img.convert("RGB")
+    if img.format == "JPEG" and max(img.size) <= MAX_EDGE:
+        return raw  # already publish-ready; keep bytes so sha256 matches queue
     if max(img.size) > MAX_EDGE:
         img.thumbnail((MAX_EDGE, MAX_EDGE), Image.LANCZOS)
     buf = io.BytesIO()
@@ -137,6 +141,10 @@ def send_album(person, chunk, ledger):
     for photo in chunk:
         try:
             jpeg = to_jpeg(fetch_bytes(photo))
+            sent_shas = {v.get("sha256") for v in ledger.get("sent", {}).values()}
+            if hashlib.sha256(jpeg).hexdigest() in sent_shas:
+                print(f"  skip photo {photo['photo_id']} ({person}): sha256 already sent")
+                continue
             prepared.append((photo, jpeg))
         except Exception as exc:
             ledger.setdefault("failed", {})[str(photo["photo_id"])] = {
@@ -171,10 +179,11 @@ def send_album(person, chunk, ledger):
             now = datetime.now(timezone.utc).isoformat()
             for (photo, _), msg in zip(prepared, messages):
                 ledger.setdefault("sent", {})[str(photo["photo_id"])] = {
-                    "message_id": msg.get("message_id"),
-                    "chat": CHAT,
                     "person": person,
+                    "styleTags": photo.get("styleTags") or [],
+                    "message_id": msg.get("message_id"),
                     "sent_at": now,
+                    "sha256": hashlib.sha256(_).hexdigest(),
                 }
                 ledger.get("failed", {}).pop(str(photo["photo_id"]), None)
             save_ledger(ledger)
@@ -201,7 +210,9 @@ def main():
     queue = load_json(QUEUE_PATH, {"photos": []})
     ledger = load_json(LEDGER_PATH, {"sent": {}, "failed": {}})
     sent_ids = {int(k) for k in ledger.get("sent", {})}
-    pending = [p for p in queue.get("photos", []) if p["photo_id"] not in sent_ids]
+    sent_shas = {v.get("sha256") for v in ledger.get("sent", {}).values() if v.get("sha256")}
+    pending = [p for p in queue.get("photos", [])
+               if p["photo_id"] not in sent_ids and p.get("sha256") not in sent_shas]
     albums = plan_albums(pending)
     print(f"queue={len(queue.get('photos', []))} sent={len(sent_ids)} pending={len(pending)} albums={len(albums)} chat={CHAT}")
     for person, chunk in albums:
