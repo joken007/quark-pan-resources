@@ -4595,16 +4595,30 @@
    "message_id": 437,
    "sent_at": "2026-12-17T19:59:06.274951+00:00",
    "sha256": "408979bc91cbbacb42e114f42e7c64dfda0c1ed6f62de64f4a0f84b20b7caa34"
-  }
- },
- "failed": {
+  },
   "389": {
-   "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-17T19:55:52.738749+00:00"
+   "person": "孟子义",
+   "styleTags": [
+    "露背",
+    "背影",
+    "长裙",
+    "肩颈线条"
+   ],
+   "message_id": 438,
+   "sent_at": "2026-12-17T20:17:44.510297+00:00",
+   "sha256": "48d34417244aa8589404759646e237827ff5f0a622c558fccb219fb5eefca34b"
   },
   "419": {
-   "error": "URLError: <urlopen error timed out>",
-   "at": "2026-12-17T19:58:07.584120+00:00"
+   "person": "李兰迪",
+   "styleTags": [
+    "露腰",
+    "短发",
+    "肩颈线条"
+   ],
+   "message_id": 439,
+   "sent_at": "2026-12-17T20:17:52.036864+00:00",
+   "sha256": "9d0a9584894d030fc0dba38ece75c44e2ca440fa066ad3ad7eea1242ae2879d8"
   }
- }
+ },
+ "failed": {}
 }
