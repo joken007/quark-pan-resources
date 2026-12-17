@@ -2834,32 +2834,72 @@
    "message_id": 273,
    "sent_at": "2026-12-17T16:31:44.375310+00:00",
    "sha256": "95fdc6d01bc6c49247ebeabc10226101008c110b90bff23cd0775c2d89015b7d"
-  }
- },
- "failed": {
+  },
   "87": {
-   "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
-   "at": "2026-12-17T16:19:23.592648+00:00"
+   "person": "欧阳娜娜",
+   "styleTags": [
+    "露背",
+    "背影",
+    "肩颈线条"
+   ],
+   "message_id": 274,
+   "sent_at": "2026-12-17T16:34:04.922358+00:00",
+   "sha256": "54f4e170acfeb9666b32d4bfcffc669c635095fd068d63f7ef62a92576a16b4e"
   },
   "89": {
-   "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-17T16:19:24.245360+00:00"
+   "person": "欧阳娜娜",
+   "styleTags": [
+    "吊带",
+    "肩颈线条"
+   ],
+   "message_id": 275,
+   "sent_at": "2026-12-17T16:34:04.922358+00:00",
+   "sha256": "d4bb9db81218a8dd5d4fe5f8aacc5f404e82e0be02c2ca8a8180dac5b656ff85"
   },
   "111": {
-   "error": "URLError: <urlopen error timed out>",
-   "at": "2026-12-17T16:27:29.261757+00:00"
+   "person": "李庚希",
+   "styleTags": [
+    "抹胸",
+    "短裙",
+    "肩颈线条"
+   ],
+   "message_id": 276,
+   "sent_at": "2026-12-17T16:34:10.530286+00:00",
+   "sha256": "3ae13f092914de870048587b96777d5718328c83829bd6c9958832b0c9f93ac5"
   },
   "119": {
-   "error": "HTTPError: HTTP Error 400: Bad Request",
-   "at": "2026-12-17T16:27:40.834463+00:00"
+   "person": "祝绪丹",
+   "styleTags": [
+    "长裙",
+    "露腰",
+    "肩颈线条"
+   ],
+   "message_id": 277,
+   "sent_at": "2026-12-17T16:34:16.831232+00:00",
+   "sha256": "0121606734eb551ea623da7023b878463fbc7342a70ffcfd151d47a2fd3d9ee2"
   },
   "120": {
-   "error": "HTTPError: HTTP Error 400: Bad Request",
-   "at": "2026-12-17T16:27:41.390412+00:00"
+   "person": "祝绪丹",
+   "styleTags": [
+    "抹胸",
+    "露肩",
+    "肩颈线条"
+   ],
+   "message_id": 278,
+   "sent_at": "2026-12-17T16:34:16.831232+00:00",
+   "sha256": "dd52c6a64e0bd4fba965e5c9749696a392656cfdd520658f8c738622d961cd0d"
   },
   "147": {
-   "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-17T16:27:45.820680+00:00"
+   "person": "祝绪丹",
+   "styleTags": [
+    "吊带",
+    "长裙",
+    "肩颈线条"
+   ],
+   "message_id": 279,
+   "sent_at": "2026-12-17T16:34:16.831232+00:00",
+   "sha256": "d12fcf013b52e349f57459267fb05693a90e47446467d95cc47976c4140ff5ee"
   }
- }
+ },
+ "failed": {}
 }
