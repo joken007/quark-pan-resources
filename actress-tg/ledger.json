@@ -61,6 +61,16 @@
    "message_id": 7,
    "sent_at": "2026-12-17T15:40:11.229682+00:00",
    "sha256": "743bd60225c9bcc23140b887bcf5a073a9719fa33c514bfa549b3553facbf5fc"
+  },
+  "2": {
+   "person": "古力娜扎",
+   "styleTags": [
+    "露肩",
+    "礼服"
+   ],
+   "message_id": 8,
+   "sent_at": "2026-12-17T15:44:45.054347+00:00",
+   "sha256": "67fb319bc93e93f9c73db70c2927aaea0a49739e49220f5dfbdff9e1e90f87bf"
   }
  },
  "failed": {}
