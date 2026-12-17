@@ -25,7 +25,7 @@ QUEUE_PATH = Path(os.environ.get("QUEUE_PATH", ROOT / "actress-tg" / "queue.json
 LEDGER_PATH = Path(os.environ.get("LEDGER_PATH", ROOT / "actress-tg" / "ledger.json"))
 QUEUE_ROOT = Path(os.environ.get("QUEUE_ROOT", ROOT))  # temp queue branch checkout
 CHAT = os.environ.get("TG_CHAT", "@nuxingtuji")
-TOKEN = os.environ.get("TG_BOT_TOKEN", "").strip()
+TOKEN = os.environ.get("TG_BOT_TOKEN", "").strip().strip()
 DRY_RUN = os.environ.get("DRY_RUN", "false").lower() in ("1", "true", "yes")
 MAX_ALBUMS = int(os.environ.get("MAX_ALBUMS", "0") or 0)
 DELAY = float(os.environ.get("PUBLISH_DELAY", "4"))
@@ -124,8 +124,11 @@ def api_call(method, fields, files):
         body.write(data + b"\r\n")
     body.write(f"--{boundary}--\r\n".encode())
     url = f"https://api.telegram.org/bot{TOKEN}/{method}"
-    req = urllib.request.Request(url, data=body.getvalue(), method="POST")
-    req.add_header("Content-Type", f"multipart/form-data; boundary={boundary}")
+    if not fields and not files:
+        req = urllib.request.Request(url, method="GET")
+    else:
+        req = urllib.request.Request(url, data=body.getvalue(), method="POST")
+        req.add_header("Content-Type", f"multipart/form-data; boundary={boundary}")
     try:
         with urllib.request.urlopen(req, timeout=180) as resp:
             return json.loads(resp.read().decode("utf-8"))
