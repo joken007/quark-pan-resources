@@ -6093,12 +6093,18 @@
    "message_id": 577,
    "sent_at": "2026-12-17T23:44:18.171245+00:00",
    "sha256": "3d20b567742ac85365591b454e2bbb369bd7dc7f04b09d7a988e66911d6e5a2c"
+  },
+  "572": {
+   "person": "张婧仪",
+   "styleTags": [
+    "抹胸",
+    "长裙",
+    "肩颈线条"
+   ],
+   "message_id": 578,
+   "sent_at": "2026-12-17T23:45:44.679118+00:00",
+   "sha256": "f853bb798d5ad5f14b0b419610a8ec6cc674b7b9b129068afe6270afba529e4d"
   }
  },
- "failed": {
-  "572": {
-   "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
-   "at": "2026-12-17T23:44:00.922870+00:00"
-  }
- }
+ "failed": {}
 }
