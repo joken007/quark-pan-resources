@@ -1,0 +1,101 @@
+name: actress-tg publish
+
+# 女星图集 -> Telegram 公开频道 @nuxingtuji
+# main 只留 workflow/publish.py/README/ledger.json(台账,不存内容)
+# 待发队列在临时分支 actress-tg-queue(孤儿提交),发完重置为空
+on:
+  workflow_dispatch:
+    inputs:
+      max_albums:
+        description: "本次最多发几条相册/单张 (0=全部待发)"
+        required: false
+        default: "0"
+      dry_run:
+        description: "只打印计划不发帖 (true/false)"
+        required: false
+        default: "false"
+  schedule:
+    - cron: "*/30 * * * *"
+  push:
+    branches:
+      - actress-tg-queue
+    paths:
+      - "actress-tg/queue.json"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: actress-tg-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Fetch temp queue branch
+        run: |
+          if git fetch origin actress-tg-queue; then
+            git worktree add queue-tmp origin/actress-tg-queue
+          else
+            echo "no queue branch yet"
+            mkdir -p queue-tmp/actress-tg
+            echo '{"photos":[]}' > queue-tmp/actress-tg/queue.json
+          fi
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Pillow
+        run: pip install --quiet pillow
+
+      - name: Publish pending photos to Telegram
+        env:
+          TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+          TG_CHAT: "@nuxingtuji"
+          MAX_ALBUMS: ${{ inputs.max_albums || '0' }}
+          DRY_RUN: ${{ inputs.dry_run || 'false' }}
+          QUEUE_PATH: queue-tmp/actress-tg/queue.json
+          QUEUE_ROOT: queue-tmp
+          LEDGER_PATH: actress-tg/ledger.json
+        run: python3 actress-tg/publish.py
+
+      - name: Commit ledger back to main
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add actress-tg/ledger.json
+          if git diff --cached --quiet; then
+            echo "ledger unchanged"
+          else
+            git commit -m "actress-tg: update publish ledger [skip ci]"
+            git push origin main
+          fi
+
+      - name: Reset queue branch when drained
+        if: success()
+        run: |
+          if python3 - <<'PY'
+          import json, pathlib, sys
+          q = json.loads(pathlib.Path("queue-tmp/actress-tg/queue.json").read_text())
+          led = json.loads(pathlib.Path("actress-tg/ledger.json").read_text())
+          sent = {int(k) for k in led.get("sent", {})}
+          pending = [p["photo_id"] for p in q.get("photos", []) if p["photo_id"] not in sent]
+          print(f"pending after run: {len(pending)}")
+          sys.exit(0 if not pending else 1)
+          PY
+          then
+            EMPTY_TREE=$(git hash-object -t tree /dev/null)
+            EMPTY_COMMIT=$(git commit-tree $EMPTY_TREE -m "actress-tg: queue drained, reset")
+            git push --force origin $EMPTY_COMMIT:refs/heads/actress-tg-queue
+            echo "queue branch reset to empty"
+          else
+            echo "queue not drained, keep for next run"
+          fi
