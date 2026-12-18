@@ -3895,8 +3895,72 @@
    "image_url": "https://images.jiepailook.com/wp-content/uploads/2026/06/2026061506081099.jpg",
    "file": null,
    "sha256": "de95785205df64c62a55a1f6fa5a33fa07d2e8c7320ce5bfe0296e79490f75cb"
+  },
+  {
+   "photo_id": 1290,
+   "person": "赵今麦",
+   "styleTags": [
+    "近景",
+    "清透淡妆",
+    "白T恤",
+    "日常"
+   ],
+   "note": "03:31批",
+   "width": 2000,
+   "height": 3000,
+   "image_url": "https://image.tmdb.org/t/p/original/w6GVNH7IdA5o5x82e9sk6XBY1c5.jpg",
+   "file": null,
+   "sha256": "859dd293c006ea73c3822126f2cff67f1720da06806f2f40fa68d3b4f5962e13"
+  },
+  {
+   "photo_id": 1291,
+   "person": "赵今麦",
+   "styleTags": [
+    "肩颈线条",
+    "露肩",
+    "近景",
+    "自然光"
+   ],
+   "note": "03:31批",
+   "width": 1500,
+   "height": 2187,
+   "image_url": "https://img.xingxiaoculture.com/origin/2024/09/22/8aeb54d7ada920ed837ddabaa4cc38741726984110.jpg",
+   "file": null,
+   "sha256": "2fc3d67c5a43766244a6026b5a67d1f9dc066aa5a7ed952df747d768f16a39a3"
+  },
+  {
+   "photo_id": 1292,
+   "person": "赵今麦",
+   "styleTags": [
+    "肩颈线条",
+    "露肩",
+    "近景",
+    "清透淡妆"
+   ],
+   "note": "03:31批",
+   "width": 1340,
+   "height": 2010,
+   "image_url": "https://images.plex.tv/photo?size=large-1920&scale=1&url=https%3A%2F%2Fmetadata-static.plex.tv%2F4%2Fpeople%2F452bf0c3d59ddf79a3376b4c183b8e29.jpg",
+   "file": null,
+   "sha256": "d4f3427bf0e8fd10a1bd7fdfc722fd8f4f582fcb553c62e971d7bd86ffa79a0e"
+  },
+  {
+   "photo_id": 1293,
+   "person": "李兰迪",
+   "styleTags": [
+    "格纹衬衫",
+    "短裙",
+    "自然笑",
+    "日常"
+   ],
+   "note": "03:31批",
+   "width": 1080,
+   "height": 1920,
+   "image_url": "https://t17.market.xiaomi.com/thumbnail/jpeg/w1080/ThemeMarket/092d2859c92584e478cee325b010deee8c41f60d5",
+   "file": null,
+   "sha256": "edf919e0acaba87c25bb2240f100234049afc5283b825a62083aa7df5edd1d8d"
   }
  ],
- "total": 258,
- "generatedAt": "2026-12-18T19:50:55.695176+00:00"
+ "total": 262,
+ "generatedAt": "2026-12-18T20:13:11.414038+00:00"
 }
