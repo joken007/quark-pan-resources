@@ -12392,12 +12392,100 @@
    "message_id": 1156,
    "sent_at": "2026-12-18T11:00:28.460139+00:00",
    "sha256": "baf85fc6b3d0adba6d6ef8582c476f2300cc04e6716a4d7d36f1b8a46c99f075"
+  },
+  "1156": {
+   "person": "张子枫",
+   "styleTags": [
+    "露肩",
+    "短发",
+    "肩颈线条"
+   ],
+   "message_id": 1157,
+   "sent_at": "2026-12-18T11:29:43.925078+00:00",
+   "sha256": "eab036e5d4a7875a1bee77cc8fa32d76b8014403e9488eeffab28b5f838aa03b"
+  },
+  "1159": {
+   "person": "章若楠",
+   "styleTags": [
+    "近景",
+    "自然光",
+    "肩颈线条"
+   ],
+   "message_id": 1158,
+   "sent_at": "2026-12-18T11:29:53.426939+00:00",
+   "sha256": "785003638faec119ab110500cb7043e307d38391201a238f2b14b97e2622fb8b"
+  },
+  "1163": {
+   "person": "章若楠",
+   "styleTags": [
+    "日常",
+    "自然光",
+    "长发"
+   ],
+   "message_id": 1159,
+   "sent_at": "2026-12-18T11:29:53.426939+00:00",
+   "sha256": "5dd495f5f9bd1b2e8dc508789a20eeab77adf67f6a021e10dc0d8978153d2009"
+  },
+  "1160": {
+   "person": "欧阳娜娜",
+   "styleTags": [
+    "针织",
+    "居家",
+    "肩颈线条"
+   ],
+   "message_id": 1160,
+   "sent_at": "2026-12-18T11:30:05.000701+00:00",
+   "sha256": "53fca48b754b387fbee834c9d35b31798ce8cbf4063d75fe65e053b34588985c"
+  },
+  "1164": {
+   "person": "欧阳娜娜",
+   "styleTags": [
+    "针织",
+    "居家",
+    "长发"
+   ],
+   "message_id": 1161,
+   "sent_at": "2026-12-18T11:30:05.000701+00:00",
+   "sha256": "df1184a788d1495a0c15b60acafaf6191776cc9a4f15d3e46a43637f3e12ebc8"
+  },
+  "1161": {
+   "person": "谭松韵",
+   "styleTags": [
+    "吊带",
+    "肩颈线条",
+    "近景"
+   ],
+   "message_id": 1162,
+   "sent_at": "2026-12-18T11:31:00.887833+00:00",
+   "sha256": "6e3c98ad9c7b1ba9c3c52dbae41b3dd5055351cbc8b5856e4d3ce456815358dc"
+  },
+  "1162": {
+   "person": "谭松韵",
+   "styleTags": [
+    "露背",
+    "回眸",
+    "肩颈线条"
+   ],
+   "message_id": 1163,
+   "sent_at": "2026-12-18T11:31:00.887833+00:00",
+   "sha256": "d16ce3064c731795cfbfe42222a0b896c18eef4fc36491687520feb281db9e80"
+  },
+  "1165": {
+   "person": "谭松韵",
+   "styleTags": [
+    "吊带",
+    "长裙",
+    "自然光"
+   ],
+   "message_id": 1164,
+   "sent_at": "2026-12-18T11:31:00.887833+00:00",
+   "sha256": "75f3182b3eb7a4226701f4fb9388e42b11fa3a5d21426db8610ae0ff81a69ccb"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-18T10:57:28.537238+00:00"
+   "at": "2026-12-18T11:28:27.551106+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -12405,11 +12493,7 @@
   },
   "1148": {
    "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
-   "at": "2026-12-18T10:58:53.578247+00:00"
-  },
-  "1156": {
-   "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
-   "at": "2026-12-18T11:00:16.587230+00:00"
+   "at": "2026-12-18T11:29:35.122613+00:00"
   }
  }
 }
