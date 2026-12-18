@@ -13922,12 +13922,151 @@
    "message_id": 1291,
    "sent_at": "2026-12-18T20:14:51.529790+00:00",
    "sha256": "edf919e0acaba87c25bb2240f100234049afc5283b825a62083aa7df5edd1d8d"
+  },
+  "1291": {
+   "person": "赵今麦",
+   "styleTags": [
+    "肩颈线条",
+    "露肩",
+    "近景",
+    "自然光"
+   ],
+   "message_id": 1292,
+   "sent_at": "2026-12-18T20:41:33.750207+00:00",
+   "sha256": "2fc3d67c5a43766244a6026b5a67d1f9dc066aa5a7ed952df747d768f16a39a3"
+  },
+  "1294": {
+   "person": "周也",
+   "styleTags": [
+    "吊带",
+    "肩颈线条",
+    "近景",
+    "自然光"
+   ],
+   "message_id": 1293,
+   "sent_at": "2026-12-18T20:41:48.750227+00:00",
+   "sha256": "3a0005e7026099387ed36df0185c21d6abfcda79f50815aee7bae06d86a2ffe8"
+  },
+  "1295": {
+   "person": "周也",
+   "styleTags": [
+    "日常",
+    "自然笑",
+    "长发"
+   ],
+   "message_id": 1294,
+   "sent_at": "2026-12-18T20:41:48.750227+00:00",
+   "sha256": "a236435ae84b97613a77db64f84ebb5f18dc570ff4a4f75021350e76c131730b"
+  },
+  "1296": {
+   "person": "周也",
+   "styleTags": [
+    "吊带",
+    "肩颈线条",
+    "近景"
+   ],
+   "message_id": 1295,
+   "sent_at": "2026-12-18T20:41:48.750227+00:00",
+   "sha256": "827e165cbc82066343300cf5905a667842350a12264feca8f867587e2455b936"
+  },
+  "1297": {
+   "person": "周也",
+   "styleTags": [
+    "吊带",
+    "碎花裙",
+    "肩颈线条",
+    "近景"
+   ],
+   "message_id": 1296,
+   "sent_at": "2026-12-18T20:41:48.750227+00:00",
+   "sha256": "0cfb2187a3a3af17aec263f02687dbca29fc67cd791f7165d609a6c3e6a7844e"
+  },
+  "1298": {
+   "person": "周也",
+   "styleTags": [
+    "海边",
+    "白T恤",
+    "日常",
+    "自然光"
+   ],
+   "message_id": 1297,
+   "sent_at": "2026-12-18T20:41:48.750227+00:00",
+   "sha256": "dd643aaed2098a1e2733afb7649a2bde7b0becc5a9aa5d5a638e57785d6dfdd3"
+  },
+  "1299": {
+   "person": "张婧仪",
+   "styleTags": [
+    "近景",
+    "清透淡妆",
+    "花",
+    "日常"
+   ],
+   "message_id": 1298,
+   "sent_at": "2026-12-18T20:41:56.038098+00:00",
+   "sha256": "e2b6437d46a6f82ccf47ee25f10ae75335df5529f07625faf7bfcf1a335c8829"
+  },
+  "1300": {
+   "person": "李一桐",
+   "styleTags": [
+    "抹胸",
+    "肩颈线条",
+    "花",
+    "近景"
+   ],
+   "message_id": 1299,
+   "sent_at": "2026-12-18T20:42:09.384942+00:00",
+   "sha256": "67213905d5c73c228fa01a22173270536d7b1ec02fe2e9a37d5045875df678f7"
+  },
+  "1301": {
+   "person": "李一桐",
+   "styleTags": [
+    "牛仔外套",
+    "自然笑",
+    "日常"
+   ],
+   "message_id": 1300,
+   "sent_at": "2026-12-18T20:42:09.384942+00:00",
+   "sha256": "8e298772b6039d222615b8db9323e7589c1b6698adbb2666444b66fe0ef0ba7d"
+  },
+  "1302": {
+   "person": "李一桐",
+   "styleTags": [
+    "抹胸",
+    "肩颈线条",
+    "近景"
+   ],
+   "message_id": 1301,
+   "sent_at": "2026-12-18T20:42:09.384942+00:00",
+   "sha256": "a9bb7bf5e7803e4f7c8a8a64545c3a9ac3accdd90358103f459e277da239c238"
+  },
+  "1303": {
+   "person": "李一桐",
+   "styleTags": [
+    "针织开衫",
+    "短裙",
+    "坐姿"
+   ],
+   "message_id": 1302,
+   "sent_at": "2026-12-18T20:42:09.384942+00:00",
+   "sha256": "891a26174615ae4cd85ca0ce740bc9e4cf7bc3de1cfe7c70c3b049995de2c81e"
+  },
+  "1304": {
+   "person": "李一桐",
+   "styleTags": [
+    "露肩",
+    "肩颈线条",
+    "近景",
+    "清透淡妆"
+   ],
+   "message_id": 1303,
+   "sent_at": "2026-12-18T20:42:09.384942+00:00",
+   "sha256": "f287f36ee8b641879bd083880ec4e5bb99d403673a85489d97df820fc875a65a"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-18T20:13:32.943054+00:00"
+   "at": "2026-12-18T20:41:20.322219+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -13935,11 +14074,7 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-18T20:13:37.088954+00:00"
-  },
-  "1291": {
-   "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
-   "at": "2026-12-18T20:14:43.106922+00:00"
+   "at": "2026-12-18T20:41:24.440677+00:00"
   }
  }
 }
