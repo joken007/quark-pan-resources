@@ -12996,24 +12996,159 @@
    "message_id": 1211,
    "sent_at": "2026-12-18T13:32:50.609237+00:00",
    "sha256": "b6404c93d41262bae65e7d6535946231e8298a851752cbd014d02d2d8df636a4"
+  },
+  "1179": {
+   "person": "赵今麦",
+   "styleTags": [
+    "吊带",
+    "肩颈线条",
+    "长裙"
+   ],
+   "message_id": 1212,
+   "sent_at": "2026-12-18T13:53:02.163587+00:00",
+   "sha256": "49007fde8e24555ef7838331ee9c9634124003e253bb723ad22c49c649831f1a"
+  },
+  "1212": {
+   "person": "鞠婧祎",
+   "styleTags": [
+    "吊带",
+    "露腰",
+    "牛仔裤"
+   ],
+   "message_id": 1213,
+   "sent_at": "2026-12-18T13:53:11.555655+00:00",
+   "sha256": "027a788bfa50e2c0bbc144858bde27f9ddd0c716459c1c598c9f9bd50ba511b5"
+  },
+  "1214": {
+   "person": "刘亦菲",
+   "styleTags": [
+    "白T恤",
+    "牛仔裤",
+    "自然光"
+   ],
+   "message_id": 1214,
+   "sent_at": "2026-12-18T13:53:34.309504+00:00",
+   "sha256": "e06bdf85205313610a00c8e40d8fcda8b32f10fda6d486185e58f89a2930c6a1"
+  },
+  "1215": {
+   "person": "刘亦菲",
+   "styleTags": [
+    "露腰",
+    "短裙",
+    "肩颈线条"
+   ],
+   "message_id": 1215,
+   "sent_at": "2026-12-18T13:53:34.309504+00:00",
+   "sha256": "47fc9c7160dc29715b346d10a7be0973c874b045b14552ea7189a04bad5968c3"
+  },
+  "1216": {
+   "person": "刘亦菲",
+   "styleTags": [
+    "近景",
+    "肩颈线条",
+    "日常"
+   ],
+   "message_id": 1216,
+   "sent_at": "2026-12-18T13:53:34.309504+00:00",
+   "sha256": "8121cce7ad5f37bfa03b0bbc5da68f6f9f86b0e79e7d36c1aa47939889ea001e"
+  },
+  "1217": {
+   "person": "迪丽热巴",
+   "styleTags": [
+    "抹胸",
+    "肩颈线条",
+    "花"
+   ],
+   "message_id": 1217,
+   "sent_at": "2026-12-18T13:54:15.021791+00:00",
+   "sha256": "20deb891a8b6260c4d45dc06bc5ca7dde041c8806e039c54342914a918aae0a3"
+  },
+  "1218": {
+   "person": "迪丽热巴",
+   "styleTags": [
+    "短裤",
+    "日常",
+    "蹲姿"
+   ],
+   "message_id": 1218,
+   "sent_at": "2026-12-18T13:54:15.021791+00:00",
+   "sha256": "14642c9e68ecd25f8d88f3eb9b6fd1b2ea0203a897defe34e0dd96accaf7fe3e"
+  },
+  "1219": {
+   "person": "迪丽热巴",
+   "styleTags": [
+    "近景",
+    "日常",
+    "居家"
+   ],
+   "message_id": 1219,
+   "sent_at": "2026-12-18T13:54:15.021791+00:00",
+   "sha256": "cb308d2c957f176400295650042945f9371cb45aa3f3df81b2fcf364c862fc26"
+  },
+  "1220": {
+   "person": "赵丽颖",
+   "styleTags": [
+    "短裙",
+    "日常",
+    "自然光"
+   ],
+   "message_id": 1220,
+   "sent_at": "2026-12-18T13:54:22.082986+00:00",
+   "sha256": "85c740c7e9734f02318747548d0f98eddb6cbc5a9e8435ccecd49475cdf17e3f"
+  },
+  "1221": {
+   "person": "赵丽颖",
+   "styleTags": [
+    "吊带",
+    "短发",
+    "肩颈线条"
+   ],
+   "message_id": 1221,
+   "sent_at": "2026-12-18T13:54:22.082986+00:00",
+   "sha256": "0ef4d392f7adbf82b0f35d19b3c47578d1fee1b62cd6be23b9a19db0258b7f8c"
+  },
+  "1222": {
+   "person": "赵丽颖",
+   "styleTags": [
+    "露肩",
+    "针织",
+    "肩颈线条"
+   ],
+   "message_id": 1222,
+   "sent_at": "2026-12-18T13:54:22.082986+00:00",
+   "sha256": "a4e9a692a3c3c94f72561c939ae40655be3129c0594949f1ac357ea16a3a1232"
+  },
+  "1223": {
+   "person": "倪妮",
+   "styleTags": [
+    "吊带",
+    "短发",
+    "肩颈线条"
+   ],
+   "message_id": 1223,
+   "sent_at": "2026-12-18T13:54:32.328505+00:00",
+   "sha256": "1d29a2ea37f1703e6bee1faeb5e6b2bfd406dd6076a4e2a28439d5391e4ff49b"
+  },
+  "1224": {
+   "person": "倪妮",
+   "styleTags": [
+    "露背",
+    "背影",
+    "牛仔裤"
+   ],
+   "message_id": 1224,
+   "sent_at": "2026-12-18T13:54:32.328505+00:00",
+   "sha256": "2b42a3bf0f8c1ff54d2b8358fb250c3992bca3e51248a2dbffadcca60f6bdfa1"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-18T13:29:48.436071+00:00"
+   "at": "2026-12-18T13:52:55.892550+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
    "at": "2026-12-18T08:14:53.948862+00:00"
-  },
-  "1179": {
-   "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-18T13:30:11.817727+00:00"
-  },
-  "1212": {
-   "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
-   "at": "2026-12-18T13:32:40.275723+00:00"
   }
  }
 }
