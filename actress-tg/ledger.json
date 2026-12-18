@@ -11430,20 +11430,230 @@
    "message_id": 1066,
    "sent_at": "2026-12-18T07:56:30.055068+00:00",
    "sha256": "b2ecbed876fe69db306d0cc6b1560ffd94fde7ad12d4bab123232ffe9c75e31e"
+  },
+  "1066": {
+   "person": "张子枫",
+   "styleTags": [
+    "吊带",
+    "短发",
+    "肩颈线条"
+   ],
+   "message_id": 1067,
+   "sent_at": "2026-12-18T08:12:47.815120+00:00",
+   "sha256": "83d36c9929942629d11c4590776ef755230616efa62a777e4a218af8ad94fdf6"
+  },
+  "1070": {
+   "person": "章若楠",
+   "styleTags": [
+    "吊带",
+    "短裙",
+    "肩颈线条"
+   ],
+   "message_id": 1068,
+   "sent_at": "2026-12-18T08:14:31.964422+00:00",
+   "sha256": "64cf7982659c08d0bad5184719fae0bacbe0374b045d1f5b54c080bd860ef08b"
+  },
+  "1071": {
+   "person": "章若楠",
+   "styleTags": [
+    "牛仔裤",
+    "肩颈线条"
+   ],
+   "message_id": 1069,
+   "sent_at": "2026-12-18T08:14:31.964422+00:00",
+   "sha256": "2228c9a801a594fd088d57572aebca59b6fbe3190f345d67b4a7a5077c7d410c"
+  },
+  "1072": {
+   "person": "章若楠",
+   "styleTags": [
+    "抹胸",
+    "长裙",
+    "肩颈线条"
+   ],
+   "message_id": 1070,
+   "sent_at": "2026-12-18T08:14:31.964422+00:00",
+   "sha256": "4f2483ac952182830961c01fbe9c20ba22200c8668738060ff0accc5628e1d05"
+  },
+  "1073": {
+   "person": "章若楠",
+   "styleTags": [
+    "露肩",
+    "吊带",
+    "肩颈线条"
+   ],
+   "message_id": 1071,
+   "sent_at": "2026-12-18T08:14:31.964422+00:00",
+   "sha256": "63fc6153eb4328afb4d52b53ecf3a58423135cfe1d6b046ecc9ce23770fd82fa"
+  },
+  "1075": {
+   "person": "赵今麦",
+   "styleTags": [
+    "吊带",
+    "肩颈线条"
+   ],
+   "message_id": 1072,
+   "sent_at": "2026-12-18T08:14:49.299643+00:00",
+   "sha256": "131f722c55630fb20399afcdaeaa4c559c8ca0d174742083f9f846b1dfc758bf"
+  },
+  "1076": {
+   "person": "赵今麦",
+   "styleTags": [
+    "抹胸",
+    "长裙",
+    "肩颈线条"
+   ],
+   "message_id": 1073,
+   "sent_at": "2026-12-18T08:14:49.299643+00:00",
+   "sha256": "4335a0f714211dcbbeec2b5edcbf7c1ca31a60cf376906d7dbf85f21e1c8dcb2"
+  },
+  "1077": {
+   "person": "赵今麦",
+   "styleTags": [
+    "吊带",
+    "长裙",
+    "肩颈线条"
+   ],
+   "message_id": 1074,
+   "sent_at": "2026-12-18T08:14:49.299643+00:00",
+   "sha256": "82e6ccccd7ae3fee6403c8d6198cc28dc03a5f3a45e34d85f4641e6bc236c2e9"
+  },
+  "1078": {
+   "person": "赵今麦",
+   "styleTags": [
+    "露背",
+    "露腰",
+    "牛仔裤",
+    "肩颈线条"
+   ],
+   "message_id": 1075,
+   "sent_at": "2026-12-18T08:14:49.299643+00:00",
+   "sha256": "af11088e85f2b80360c0b3a8294960991b8203e464ab9b041cea91a8b29c6915"
+  },
+  "1079": {
+   "person": "赵今麦",
+   "styleTags": [
+    "露肩",
+    "肩颈线条"
+   ],
+   "message_id": 1076,
+   "sent_at": "2026-12-18T08:14:49.299643+00:00",
+   "sha256": "2139796d37c19376543deb6e4a96b200ed9ed0d35a610f780953dc81ed4fbafd"
+  },
+  "1081": {
+   "person": "周也",
+   "styleTags": [
+    "抹胸",
+    "短裙",
+    "露背",
+    "肩颈线条"
+   ],
+   "message_id": 1077,
+   "sent_at": "2026-12-18T08:15:02.333909+00:00",
+   "sha256": "6425ed17ce0fa5f3d87e7b2c5b6ec6cf896c1bc0815ef688254d3a1d86fb1994"
+  },
+  "1082": {
+   "person": "周也",
+   "styleTags": [
+    "抹胸",
+    "短发",
+    "肩颈线条"
+   ],
+   "message_id": 1078,
+   "sent_at": "2026-12-18T08:15:02.333909+00:00",
+   "sha256": "adb9c994c3a25c2f316f3ff8c5ebfdee9ff00f5de29de1cdd3f8a8d109237df8"
+  },
+  "1083": {
+   "person": "周也",
+   "styleTags": [
+    "露腰",
+    "牛仔裤",
+    "肩颈线条"
+   ],
+   "message_id": 1079,
+   "sent_at": "2026-12-18T08:15:02.333909+00:00",
+   "sha256": "5a6aeda1788d0559c97de1f5db992fa48039be6b92d5e1a6070b56942ffc1097"
+  },
+  "1084": {
+   "person": "周也",
+   "styleTags": [
+    "吊带",
+    "短裙",
+    "肩颈线条"
+   ],
+   "message_id": 1080,
+   "sent_at": "2026-12-18T08:15:02.333909+00:00",
+   "sha256": "88f997e5bd4f24c293a351309196f284981644a1155e1db3a3652c5b9c7fd2fe"
+  },
+  "1085": {
+   "person": "李一桐",
+   "styleTags": [
+    "露肩",
+    "肩颈线条"
+   ],
+   "message_id": 1081,
+   "sent_at": "2026-12-18T08:16:03.857974+00:00",
+   "sha256": "eee27905b2618b04353873f4100b75b200e3f1833cc2c483247792bd900fe157"
+  },
+  "1086": {
+   "person": "李一桐",
+   "styleTags": [
+    "露腰",
+    "牛仔裤",
+    "肩颈线条"
+   ],
+   "message_id": 1082,
+   "sent_at": "2026-12-18T08:16:03.857974+00:00",
+   "sha256": "f5be2ce4e7f68cd5f9fac0eb8744158283737c4f66d644e369ddebcc16dac131"
+  },
+  "1087": {
+   "person": "李一桐",
+   "styleTags": [
+    "吊带",
+    "露背",
+    "肩颈线条"
+   ],
+   "message_id": 1083,
+   "sent_at": "2026-12-18T08:16:03.857974+00:00",
+   "sha256": "6a10e46da4e7bae5bc1338a61a5a8234f052f4f1763c42d7a1aa1d0488c8a393"
+  },
+  "1088": {
+   "person": "李一桐",
+   "styleTags": [
+    "露肩",
+    "肩颈线条"
+   ],
+   "message_id": 1084,
+   "sent_at": "2026-12-18T08:16:03.857974+00:00",
+   "sha256": "4690a17e901d99ef3fe85ad0f67464b01ace19c914dd92662ba4ccf06963c023"
+  },
+  "1089": {
+   "person": "李一桐",
+   "styleTags": [
+    "露肩",
+    "短发",
+    "肩颈线条"
+   ],
+   "message_id": 1085,
+   "sent_at": "2026-12-18T08:16:03.857974+00:00",
+   "sha256": "8edfc4914ecb3f279bca2441af58761eb5eae8197756103db7b4cc2fdfe8bc9f"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-18T07:52:58.546574+00:00"
-  },
-  "1066": {
-   "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
-   "at": "2026-12-18T07:55:25.599671+00:00"
+   "at": "2026-12-18T08:11:32.636378+00:00"
   },
   "1069": {
    "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
-   "at": "2026-12-18T07:56:27.886470+00:00"
+   "at": "2026-12-18T08:12:39.114582+00:00"
+  },
+  "1074": {
+   "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
+   "at": "2026-12-18T08:13:58.174867+00:00"
+  },
+  "1080": {
+   "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
+   "at": "2026-12-18T08:14:53.948862+00:00"
   }
  }
 }
