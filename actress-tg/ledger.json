@@ -13802,12 +13802,96 @@
    "message_id": 1281,
    "sent_at": "2026-12-18T19:26:59.307572+00:00",
    "sha256": "e5b4038317b15876bd897ebfed2d33ac6f9b3e4ba493deded601f19bab5ff8ac"
+  },
+  "1278": {
+   "person": "祝绪丹",
+   "styleTags": [
+    "露肩",
+    "肩颈线条",
+    "近景"
+   ],
+   "message_id": 1282,
+   "sent_at": "2026-12-18T19:51:33.842673+00:00",
+   "sha256": "648bf8bb568736a9a09a0e0db6c3dda9a7f939335fcb2a6e7cb7955e097cc0cb"
+  },
+  "1284": {
+   "person": "章若楠",
+   "styleTags": [
+    "日常",
+    "自然光",
+    "长发",
+    "清透淡妆"
+   ],
+   "message_id": 1283,
+   "sent_at": "2026-12-18T19:51:44.807297+00:00",
+   "sha256": "be74c0a35d09e48de6136d23ffa3d02e42ad98d4dc588a68c07cf0847908687a"
+  },
+  "1285": {
+   "person": "章若楠",
+   "styleTags": [
+    "肩颈线条",
+    "日常",
+    "自然光",
+    "长发"
+   ],
+   "message_id": 1284,
+   "sent_at": "2026-12-18T19:51:44.807297+00:00",
+   "sha256": "c1298afa845ef4efd939397d6100a6c9078be5ebdeef5d7c344fd7f11409c198"
+  },
+  "1286": {
+   "person": "章若楠",
+   "styleTags": [
+    "格纹衬衫",
+    "日常",
+    "自然笑",
+    "短裤"
+   ],
+   "message_id": 1285,
+   "sent_at": "2026-12-18T19:51:44.807297+00:00",
+   "sha256": "18629f7d8825af9377b33c5aa7aa05a00a2b884c31b31e3f9626ca926d03f248"
+  },
+  "1287": {
+   "person": "关晓彤",
+   "styleTags": [
+    "吊带",
+    "肩颈线条",
+    "近景",
+    "清透淡妆"
+   ],
+   "message_id": 1286,
+   "sent_at": "2026-12-18T19:51:51.552526+00:00",
+   "sha256": "3a206b473575ceb9e73b6e22e16499a2f8ea765da2f9a859e9b3864a07e0f163"
+  },
+  "1288": {
+   "person": "欧阳娜娜",
+   "styleTags": [
+    "近景",
+    "针织",
+    "清透淡妆",
+    "长发"
+   ],
+   "message_id": 1287,
+   "sent_at": "2026-12-18T19:52:00.488942+00:00",
+   "sha256": "3f1044864b731288bcc5626913a6992c8817c8a0a6eb9884acd67d2873346157"
+  },
+  "1289": {
+   "person": "欧阳娜娜",
+   "styleTags": [
+    "牛仔裤",
+    "牛仔外套",
+    "日常",
+    "街道",
+    "自然笑"
+   ],
+   "message_id": 1288,
+   "sent_at": "2026-12-18T19:52:00.488942+00:00",
+   "sha256": "de95785205df64c62a55a1f6fa5a33fa07d2e8c7320ce5bfe0296e79490f75cb"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-18T19:25:13.465218+00:00"
+   "at": "2026-12-18T19:51:20.449227+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -13815,11 +13899,7 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-18T19:25:17.613333+00:00"
-  },
-  "1278": {
-   "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
-   "at": "2026-12-18T19:26:45.848220+00:00"
+   "at": "2026-12-18T19:51:24.560263+00:00"
   }
  }
 }
