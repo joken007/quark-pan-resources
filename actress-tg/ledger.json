@@ -13886,12 +13886,48 @@
    "message_id": 1288,
    "sent_at": "2026-12-18T19:52:00.488942+00:00",
    "sha256": "de95785205df64c62a55a1f6fa5a33fa07d2e8c7320ce5bfe0296e79490f75cb"
+  },
+  "1290": {
+   "person": "赵今麦",
+   "styleTags": [
+    "近景",
+    "清透淡妆",
+    "白T恤",
+    "日常"
+   ],
+   "message_id": 1289,
+   "sent_at": "2026-12-18T20:14:45.520186+00:00",
+   "sha256": "1ae09a9f213516127a999023c835eeda50a85d85fddca2d86b7d03ca72b13bb7"
+  },
+  "1292": {
+   "person": "赵今麦",
+   "styleTags": [
+    "肩颈线条",
+    "露肩",
+    "近景",
+    "清透淡妆"
+   ],
+   "message_id": 1290,
+   "sent_at": "2026-12-18T20:14:45.520186+00:00",
+   "sha256": "d4f3427bf0e8fd10a1bd7fdfc722fd8f4f582fcb553c62e971d7bd86ffa79a0e"
+  },
+  "1293": {
+   "person": "李兰迪",
+   "styleTags": [
+    "格纹衬衫",
+    "短裙",
+    "自然笑",
+    "日常"
+   ],
+   "message_id": 1291,
+   "sent_at": "2026-12-18T20:14:51.529790+00:00",
+   "sha256": "edf919e0acaba87c25bb2240f100234049afc5283b825a62083aa7df5edd1d8d"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-18T19:51:20.449227+00:00"
+   "at": "2026-12-18T20:13:32.943054+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -13899,7 +13935,11 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-18T19:51:24.560263+00:00"
+   "at": "2026-12-18T20:13:37.088954+00:00"
+  },
+  "1291": {
+   "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
+   "at": "2026-12-18T20:14:43.106922+00:00"
   }
  }
 }
