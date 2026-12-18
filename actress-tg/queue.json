@@ -3452,8 +3452,104 @@
    "image_url": "https://bizhiwo.com/wp-content/uploads/2026/10/bz004476.jpg",
    "file": null,
    "sha256": "bf449027ae71191fc7240addcbcffd6d780f76e8f2599f097852d8d7664d47d1"
+  },
+  {
+   "photo_id": 1262,
+   "person": "祝绪丹",
+   "styleTags": [
+    "露肩",
+    "肩颈线条",
+    "长发",
+    "近景"
+   ],
+   "note": "01:01批",
+   "width": 2000,
+   "height": 2667,
+   "image_url": "https://img.crd.cn/upload/article/202309210415085161a5f9.jpg",
+   "file": null,
+   "sha256": "bd4c48c4ac16d2b6b190680fc7d6ff5a0ab0c4df6cdbc969dc16d58e8a19a91d"
+  },
+  {
+   "photo_id": 1263,
+   "person": "祝绪丹",
+   "styleTags": [
+    "吊带",
+    "露腰",
+    "肩颈线条",
+    "自然笑"
+   ],
+   "note": "01:01批",
+   "width": 2644,
+   "height": 3964,
+   "image_url": "https://pic.rmb.bdstatic.com/bjh/240416/30d2a197cda6b5e518c7b06afceb18649852.jpeg",
+   "file": null,
+   "sha256": "35dc72401f3f3c8a9ab75cdb9721ae1fa9511e52ed0dcef0a38086c38c6d8756"
+  },
+  {
+   "photo_id": 1264,
+   "person": "祝绪丹",
+   "styleTags": [
+    "抹胸",
+    "肩颈线条",
+    "近景",
+    "长发"
+   ],
+   "note": "01:01批",
+   "width": 2250,
+   "height": 3868,
+   "image_url": "https://pic.rmb.bdstatic.com/bjh/241123/news/1908b616dfd86e1247bc9e458742f087940.jpeg",
+   "file": null,
+   "sha256": "f1ff56b288d9c1fb4b844a87e9214217828e4e20c8720818ac445d618e0608f9"
+  },
+  {
+   "photo_id": 1265,
+   "person": "祝绪丹",
+   "styleTags": [
+    "近景",
+    "长发",
+    "自然笑",
+    "日常"
+   ],
+   "note": "01:01批",
+   "width": 2000,
+   "height": 1334,
+   "image_url": "https://pic.rmb.bdstatic.com/bjh/f63e581ec1dc0629e95e3120fc1f3e76.jpeg",
+   "file": null,
+   "sha256": "519590495bec78a5af625a39fa69224ffa0369b98bcfd0a79b045843e69757b0"
+  },
+  {
+   "photo_id": 1266,
+   "person": "祝绪丹",
+   "styleTags": [
+    "吊带",
+    "肩颈线条",
+    "近景",
+    "日常"
+   ],
+   "note": "01:01批",
+   "width": 2000,
+   "height": 1258,
+   "image_url": "https://p6.itc.cn/images01/20230804/bee3755ba71e4eb3b3051622c2f506f0.jpeg",
+   "file": null,
+   "sha256": "f0163b0cde49b7221ce84a839131eeeb42679d4d3198f955b7865365b70c70b7"
+  },
+  {
+   "photo_id": 1267,
+   "person": "欧阳娜娜",
+   "styleTags": [
+    "碎花裙",
+    "回眸",
+    "自然光",
+    "留白"
+   ],
+   "note": "01:01批",
+   "width": 1242,
+   "height": 2688,
+   "image_url": "https://img.win3000.com/m00/91/59/c128983d6ce3fc8f031e2d9f6e877837.jpg",
+   "file": null,
+   "sha256": "5a428164e82e9e969111df8b364e071b66398ca82ea588089ba5a9b7e26daedf"
   }
  ],
- "total": 230,
- "generatedAt": "2026-12-18T17:04:45.948826+00:00"
+ "total": 236,
+ "generatedAt": "2026-12-18T17:55:40.724505+00:00"
 }
