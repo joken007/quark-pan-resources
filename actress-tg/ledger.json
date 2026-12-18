@@ -13139,12 +13139,89 @@
    "message_id": 1224,
    "sent_at": "2026-12-18T13:54:32.328505+00:00",
    "sha256": "2b42a3bf0f8c1ff54d2b8358fb250c3992bca3e51248a2dbffadcca60f6bdfa1"
+  },
+  "1225": {
+   "person": "金高银",
+   "styleTags": [
+    "短发",
+    "牛仔外套",
+    "近景"
+   ],
+   "message_id": 1225,
+   "sent_at": "2026-12-18T14:51:13.269763+00:00",
+   "sha256": "2dd25dda28684830a9f8463f9ea1476ed3422dedbc9395449eda6f0756772477"
+  },
+  "1226": {
+   "person": "高允真",
+   "styleTags": [
+    "吊带",
+    "居家",
+    "近景"
+   ],
+   "message_id": 1226,
+   "sent_at": "2026-12-18T14:51:23.573843+00:00",
+   "sha256": "6324ceee2a7b1fa19351b1a0bf8e85f1fab0c74964e44897d3156dca251707c3"
+  },
+  "1227": {
+   "person": "高允真",
+   "styleTags": [
+    "吊带",
+    "露腰",
+    "牛仔裤"
+   ],
+   "message_id": 1227,
+   "sent_at": "2026-12-18T14:51:23.573843+00:00",
+   "sha256": "4e153825f74199e0448bbaa351617db99aba47cb86417f19a39aeacce49881fb"
+  },
+  "1228": {
+   "person": "高允真",
+   "styleTags": [
+    "露肩",
+    "针织",
+    "肩颈线条"
+   ],
+   "message_id": 1228,
+   "sent_at": "2026-12-18T14:51:23.573843+00:00",
+   "sha256": "9960aaaf7e28061286123d207dde9a612eb3fe09467be4d9731f4fad9eb2e4bf"
+  },
+  "1229": {
+   "person": "高允真",
+   "styleTags": [
+    "吊带",
+    "长裙",
+    "肩颈线条"
+   ],
+   "message_id": 1229,
+   "sent_at": "2026-12-18T14:51:23.573843+00:00",
+   "sha256": "74f0c6a2377d8285bb2ebc9d2304e9af68054dd253d1e76d60b9b0710c279377"
+  },
+  "1230": {
+   "person": "宋雨琦",
+   "styleTags": [
+    "吊带",
+    "露腰",
+    "肩颈线条"
+   ],
+   "message_id": 1230,
+   "sent_at": "2026-12-18T14:51:32.689365+00:00",
+   "sha256": "0b147fb4a235a1c6535c9ee66fb37d5ab8de18552fa59be12f06ed1041c0a9b7"
+  },
+  "1231": {
+   "person": "宋雨琦",
+   "styleTags": [
+    "沙发",
+    "日常",
+    "近景"
+   ],
+   "message_id": 1231,
+   "sent_at": "2026-12-18T14:51:32.689365+00:00",
+   "sha256": "b85614dcce1f39428d7d98f8d09dcb97e432e630c2d21cf7d5e18b6fe9e40d8c"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-18T13:52:55.892550+00:00"
+   "at": "2026-12-18T14:51:06.212951+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
