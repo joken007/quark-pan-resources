@@ -12688,12 +12688,100 @@
    "message_id": 1183,
    "sent_at": "2026-12-18T12:28:12.513193+00:00",
    "sha256": "04595d907b4683fb7fa12ccb28eb573cdba9a90f48549af59c8a4c3899ce357a"
+  },
+  "1186": {
+   "person": "张雪迎",
+   "styleTags": [
+    "吊带",
+    "长裙",
+    "肩颈线条"
+   ],
+   "message_id": 1184,
+   "sent_at": "2026-12-18T13:05:32.805076+00:00",
+   "sha256": "69501696337f038d5dee7d42d8be10c369b6f4d3e9f410f7dfaeb01625bcd869"
+  },
+  "1190": {
+   "person": "张雪迎",
+   "styleTags": [
+    "针织",
+    "牛仔裤",
+    "露腰",
+    "日常"
+   ],
+   "message_id": 1185,
+   "sent_at": "2026-12-18T13:05:32.805076+00:00",
+   "sha256": "28489abb4a3e1c4fca2b270b37916f61fe5cf6e7c8002217251a7caabf8ac9cf"
+  },
+  "1187": {
+   "person": "李兰迪",
+   "styleTags": [
+    "短发",
+    "吊带",
+    "肩颈线条"
+   ],
+   "message_id": 1186,
+   "sent_at": "2026-12-18T13:05:43.715401+00:00",
+   "sha256": "908f3aa967ca1fa2c407932a77c21a96fb75ec2527c5fca4585692ca19964a16"
+  },
+  "1188": {
+   "person": "李兰迪",
+   "styleTags": [
+    "日常",
+    "白衬衫",
+    "自然光"
+   ],
+   "message_id": 1187,
+   "sent_at": "2026-12-18T13:05:43.715401+00:00",
+   "sha256": "5cd663d4f0fc10689bfa53940790a5eaf0d535d62f2334573dd28f80d17d0f1a"
+  },
+  "1189": {
+   "person": "谭松韵",
+   "styleTags": [
+    "针织",
+    "日常",
+    "自然光"
+   ],
+   "message_id": 1188,
+   "sent_at": "2026-12-18T13:05:56.604556+00:00",
+   "sha256": "52a648434da8938f50eef44556dc4874daedaed055d5b16a7e389739de9874c5"
+  },
+  "1191": {
+   "person": "谭松韵",
+   "styleTags": [
+    "衬衫",
+    "日常"
+   ],
+   "message_id": 1189,
+   "sent_at": "2026-12-18T13:05:56.604556+00:00",
+   "sha256": "f9957d827a93fb8a2ad3fa5f1cf9e8c704718207389681a9dbd3165ffc622ee6"
+  },
+  "1192": {
+   "person": "谭松韵",
+   "styleTags": [
+    "日常",
+    "自然光",
+    "自然笑"
+   ],
+   "message_id": 1190,
+   "sent_at": "2026-12-18T13:05:56.604556+00:00",
+   "sha256": "29055be4fd2e23eb28adc97a171eae5cdf85f5fc61ff5b0ab9d695245de54e74"
+  },
+  "1193": {
+   "person": "谭松韵",
+   "styleTags": [
+    "日常",
+    "白T恤",
+    "自然光"
+   ],
+   "message_id": 1191,
+   "sent_at": "2026-12-18T13:05:56.604556+00:00",
+   "sha256": "b7b7af6b57e1cdc77ff568c6a3971307a6dce48ebbf4a7258ba61aea24bdb0c3"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-18T12:27:13.605798+00:00"
+   "at": "2026-12-18T13:05:08.456854+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -12701,11 +12789,11 @@
   },
   "1169": {
    "error": "HTTPError: HTTP Error 405: Not Allowed",
-   "at": "2026-12-18T12:27:22.861135+00:00"
+   "at": "2026-12-18T13:05:15.419662+00:00"
   },
   "1179": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-18T12:27:49.989356+00:00"
+   "at": "2026-12-18T13:05:19.993135+00:00"
   }
  }
 }
