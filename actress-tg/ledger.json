@@ -13437,12 +13437,118 @@
    "message_id": 1250,
    "sent_at": "2026-12-18T16:24:37.589024+00:00",
    "sha256": "6335bb0af69993e0440325865bd23f704b827b5b60c1a2a2e548f9706d0333ee"
+  },
+  "1252": {
+   "person": "王楚然",
+   "styleTags": [
+    "近景",
+    "花",
+    "长发",
+    "自然光"
+   ],
+   "message_id": 1251,
+   "sent_at": "2026-12-18T17:06:27.662388+00:00",
+   "sha256": "e34279547a52adbe7bdf17b9a7a5015b9bfe8587eb91577b56a26bfa8ca60c67"
+  },
+  "1253": {
+   "person": "王楚然",
+   "styleTags": [
+    "吊带",
+    "露背",
+    "肩颈线条",
+    "回眸"
+   ],
+   "message_id": 1252,
+   "sent_at": "2026-12-18T17:06:27.662388+00:00",
+   "sha256": "d3d8b16ac59b81ec39e989413db997b3e251776940dbf3ffc84e5ec5adf4437f"
+  },
+  "1254": {
+   "person": "王楚然",
+   "styleTags": [
+    "抹胸",
+    "肩颈线条",
+    "沙发",
+    "长发"
+   ],
+   "message_id": 1253,
+   "sent_at": "2026-12-18T17:06:27.662388+00:00",
+   "sha256": "df3919ff1f6ac7322df8a106a19272e20d7d9901a8cb043716db85e448e28003"
+  },
+  "1255": {
+   "person": "王楚然",
+   "styleTags": [
+    "露肩",
+    "肩颈线条",
+    "短裙",
+    "坐姿"
+   ],
+   "message_id": 1254,
+   "sent_at": "2026-12-18T17:06:27.662388+00:00",
+   "sha256": "4482b05b7c9611181e773c0ef87a8d698bc453a74c70b52d2afea2146fb0c1b3"
+  },
+  "1257": {
+   "person": "赵今麦",
+   "styleTags": [
+    "近景",
+    "长发",
+    "自然光"
+   ],
+   "message_id": 1255,
+   "sent_at": "2026-12-18T17:06:37.007912+00:00",
+   "sha256": "cb6499ca43e3b0853cf3c192e9a32a599479d0ce0681c317750fb537672cbd70"
+  },
+  "1258": {
+   "person": "赵今麦",
+   "styleTags": [
+    "近景",
+    "露肩",
+    "肩颈线条"
+   ],
+   "message_id": 1256,
+   "sent_at": "2026-12-18T17:06:37.007912+00:00",
+   "sha256": "5e19939a5d799eaa429a77c8ea8535d9681d1ef76ee2b60e22bfc3be2457a0b3"
+  },
+  "1259": {
+   "person": "刘浩存",
+   "styleTags": [
+    "近景",
+    "长发",
+    "清透淡妆",
+    "自然光"
+   ],
+   "message_id": 1257,
+   "sent_at": "2026-12-18T17:06:47.175877+00:00",
+   "sha256": "3e41fe2f87976f09cf0c638adf11200a705bd716fac6c26272e46d85b42b4f02"
+  },
+  "1260": {
+   "person": "刘浩存",
+   "styleTags": [
+    "吊带",
+    "长裙",
+    "肩颈线条",
+    "自然笑"
+   ],
+   "message_id": 1258,
+   "sent_at": "2026-12-18T17:06:47.175877+00:00",
+   "sha256": "d64bc7ece4ecee79ec0775e70e67d82d5ae51396edb6c08e8e40434cc5a0a37c"
+  },
+  "1261": {
+   "person": "刘浩存",
+   "styleTags": [
+    "白衬衫",
+    "咖啡馆",
+    "长发",
+    "自然光"
+   ],
+   "message_id": 1259,
+   "sent_at": "2026-12-18T17:06:47.175877+00:00",
+   "sha256": "bf449027ae71191fc7240addcbcffd6d780f76e8f2599f097852d8d7664d47d1"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-18T16:26:27.194191+00:00"
+   "at": "2026-12-18T17:05:06.924416+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -13450,7 +13556,11 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-18T16:26:31.313240+00:00"
+   "at": "2026-12-18T17:05:11.068800+00:00"
+  },
+  "1256": {
+   "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
+   "at": "2026-12-18T17:06:24.386525+00:00"
   }
  }
 }
