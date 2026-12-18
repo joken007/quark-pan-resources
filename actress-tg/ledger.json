@@ -14400,12 +14400,173 @@
    "message_id": 1333,
    "sent_at": "2026-12-18T22:31:46.267587+00:00",
    "sha256": "bb4d41595625df671336367691da90b63df7d097855bfb97f63aec0f083426a4"
+  },
+  "1328": {
+   "person": "赵丽颖",
+   "styleTags": [
+    "针织",
+    "近景",
+    "自然笑"
+   ],
+   "message_id": 1334,
+   "sent_at": "2026-12-18T23:29:40.029455+00:00",
+   "sha256": "8a705a054c7718bd3892ef013897cd513a30f797caca8a21e6e71b401350b8e8"
+  },
+  "1336": {
+   "person": "章若楠",
+   "styleTags": [
+    "近景",
+    "花",
+    "清透淡妆",
+    "长发"
+   ],
+   "message_id": 1335,
+   "sent_at": "2026-12-18T23:29:52.302950+00:00",
+   "sha256": "75c327b0dba08a8a74eeda3b652e64953b523318c661c96a860488e0172b643d"
+  },
+  "1337": {
+   "person": "章若楠",
+   "styleTags": [
+    "日常",
+    "街道",
+    "自然笑",
+    "长发"
+   ],
+   "message_id": 1336,
+   "sent_at": "2026-12-18T23:29:52.302950+00:00",
+   "sha256": "7bb97ebd9d91a7e2778d6f61645e7599ebad4bfd6a3c81b7645309f05c711027"
+  },
+  "1338": {
+   "person": "章若楠",
+   "styleTags": [
+    "日常",
+    "自然笑",
+    "长发",
+    "留白"
+   ],
+   "message_id": 1337,
+   "sent_at": "2026-12-18T23:29:52.302950+00:00",
+   "sha256": "ae076150ab28371cdd9117a1adfa072888d9ad630eb3a831a2ebcfff8fd0798e"
+  },
+  "1339": {
+   "person": "章若楠",
+   "styleTags": [
+    "白衬衫",
+    "近景",
+    "清透淡妆"
+   ],
+   "message_id": 1338,
+   "sent_at": "2026-12-18T23:29:52.302950+00:00",
+   "sha256": "2fd0bc8403d7f3e645ffe7886eb1e2d6135ca7e1cab99ebe643435e6523fcdda"
+  },
+  "1340": {
+   "person": "章若楠",
+   "styleTags": [
+    "碎花裙",
+    "长发",
+    "自然光",
+    "留白"
+   ],
+   "message_id": 1339,
+   "sent_at": "2026-12-18T23:29:52.302950+00:00",
+   "sha256": "e219f9ee644f255534349d346f9df730f5c783af7a5d6087adcafc4793e03621"
+  },
+  "1341": {
+   "person": "关晓彤",
+   "styleTags": [
+    "短裙",
+    "日常",
+    "长发"
+   ],
+   "message_id": 1340,
+   "sent_at": "2026-12-18T23:30:02.911081+00:00",
+   "sha256": "5e48475854fa90e1046375b4d0d262dfccb865e8939eddb5f32f86bd5edfaaf3"
+  },
+  "1342": {
+   "person": "关晓彤",
+   "styleTags": [
+    "露腰",
+    "短上衣",
+    "近景"
+   ],
+   "message_id": 1341,
+   "sent_at": "2026-12-18T23:30:02.911081+00:00",
+   "sha256": "9c3359587452ec5c5fb931cdc31e2bdaab4c97bc77872e2d60ded9406e7d8af9"
+  },
+  "1343": {
+   "person": "关晓彤",
+   "styleTags": [
+    "抹胸",
+    "肩颈线条",
+    "近景",
+    "长发"
+   ],
+   "message_id": 1342,
+   "sent_at": "2026-12-18T23:30:02.911081+00:00",
+   "sha256": "68ef5c0c2c9bed26ae15d8aaa5850eab13a5da4992a81eb253632110ec7adf6c"
+  },
+  "1344": {
+   "person": "祝绪丹",
+   "styleTags": [
+    "吊带",
+    "短裙",
+    "肩颈线条",
+    "近景"
+   ],
+   "message_id": 1343,
+   "sent_at": "2026-12-18T23:31:20.290289+00:00",
+   "sha256": "1c5538139be616ef408672cc8b5c2243fbd4b60e751d53dad1a7c34accafcc5e"
+  },
+  "1346": {
+   "person": "祝绪丹",
+   "styleTags": [
+    "近景",
+    "自然笑",
+    "清透淡妆"
+   ],
+   "message_id": 1344,
+   "sent_at": "2026-12-18T23:31:20.290289+00:00",
+   "sha256": "3b58176b1e134c34a46a101e8992186c063024f5e882bccf9f4e09b1338cfb9f"
+  },
+  "1347": {
+   "person": "祝绪丹",
+   "styleTags": [
+    "抹胸",
+    "肩颈线条",
+    "近景"
+   ],
+   "message_id": 1345,
+   "sent_at": "2026-12-18T23:31:20.290289+00:00",
+   "sha256": "c481de114ab6e0d29cbae9f971952074786e96eabfc70307d82ed852496699dc"
+  },
+  "1348": {
+   "person": "祝绪丹",
+   "styleTags": [
+    "露肩",
+    "肩颈线条",
+    "近景",
+    "长发"
+   ],
+   "message_id": 1346,
+   "sent_at": "2026-12-18T23:31:20.290289+00:00",
+   "sha256": "c394d075d9e9c1855aae25a8c787e91eb3b505f26ef25faf45f64341499932e9"
+  },
+  "1349": {
+   "person": "张子枫",
+   "styleTags": [
+    "近景",
+    "短发",
+    "清透淡妆"
+   ],
+   "message_id": 1347,
+   "sent_at": "2026-12-18T23:31:28.413301+00:00",
+   "sha256": "ebdf70c2795568fd80a5470fe33e8115674fb8a5726cea592e29a34e07f02938"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-18T22:30:52.214877+00:00"
+   "at": "2026-12-18T23:29:29.599091+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -14413,11 +14574,11 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-18T22:30:56.253361+00:00"
+   "at": "2026-12-18T23:29:33.636817+00:00"
   },
-  "1328": {
-   "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-18T22:31:11.806275+00:00"
+  "1345": {
+   "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
+   "at": "2026-12-18T23:31:08.700581+00:00"
   }
  }
 }
