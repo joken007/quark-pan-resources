@@ -13543,12 +13543,96 @@
    "message_id": 1259,
    "sent_at": "2026-12-18T17:06:47.175877+00:00",
    "sha256": "bf449027ae71191fc7240addcbcffd6d780f76e8f2599f097852d8d7664d47d1"
+  },
+  "1256": {
+   "person": "王楚然",
+   "styleTags": [
+    "西装",
+    "长发",
+    "坐姿",
+    "日常"
+   ],
+   "message_id": 1260,
+   "sent_at": "2026-12-18T17:56:33.054323+00:00",
+   "sha256": "2a3d6f0f5890c4799e20fb9561541f0a3e3a271538b591e8e7a53a93b83ae34c"
+  },
+  "1262": {
+   "person": "祝绪丹",
+   "styleTags": [
+    "露肩",
+    "肩颈线条",
+    "长发",
+    "近景"
+   ],
+   "message_id": 1261,
+   "sent_at": "2026-12-18T17:56:50.436654+00:00",
+   "sha256": "e01b1a5c63c8244693212b3158093a26e1e86b741c9d57f97d8e7359afa7b1ad"
+  },
+  "1263": {
+   "person": "祝绪丹",
+   "styleTags": [
+    "吊带",
+    "露腰",
+    "肩颈线条",
+    "自然笑"
+   ],
+   "message_id": 1262,
+   "sent_at": "2026-12-18T17:56:50.436654+00:00",
+   "sha256": "870806d53f6d6ca916cf87e24f0aa0083bda24f9d90c070943552a529e3d4613"
+  },
+  "1264": {
+   "person": "祝绪丹",
+   "styleTags": [
+    "抹胸",
+    "肩颈线条",
+    "近景",
+    "长发"
+   ],
+   "message_id": 1263,
+   "sent_at": "2026-12-18T17:56:50.436654+00:00",
+   "sha256": "05c31113357a5c2876761cff864e809d057d9473708aeebd1b046dd6552f7cb1"
+  },
+  "1265": {
+   "person": "祝绪丹",
+   "styleTags": [
+    "近景",
+    "长发",
+    "自然笑",
+    "日常"
+   ],
+   "message_id": 1264,
+   "sent_at": "2026-12-18T17:56:50.436654+00:00",
+   "sha256": "519590495bec78a5af625a39fa69224ffa0369b98bcfd0a79b045843e69757b0"
+  },
+  "1266": {
+   "person": "祝绪丹",
+   "styleTags": [
+    "吊带",
+    "肩颈线条",
+    "近景",
+    "日常"
+   ],
+   "message_id": 1265,
+   "sent_at": "2026-12-18T17:56:50.436654+00:00",
+   "sha256": "f0163b0cde49b7221ce84a839131eeeb42679d4d3198f955b7865365b70c70b7"
+  },
+  "1267": {
+   "person": "欧阳娜娜",
+   "styleTags": [
+    "碎花裙",
+    "回眸",
+    "自然光",
+    "留白"
+   ],
+   "message_id": 1266,
+   "sent_at": "2026-12-18T17:56:58.101256+00:00",
+   "sha256": "e760a69d443343951ec532af9c4d256c3bda4d2bf54bd7972dee3c9c9ba7c7d0"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-18T17:05:06.924416+00:00"
+   "at": "2026-12-18T17:56:19.670356+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -13556,11 +13640,7 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-18T17:05:11.068800+00:00"
-  },
-  "1256": {
-   "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
-   "at": "2026-12-18T17:06:24.386525+00:00"
+   "at": "2026-12-18T17:56:23.739029+00:00"
   }
  }
 }
