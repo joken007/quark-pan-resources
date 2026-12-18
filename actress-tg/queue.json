@@ -2876,8 +2876,113 @@
    "image_url": "https://p0.ssl.img.360kuai.com/dmfd/__60/t11508c75c826e766c3e035dc33.webp",
    "file": null,
    "sha256": "0b6615470964ed26b8232afa1e0121511beaa5f2722d6cfb1294698539e6abaa"
+  },
+  {
+   "photo_id": 1225,
+   "person": "金高银",
+   "styleTags": [
+    "短发",
+    "牛仔外套",
+    "近景"
+   ],
+   "note": "22:01批",
+   "width": 2000,
+   "height": 3000,
+   "image_url": "https://image.tmdb.org/t/p/original/4qL9iaC50tqkRV1MKxjLFgX3UH4.jpg",
+   "file": null,
+   "sha256": "253cbc50a0a21176878ffbb0480ff25f86409ceedeecb0282a4c5a85b0f2c46e"
+  },
+  {
+   "photo_id": 1226,
+   "person": "高允真",
+   "styleTags": [
+    "吊带",
+    "居家",
+    "近景"
+   ],
+   "note": "22:01批",
+   "width": 3000,
+   "height": 4000,
+   "image_url": "http://file3.instiz.net/data/cached_img/upload/2024/06/19/23/1a436d6a8af07c79e7452cb6a1fb691c.jpg",
+   "file": null,
+   "sha256": "d6314ad7478134523312d2d0194ff3e58bb22b48dfbc60291ecc5379eb9173e0"
+  },
+  {
+   "photo_id": 1227,
+   "person": "高允真",
+   "styleTags": [
+    "吊带",
+    "露腰",
+    "牛仔裤"
+   ],
+   "note": "22:01批",
+   "width": 2400,
+   "height": 2940,
+   "image_url": "https://dbkpop.com/wp-content/uploads/2022/04/le_sserafim_huh_yunjin_profile_1.jpg",
+   "file": null,
+   "sha256": "e3f6fafcf87a689a0d56a41604c3b1c8ee7e39389dc410040415beb00ddea594"
+  },
+  {
+   "photo_id": 1228,
+   "person": "高允真",
+   "styleTags": [
+    "露肩",
+    "针织",
+    "肩颈线条"
+   ],
+   "note": "22:01批",
+   "width": 1500,
+   "height": 2000,
+   "image_url": "https://magazine.weverse.io/upload/img/202402/20240222S2LZjKc2d0I.jpg",
+   "file": null,
+   "sha256": "9960aaaf7e28061286123d207dde9a612eb3fe09467be4d9731f4fad9eb2e4bf"
+  },
+  {
+   "photo_id": 1229,
+   "person": "高允真",
+   "styleTags": [
+    "吊带",
+    "长裙",
+    "肩颈线条"
+   ],
+   "note": "22:01批",
+   "width": 1983,
+   "height": 3000,
+   "image_url": "https://magazine.weverse.io/upload/img/202305/20230507wxfFX78.jpg",
+   "file": null,
+   "sha256": "b3f39e14520f5a24a988520dd2a9cf26c4465a7f80663a43055f3324508730f9"
+  },
+  {
+   "photo_id": 1230,
+   "person": "宋雨琦",
+   "styleTags": [
+    "吊带",
+    "露腰",
+    "肩颈线条"
+   ],
+   "note": "22:01批",
+   "width": 1500,
+   "height": 1935,
+   "image_url": "http://img.xingxiaoculture.com/origin/2024/10/24/e02418b38be545ce1006ef803fb9a08f1729739868.jpg",
+   "file": null,
+   "sha256": "0b147fb4a235a1c6535c9ee66fb37d5ab8de18552fa59be12f06ed1041c0a9b7"
+  },
+  {
+   "photo_id": 1231,
+   "person": "宋雨琦",
+   "styleTags": [
+    "沙发",
+    "日常",
+    "近景"
+   ],
+   "note": "22:01批",
+   "width": 1350,
+   "height": 2400,
+   "image_url": "https://img.ttshow.tw/images/coco/FENDI%20PeekabooISeeU%20Digital%20Campaign%20ft_%20Song%20Yuqi_9X16_01.jpg",
+   "file": null,
+   "sha256": "b85614dcce1f39428d7d98f8d09dcb97e432e630c2d21cf7d5e18b6fe9e40d8c"
   }
  ],
- "total": 193,
- "generatedAt": "2026-12-18T13:52:20.382135+00:00"
+ "total": 200,
+ "generatedAt": "2026-12-18T14:50:45.376656+00:00"
 }
