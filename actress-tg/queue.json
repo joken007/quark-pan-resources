@@ -3798,8 +3798,105 @@
    "image_url": "https://img.xingxiaoculture.com/origin/2024/08/12/2a59b8f256f1c3352685e3ba5c2679d51723453954.jpg",
    "file": null,
    "sha256": "01db9a58c96538bdf61f1cc4b2ef96a48a450e9f504424a79648ccfa40e2618c"
+  },
+  {
+   "photo_id": 1284,
+   "person": "章若楠",
+   "styleTags": [
+    "日常",
+    "自然光",
+    "长发",
+    "清透淡妆"
+   ],
+   "note": "03:01批",
+   "width": 1440,
+   "height": 2560,
+   "image_url": "https://bizhiwo.com/wp-content/uploads/2026/10/bz012274.jpg",
+   "file": null,
+   "sha256": "be74c0a35d09e48de6136d23ffa3d02e42ad98d4dc588a68c07cf0847908687a"
+  },
+  {
+   "photo_id": 1285,
+   "person": "章若楠",
+   "styleTags": [
+    "肩颈线条",
+    "日常",
+    "自然光",
+    "长发"
+   ],
+   "note": "03:01批",
+   "width": 1500,
+   "height": 2250,
+   "image_url": "https://image.tmdb.org/t/p/original/dZBYJRsVcCEKZEIp6ozTXR1h1N.jpg",
+   "file": null,
+   "sha256": "c1298afa845ef4efd939397d6100a6c9078be5ebdeef5d7c344fd7f11409c198"
+  },
+  {
+   "photo_id": 1286,
+   "person": "章若楠",
+   "styleTags": [
+    "格纹衬衫",
+    "日常",
+    "自然笑",
+    "短裤"
+   ],
+   "note": "03:01批",
+   "width": 1500,
+   "height": 2184,
+   "image_url": "https://img.xingxiaoculture.com/origin/2024/08/19/04ea11fa906fa375a4af9605fd7f057e1724027435.jpg",
+   "file": null,
+   "sha256": "18629f7d8825af9377b33c5aa7aa05a00a2b884c31b31e3f9626ca926d03f248"
+  },
+  {
+   "photo_id": 1287,
+   "person": "关晓彤",
+   "styleTags": [
+    "吊带",
+    "肩颈线条",
+    "近景",
+    "清透淡妆"
+   ],
+   "note": "03:01批",
+   "width": 1500,
+   "height": 1935,
+   "image_url": "http://img.xingxiaoculture.com/origin/2025/02/22/0b6dc492b5f831c5deea571572d0ce5c1740191763.jpg",
+   "file": null,
+   "sha256": "3a206b473575ceb9e73b6e22e16499a2f8ea765da2f9a859e9b3864a07e0f163"
+  },
+  {
+   "photo_id": 1288,
+   "person": "欧阳娜娜",
+   "styleTags": [
+    "近景",
+    "针织",
+    "清透淡妆",
+    "长发"
+   ],
+   "note": "03:01批",
+   "width": 2000,
+   "height": 3000,
+   "image_url": "https://image.tmdb.org/t/p/original/hHVFT0Tnx9d8L5qpL1tuEU0njyu.jpg",
+   "file": null,
+   "sha256": "1a14c8c5f88b65996f459141dd580a56ccf78f4b64a77aca4fd81ee9e78ed2cf"
+  },
+  {
+   "photo_id": 1289,
+   "person": "欧阳娜娜",
+   "styleTags": [
+    "牛仔裤",
+    "牛仔外套",
+    "日常",
+    "街道",
+    "自然笑"
+   ],
+   "note": "03:01批",
+   "width": 1440,
+   "height": 1920,
+   "image_url": "https://images.jiepailook.com/wp-content/uploads/2026/06/2026061506081099.jpg",
+   "file": null,
+   "sha256": "de95785205df64c62a55a1f6fa5a33fa07d2e8c7320ce5bfe0296e79490f75cb"
   }
  ],
- "total": 252,
- "generatedAt": "2026-12-18T19:24:49.877284+00:00"
+ "total": 258,
+ "generatedAt": "2026-12-18T19:50:55.695176+00:00"
 }
