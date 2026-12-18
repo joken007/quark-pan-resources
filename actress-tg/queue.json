@@ -696,21 +696,6 @@
    "photo_id": 1077,
    "person": "赵今麦",
    "styleTags": [
-    "吊带",
-    "长裙",
-    "肩颈线条"
-   ],
-   "note": "16:01批",
-   "width": 960,
-   "height": 1280,
-   "image_url": "https://www.pps310.com/zb_users/upload/local_images/1708_0e8322e1f595d3cbf627f4420b878737.png",
-   "file": null,
-   "sha256": "82e6ccccd7ae3fee6403c8d6198cc28dc03a5f3a45e34d85f4641e6bc236c2e9"
-  },
-  {
-   "photo_id": 1078,
-   "person": "赵今麦",
-   "styleTags": [
     "露背",
     "露腰",
     "牛仔裤",
@@ -724,7 +709,7 @@
    "sha256": "5b1b7d900a704a65ee1664ef3821efba1aa1ed486a229dc64fa2ef4b9c86a805"
   },
   {
-   "photo_id": 1079,
+   "photo_id": 1078,
    "person": "赵今麦",
    "styleTags": [
     "露肩",
@@ -738,7 +723,7 @@
    "sha256": "2139796d37c19376543deb6e4a96b200ed9ed0d35a610f780953dc81ed4fbafd"
   },
   {
-   "photo_id": 1080,
+   "photo_id": 1079,
    "person": "周也",
    "styleTags": [
     "露背",
@@ -753,7 +738,7 @@
    "sha256": "dd99bd3d09ab4f12c0c0c9a9f0a294a0bda3c61a6ae2cb4547768c3f1d66cfe5"
   },
   {
-   "photo_id": 1081,
+   "photo_id": 1080,
    "person": "周也",
    "styleTags": [
     "抹胸",
@@ -769,7 +754,7 @@
    "sha256": "6425ed17ce0fa5f3d87e7b2c5b6ec6cf896c1bc0815ef688254d3a1d86fb1994"
   },
   {
-   "photo_id": 1082,
+   "photo_id": 1081,
    "person": "周也",
    "styleTags": [
     "抹胸",
@@ -784,7 +769,7 @@
    "sha256": "adb9c994c3a25c2f316f3ff8c5ebfdee9ff00f5de29de1cdd3f8a8d109237df8"
   },
   {
-   "photo_id": 1083,
+   "photo_id": 1082,
    "person": "周也",
    "styleTags": [
     "露腰",
@@ -799,7 +784,7 @@
    "sha256": "5a6aeda1788d0559c97de1f5db992fa48039be6b92d5e1a6070b56942ffc1097"
   },
   {
-   "photo_id": 1084,
+   "photo_id": 1083,
    "person": "周也",
    "styleTags": [
     "吊带",
@@ -814,7 +799,7 @@
    "sha256": "88f997e5bd4f24c293a351309196f284981644a1155e1db3a3652c5b9c7fd2fe"
   },
   {
-   "photo_id": 1085,
+   "photo_id": 1084,
    "person": "李一桐",
    "styleTags": [
     "露肩",
@@ -828,7 +813,7 @@
    "sha256": "eee27905b2618b04353873f4100b75b200e3f1833cc2c483247792bd900fe157"
   },
   {
-   "photo_id": 1086,
+   "photo_id": 1085,
    "person": "李一桐",
    "styleTags": [
     "露腰",
@@ -843,7 +828,7 @@
    "sha256": "f5be2ce4e7f68cd5f9fac0eb8744158283737c4f66d644e369ddebcc16dac131"
   },
   {
-   "photo_id": 1087,
+   "photo_id": 1086,
    "person": "李一桐",
    "styleTags": [
     "吊带",
@@ -858,7 +843,7 @@
    "sha256": "6a10e46da4e7bae5bc1338a61a5a8234f052f4f1763c42d7a1aa1d0488c8a393"
   },
   {
-   "photo_id": 1088,
+   "photo_id": 1087,
    "person": "李一桐",
    "styleTags": [
     "露肩",
@@ -872,7 +857,7 @@
    "sha256": "4690a17e901d99ef3fe85ad0f67464b01ace19c914dd92662ba4ccf06963c023"
   },
   {
-   "photo_id": 1089,
+   "photo_id": 1088,
    "person": "李一桐",
    "styleTags": [
     "露肩",
@@ -885,8 +870,23 @@
    "image_url": "https://pic.rmb.bdstatic.com/bjh/240816/958f4e819e0b19db89466edf4676bc7d7585.jpeg@h_1280",
    "file": null,
    "sha256": "8edfc4914ecb3f279bca2441af58761eb5eae8197756103db7b4cc2fdfe8bc9f"
+  },
+  {
+   "photo_id": 1089,
+   "person": "赵今麦",
+   "styleTags": [
+    "吊带",
+    "长裙",
+    "肩颈线条"
+   ],
+   "note": "16:01批",
+   "width": 960,
+   "height": 1280,
+   "image_url": "https://www.pps310.com/zb_users/upload/local_images/1708_0e8322e1f595d3cbf627f4420b878737.png",
+   "file": null,
+   "sha256": "82e6ccccd7ae3fee6403c8d6198cc28dc03a5f3a45e34d85f4641e6bc236c2e9"
   }
  ],
  "total": 60,
- "generatedAt": "2026-12-18T08:10:52.481769+00:00"
+ "generatedAt": "2026-12-18T08:11:26.616493+00:00"
 }
