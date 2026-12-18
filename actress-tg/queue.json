@@ -2291,8 +2291,128 @@
    "image_url": "https://znkong.com/wp-content/uploads/2022/03/zjmgqtpsjbz.jpg",
    "file": null,
    "sha256": "f8dc67f768268f268fc84821466baa6175fa9dfc9b986b907a31f93061503e5d"
+  },
+  {
+   "photo_id": 1186,
+   "person": "张雪迎",
+   "styleTags": [
+    "吊带",
+    "长裙",
+    "肩颈线条"
+   ],
+   "note": "20:31批",
+   "width": 2588,
+   "height": 3894,
+   "image_url": "https://p1.itc.cn/images01/20231008/0006136682ad400db331e7bbe3661e0d.jpeg",
+   "file": null,
+   "sha256": "5ba10ba738525529a12bb85ba1963c11695006499249e22f94e93a7d47ef67bb"
+  },
+  {
+   "photo_id": 1187,
+   "person": "李兰迪",
+   "styleTags": [
+    "短发",
+    "吊带",
+    "肩颈线条"
+   ],
+   "note": "20:31批",
+   "width": 2000,
+   "height": 3000,
+   "image_url": "https://dayu-img.uc.cn/columbus/img/oc/1002/7c2d982a5e66fa929cffdb76d87e0adf.jpg",
+   "file": null,
+   "sha256": "89b952152d1ad25762f51968412aaa367d8a5e841a4510df306ce4795fa829a5"
+  },
+  {
+   "photo_id": 1188,
+   "person": "李兰迪",
+   "styleTags": [
+    "日常",
+    "白衬衫",
+    "自然光"
+   ],
+   "note": "20:31批",
+   "width": 1840,
+   "height": 2764,
+   "image_url": "https://b0.bdstatic.com/ugc/JpzbBRJznMipNdjYiPn9jQaa6fbd289e23d67973bb20a1c8a9c356.jpg",
+   "file": null,
+   "sha256": "431374b492d3cba8f317820d3cc1c862aa923a4f770efc9c21aa9f18a98abeaa"
+  },
+  {
+   "photo_id": 1189,
+   "person": "谭松韵",
+   "styleTags": [
+    "针织",
+    "日常",
+    "自然光"
+   ],
+   "note": "20:31批",
+   "width": 2048,
+   "height": 3641,
+   "image_url": "https://n.sinaimg.cn/sinakd20121/89/w2048h3641/20230406/99f7-c681de393255a67d052b564fb877d41e.jpg",
+   "file": null,
+   "sha256": "443570b4fd0a7cb3bf7ae1f9b40584ae0e55b4662726ad5da873b59f8dfd07a8"
+  },
+  {
+   "photo_id": 1190,
+   "person": "张雪迎",
+   "styleTags": [
+    "针织",
+    "牛仔裤",
+    "露腰",
+    "日常"
+   ],
+   "note": "20:31批",
+   "width": 2000,
+   "height": 3001,
+   "image_url": "https://b0.bdstatic.com/ugc/5AJ5i8kKbNB2LN9tQkDaqw4ce251e16a660bb9c37354fa1f8cdb42.jpg",
+   "file": null,
+   "sha256": "4181321178a403efeb556d1e84237d71dc29fb1ab0db79f1bab42bbf9c40db4d"
+  },
+  {
+   "photo_id": 1191,
+   "person": "谭松韵",
+   "styleTags": [
+    "衬衫",
+    "日常"
+   ],
+   "note": "20:31批",
+   "width": 2000,
+   "height": 3000,
+   "image_url": "https://dayu-img.uc.cn/columbus/img/oc/1002/357b7d005e20d45c7719ed884aa8d701.jpg",
+   "file": null,
+   "sha256": "fe7e22a12b639ef40f6b4b3216e691212204eabd9029c51dd968c11bb5a58c26"
+  },
+  {
+   "photo_id": 1192,
+   "person": "谭松韵",
+   "styleTags": [
+    "日常",
+    "自然光",
+    "自然笑"
+   ],
+   "note": "20:31批",
+   "width": 2000,
+   "height": 3000,
+   "image_url": "https://image.tmdb.org/t/p/original//9V4sKhxwtBKWfhMAf3SFFe3Xq5h.jpg",
+   "file": null,
+   "sha256": "828b0bb916d65572cd0d9b751d0e99bc99a8864918315610d132911331abcd99"
+  },
+  {
+   "photo_id": 1193,
+   "person": "谭松韵",
+   "styleTags": [
+    "日常",
+    "白T恤",
+    "自然光"
+   ],
+   "note": "20:31批",
+   "width": 1992,
+   "height": 2736,
+   "image_url": "https://p2.itc.cn/q_70/images03/20221020/7d0643d459444ba0959912f8bcc816c0.jpeg",
+   "file": null,
+   "sha256": "177da6e93bcabf0ddd2d0121ceda0ec34914f66842652987d99a0cf29f693772"
   }
  ],
- "total": 154,
- "generatedAt": "2026-12-18T12:26:47.994331+00:00"
+ "total": 162,
+ "generatedAt": "2026-12-18T13:04:46.776103+00:00"
 }
