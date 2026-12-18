@@ -12588,12 +12588,112 @@
    "message_id": 1174,
    "sent_at": "2026-12-18T11:54:32.256550+00:00",
    "sha256": "89535a2a275ee4969c849925bd964f639501495a4178b1eda3563fa1e8305fa4"
+  },
+  "1176": {
+   "person": "周也",
+   "styleTags": [
+    "露肩",
+    "肩颈线条",
+    "长裙"
+   ],
+   "message_id": 1175,
+   "sent_at": "2026-12-18T12:27:43.682240+00:00",
+   "sha256": "b88b0f01af7e474f29c839861a309534b10229862b398c30db6b0b25cd112fb4"
+  },
+  "1177": {
+   "person": "周也",
+   "styleTags": [
+    "吊带",
+    "肩颈线条",
+    "自然光"
+   ],
+   "message_id": 1176,
+   "sent_at": "2026-12-18T12:27:43.682240+00:00",
+   "sha256": "a7b37e3b97b0924af7c32930a471af6495ea9dabed62d5a3e7c60238ef538100"
+  },
+  "1178": {
+   "person": "赵今麦",
+   "styleTags": [
+    "针织",
+    "日常",
+    "自然光"
+   ],
+   "message_id": 1177,
+   "sent_at": "2026-12-18T12:27:59.554357+00:00",
+   "sha256": "2dc9b8a350eee10894b0354e6d6231c68cd5eef728938d016ca113382858facc"
+  },
+  "1180": {
+   "person": "赵今麦",
+   "styleTags": [
+    "露背",
+    "长裙",
+    "海边",
+    "自然笑"
+   ],
+   "message_id": 1178,
+   "sent_at": "2026-12-18T12:27:59.554357+00:00",
+   "sha256": "0b979c939cd97c24ba58ef7e5df628d4dc383c03c8b0d2befc8b0569855e4d2d"
+  },
+  "1185": {
+   "person": "赵今麦",
+   "styleTags": [
+    "露腰",
+    "短裙",
+    "日常"
+   ],
+   "message_id": 1179,
+   "sent_at": "2026-12-18T12:27:59.554357+00:00",
+   "sha256": "f8dc67f768268f268fc84821466baa6175fa9dfc9b986b907a31f93061503e5d"
+  },
+  "1181": {
+   "person": "李一桐",
+   "styleTags": [
+    "短发",
+    "日常",
+    "夜景"
+   ],
+   "message_id": 1180,
+   "sent_at": "2026-12-18T12:28:12.513193+00:00",
+   "sha256": "d0bbcf67e672551a0f06f11ffc8ff61cdb17a413f7e8ac763d212c7214e4bc01"
+  },
+  "1182": {
+   "person": "李一桐",
+   "styleTags": [
+    "露肩",
+    "沙发",
+    "肩颈线条"
+   ],
+   "message_id": 1181,
+   "sent_at": "2026-12-18T12:28:12.513193+00:00",
+   "sha256": "6aae8f07769b74370cacc8dce37fb006e5c69890797e3ea9ee1ef95f754c0494"
+  },
+  "1183": {
+   "person": "李一桐",
+   "styleTags": [
+    "吊带",
+    "短裙",
+    "肩颈线条"
+   ],
+   "message_id": 1182,
+   "sent_at": "2026-12-18T12:28:12.513193+00:00",
+   "sha256": "1d5e19551f95024344804d4838715e5f1e0aa42676742bdbe8178c1e7f5efe38"
+  },
+  "1184": {
+   "person": "李一桐",
+   "styleTags": [
+    "牛仔裤",
+    "日常",
+    "针织"
+   ],
+   "message_id": 1183,
+   "sent_at": "2026-12-18T12:28:12.513193+00:00",
+   "sha256": "04595d907b4683fb7fa12ccb28eb573cdba9a90f48549af59c8a4c3899ce357a"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-18T11:53:25.023071+00:00"
+   "at": "2026-12-18T12:27:13.605798+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -12601,7 +12701,11 @@
   },
   "1169": {
    "error": "HTTPError: HTTP Error 405: Not Allowed",
-   "at": "2026-12-18T11:53:52.755218+00:00"
+   "at": "2026-12-18T12:27:22.861135+00:00"
+  },
+  "1179": {
+   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "at": "2026-12-18T12:27:49.989356+00:00"
   }
  }
 }
