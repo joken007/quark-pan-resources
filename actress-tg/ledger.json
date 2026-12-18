@@ -11636,20 +11636,33 @@
    "message_id": 1085,
    "sent_at": "2026-12-18T08:16:03.857974+00:00",
    "sha256": "8edfc4914ecb3f279bca2441af58761eb5eae8197756103db7b4cc2fdfe8bc9f"
+  },
+  "1069": {
+   "person": "张子枫",
+   "styleTags": [
+    "抹胸",
+    "肩颈线条"
+   ],
+   "message_id": 1086,
+   "sent_at": "2026-12-18T08:16:25.242266+00:00",
+   "sha256": "0d039861419a6e31f1f3c3a9d55c9ffacf6ae9618e43b293798c2b0256486822"
+  },
+  "1074": {
+   "person": "章若楠",
+   "styleTags": [
+    "吊带",
+    "长裙",
+    "肩颈线条"
+   ],
+   "message_id": 1087,
+   "sent_at": "2026-12-18T08:16:33.938447+00:00",
+   "sha256": "3d3e18ded7f36ea5a66a06dd7747267ac73a49f3a065cc75bcfcfc0b8484da1d"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-18T08:11:32.636378+00:00"
-  },
-  "1069": {
-   "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
-   "at": "2026-12-18T08:12:39.114582+00:00"
-  },
-  "1074": {
-   "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
-   "at": "2026-12-18T08:13:58.174867+00:00"
+   "at": "2026-12-18T08:16:16.093288+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
