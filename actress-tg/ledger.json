@@ -13274,24 +13274,183 @@
    "message_id": 1236,
    "sent_at": "2026-12-18T15:40:05.196757+00:00",
    "sha256": "921c069699832aaa8b6da29343a6cca09853caeb600dbd439384c71007d5af4b"
+  },
+  "1234": {
+   "person": "周也",
+   "styleTags": [
+    "针织",
+    "牛仔裤",
+    "自然笑",
+    "露腰"
+   ],
+   "message_id": 1237,
+   "sent_at": "2026-12-18T16:23:33.553305+00:00",
+   "sha256": "ae85aee7dc082dc045089d3eecb96f83d168452c6c51f1a992ac3b51617f51c1"
+  },
+  "1238": {
+   "person": "谭松韵",
+   "styleTags": [
+    "长裙",
+    "露背",
+    "肩颈线条",
+    "坐姿"
+   ],
+   "message_id": 1238,
+   "sent_at": "2026-12-18T16:23:42.620476+00:00",
+   "sha256": "03366cd720af8f9442ea5b566d616f2bd440cf0298fc243dd430c5b7245f48b5"
+  },
+  "1239": {
+   "person": "关晓彤",
+   "styleTags": [
+    "白衬衫",
+    "露肩",
+    "长发",
+    "近景"
+   ],
+   "message_id": 1239,
+   "sent_at": "2026-12-18T16:24:03.546477+00:00",
+   "sha256": "b23bcbfea4320b1afa81aa1fb0a7ec6b437d29fcb789e94f73cd50e7f0759846"
+  },
+  "1240": {
+   "person": "关晓彤",
+   "styleTags": [
+    "短裙",
+    "坐姿",
+    "回眸",
+    "长发"
+   ],
+   "message_id": 1240,
+   "sent_at": "2026-12-18T16:24:03.546477+00:00",
+   "sha256": "b3020b39bb63a7625f9759fc575d3e7bf2287a8301eae6d01acf9f1a6d921d68"
+  },
+  "1241": {
+   "person": "关晓彤",
+   "styleTags": [
+    "吊带",
+    "肩颈线条",
+    "近景",
+    "自然光"
+   ],
+   "message_id": 1241,
+   "sent_at": "2026-12-18T16:24:03.546477+00:00",
+   "sha256": "916aadb9c645d6aa5edda07e27b055fe4378fb0f4cd2fc3094a11c622e086d7a"
+  },
+  "1242": {
+   "person": "关晓彤",
+   "styleTags": [
+    "近景",
+    "长发",
+    "清透淡妆"
+   ],
+   "message_id": 1242,
+   "sent_at": "2026-12-18T16:24:03.546477+00:00",
+   "sha256": "16a4d226aeba5f5fdfacb8ebb51a1061852ecd59a782596af8c71180d62670ef"
+  },
+  "1243": {
+   "person": "孟子义",
+   "styleTags": [
+    "吊带",
+    "长裙",
+    "肩颈线条",
+    "留白"
+   ],
+   "message_id": 1243,
+   "sent_at": "2026-12-18T16:24:16.206030+00:00",
+   "sha256": "b47a03a6da08438e6c522eb50432f13a496d6ed6178cd31e9b632864956cbbe4"
+  },
+  "1244": {
+   "person": "孟子义",
+   "styleTags": [
+    "近景",
+    "肩颈线条",
+    "长发"
+   ],
+   "message_id": 1244,
+   "sent_at": "2026-12-18T16:24:16.206030+00:00",
+   "sha256": "487cc035b75d52f9dca155f1f6ae0aae528550c15f8c5b68ffbb2ccecba4e963"
+  },
+  "1245": {
+   "person": "孟子义",
+   "styleTags": [
+    "吊带",
+    "肩颈线条",
+    "沙发",
+    "侧脸"
+   ],
+   "message_id": 1245,
+   "sent_at": "2026-12-18T16:24:16.206030+00:00",
+   "sha256": "600104b0eb1975bf2a655fe4114334e7ef52ab1f6d34656f99022c9bf24403b4"
+  },
+  "1246": {
+   "person": "张子枫",
+   "styleTags": [
+    "近景",
+    "长发",
+    "光影"
+   ],
+   "message_id": 1246,
+   "sent_at": "2026-12-18T16:24:26.488882+00:00",
+   "sha256": "9e308849b27586362bc7c4dcc8c7d67ac5b56ca9808b74e2e91712dc5aad3860"
+  },
+  "1247": {
+   "person": "张子枫",
+   "styleTags": [
+    "长裙",
+    "沙发",
+    "清透淡妆"
+   ],
+   "message_id": 1247,
+   "sent_at": "2026-12-18T16:24:26.488882+00:00",
+   "sha256": "ba148e30ad14b0db425a6637fde75396bf8760a914c0d8555a87c0c55dc0d119"
+  },
+  "1248": {
+   "person": "田曦薇",
+   "styleTags": [
+    "吊带",
+    "肩颈线条",
+    "近景",
+    "清透淡妆"
+   ],
+   "message_id": 1248,
+   "sent_at": "2026-12-18T16:24:37.589024+00:00",
+   "sha256": "79181fbcfd6f0b3970fa2c91cb79de92ad1a71b8777eadb780b30a9f69a78654"
+  },
+  "1249": {
+   "person": "田曦薇",
+   "styleTags": [
+    "吊带",
+    "肩颈线条",
+    "长发"
+   ],
+   "message_id": 1249,
+   "sent_at": "2026-12-18T16:24:37.589024+00:00",
+   "sha256": "268f03171832feebdcec2d16ab310c9e4971a20eeaeaccbe079e93bddf3f1943"
+  },
+  "1250": {
+   "person": "田曦薇",
+   "styleTags": [
+    "露肩",
+    "肩颈线条",
+    "夜景",
+    "长发"
+   ],
+   "message_id": 1250,
+   "sent_at": "2026-12-18T16:24:37.589024+00:00",
+   "sha256": "6335bb0af69993e0440325865bd23f704b827b5b60c1a2a2e548f9706d0333ee"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-18T15:39:27.314865+00:00"
+   "at": "2026-12-18T16:23:23.960430+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
    "at": "2026-12-18T08:14:53.948862+00:00"
   },
-  "1234": {
-   "error": "HTTPError: HTTP Error 522: Connection Timeout with Origin Server",
-   "at": "2026-12-18T15:39:47.008575+00:00"
-  },
-  "1238": {
-   "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
-   "at": "2026-12-18T15:41:10.200881+00:00"
+  "1251": {
+   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "at": "2026-12-18T16:24:35.279759+00:00"
   }
  }
 }
