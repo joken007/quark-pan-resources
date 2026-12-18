@@ -12053,12 +12053,186 @@
    "message_id": 1125,
    "sent_at": "2026-12-18T10:22:30.432589+00:00",
    "sha256": "cba8b4b283f23e7bb6be5e33399c6cf1e32b757285adb47fe8e6cf042f34edba"
+  },
+  "1126": {
+   "person": "赵今麦",
+   "styleTags": [
+    "吊带",
+    "露背",
+    "肩颈线条"
+   ],
+   "message_id": 1126,
+   "sent_at": "2026-12-18T10:23:40.162558+00:00",
+   "sha256": "f6d6f094454d790ef4c5bedf6aced353dc8505df21d5daf98b8f69ed815242d0"
+  },
+  "1127": {
+   "person": "赵今麦",
+   "styleTags": [
+    "抹胸",
+    "露腰",
+    "肩颈线条"
+   ],
+   "message_id": 1127,
+   "sent_at": "2026-12-18T10:23:40.162558+00:00",
+   "sha256": "301afcc65c8c2bd138ffaeb55379615a448a443efc3a3746246c338d55a4a158"
+  },
+  "1128": {
+   "person": "赵今麦",
+   "styleTags": [
+    "露腰",
+    "短裙",
+    "肩颈线条"
+   ],
+   "message_id": 1128,
+   "sent_at": "2026-12-18T10:23:40.162558+00:00",
+   "sha256": "989aaee78d10adbe22398922715017419e1e6132872cd65d1e89e6acf13d0f97"
+  },
+  "1129": {
+   "person": "赵今麦",
+   "styleTags": [
+    "日常",
+    "坐地",
+    "自然光"
+   ],
+   "message_id": 1129,
+   "sent_at": "2026-12-18T10:23:40.162558+00:00",
+   "sha256": "8363ce81f539ac0c7d6c1435c2fff241e76a6870ac79643eed76ab9c780e1501"
+  },
+  "1130": {
+   "person": "赵今麦",
+   "styleTags": [
+    "日常",
+    "自然光",
+    "肩颈线条"
+   ],
+   "message_id": 1130,
+   "sent_at": "2026-12-18T10:23:40.162558+00:00",
+   "sha256": "41d104648fbd3a894096ee3547b864b49940d8005bf7ba2171f4d943d317f568"
+  },
+  "1131": {
+   "person": "刘浩存",
+   "styleTags": [
+    "长裙",
+    "露腰",
+    "肩颈线条"
+   ],
+   "message_id": 1131,
+   "sent_at": "2026-12-18T10:23:48.981883+00:00",
+   "sha256": "cc0c24f82d37abd50080ead7c2e309942e6fefa400bb17fbfaf4c7b2efa633af"
+  },
+  "1132": {
+   "person": "刘浩存",
+   "styleTags": [
+    "针织",
+    "自然笑",
+    "日常"
+   ],
+   "message_id": 1132,
+   "sent_at": "2026-12-18T10:23:48.981883+00:00",
+   "sha256": "2e87acdbb5117e54821e9cb0f6a122f465b40a2838c8121026f871e8e679f55e"
+  },
+  "1133": {
+   "person": "周也",
+   "styleTags": [
+    "吊带",
+    "肩颈线条"
+   ],
+   "message_id": 1133,
+   "sent_at": "2026-12-18T10:24:49.386367+00:00",
+   "sha256": "dc4847bc1259f3f6a5bd3002abf6e259bd48b7ca5dbf1282c4cfc29c4eb45c8b"
+  },
+  "1134": {
+   "person": "周也",
+   "styleTags": [
+    "吊带",
+    "近景",
+    "肩颈线条"
+   ],
+   "message_id": 1134,
+   "sent_at": "2026-12-18T10:24:49.386367+00:00",
+   "sha256": "6835c8ec7d454698772141ab01c83554510e47063f703c7aa1b7b97496c0fdc8"
+  },
+  "1135": {
+   "person": "周也",
+   "styleTags": [
+    "吊带",
+    "短裙",
+    "肩颈线条"
+   ],
+   "message_id": 1135,
+   "sent_at": "2026-12-18T10:24:49.386367+00:00",
+   "sha256": "020e675d415dbb0a92ef2ad1e474db1f87cbdf35b3c5201c68ae4b390b2a5f31"
+  },
+  "1136": {
+   "person": "周也",
+   "styleTags": [
+    "短裙",
+    "日常",
+    "自然光"
+   ],
+   "message_id": 1136,
+   "sent_at": "2026-12-18T10:24:49.386367+00:00",
+   "sha256": "1e8656b84c3e190051695a22eefc1b8d1cbb82a1d6aa89f1cea5494697d42a35"
+  },
+  "1137": {
+   "person": "李一桐",
+   "styleTags": [
+    "牛仔裤",
+    "吊带",
+    "肩颈线条"
+   ],
+   "message_id": 1137,
+   "sent_at": "2026-12-18T10:25:08.014329+00:00",
+   "sha256": "f94de047a21e534d8b956362d6a4c0dceb7f3ee5da5701d08324aa10948314bf"
+  },
+  "1138": {
+   "person": "李一桐",
+   "styleTags": [
+    "白衬衫",
+    "短裙",
+    "肩颈线条"
+   ],
+   "message_id": 1138,
+   "sent_at": "2026-12-18T10:25:08.014329+00:00",
+   "sha256": "5689ac3ecce07284dcf09ebff142f404ed2eb43210639f0e95427704a8ea0a75"
+  },
+  "1139": {
+   "person": "李一桐",
+   "styleTags": [
+    "抹胸",
+    "近景",
+    "肩颈线条"
+   ],
+   "message_id": 1139,
+   "sent_at": "2026-12-18T10:25:08.014329+00:00",
+   "sha256": "ecf04de54a224f5175ca919063bd9bd26832c3bc15245ad5a357014fb650cdaf"
+  },
+  "1140": {
+   "person": "李一桐",
+   "styleTags": [
+    "露肩",
+    "肩颈线条"
+   ],
+   "message_id": 1140,
+   "sent_at": "2026-12-18T10:25:08.014329+00:00",
+   "sha256": "2d5caa9c95e90d413d09da5e7048eb97576f890e543239b5900258cc9d630766"
+  },
+  "1141": {
+   "person": "李一桐",
+   "styleTags": [
+    "露肩",
+    "肩颈线条",
+    "近景"
+   ],
+   "message_id": 1141,
+   "sent_at": "2026-12-18T10:25:08.014329+00:00",
+   "sha256": "fec88de238e14851ded3208ea6cce67aaede10d3e6b0b6129ade0eebf6165b32"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-18T10:21:19.489841+00:00"
+   "at": "2026-12-18T10:23:26.146634+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
