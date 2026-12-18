@@ -12042,20 +12042,27 @@
    "message_id": 1124,
    "sent_at": "2026-12-18T09:52:03.627766+00:00",
    "sha256": "984b4b41b3cd6b061f6f45282ef66b54b493ced46bf3fe00827df990ad246218"
+  },
+  "1097": {
+   "person": "祝绪丹",
+   "styleTags": [
+    "露肩",
+    "针织",
+    "肩颈线条"
+   ],
+   "message_id": 1125,
+   "sent_at": "2026-12-18T10:22:30.432589+00:00",
+   "sha256": "cba8b4b283f23e7bb6be5e33399c6cf1e32b757285adb47fe8e6cf042f34edba"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-18T09:48:43.169248+00:00"
+   "at": "2026-12-18T10:21:19.489841+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
    "at": "2026-12-18T08:14:53.948862+00:00"
-  },
-  "1097": {
-   "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
-   "at": "2026-12-18T09:49:48.315622+00:00"
   }
  }
 }
