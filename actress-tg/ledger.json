@@ -13627,12 +13627,94 @@
    "message_id": 1266,
    "sent_at": "2026-12-18T17:56:58.101256+00:00",
    "sha256": "e760a69d443343951ec532af9c4d256c3bda4d2bf54bd7972dee3c9c9ba7c7d0"
+  },
+  "1268": {
+   "person": "谭松韵",
+   "styleTags": [
+    "日常",
+    "坐地",
+    "短发",
+    "自然光"
+   ],
+   "message_id": 1267,
+   "sent_at": "2026-12-18T18:32:57.613788+00:00",
+   "sha256": "a3bf7781b275c0de7824f9d9c339c67f1672aa36a3fce813ca8000c505de6c15"
+  },
+  "1269": {
+   "person": "张雪迎",
+   "styleTags": [
+    "牛仔外套",
+    "白T恤",
+    "街道",
+    "日常"
+   ],
+   "message_id": 1268,
+   "sent_at": "2026-12-18T18:33:09.528874+00:00",
+   "sha256": "3cfdaf0bde9973a06b7b7833b31db3f734aed409e31db9c4fee9ddbe7d3b4a0f"
+  },
+  "1270": {
+   "person": "张雪迎",
+   "styleTags": [
+    "针织",
+    "回眸",
+    "留白",
+    "近景"
+   ],
+   "message_id": 1269,
+   "sent_at": "2026-12-18T18:33:09.528874+00:00",
+   "sha256": "14a16a8a014577022ab2fc497cb0b6f6cc3ca571c6285976a96876df7093efb2"
+  },
+  "1271": {
+   "person": "张雪迎",
+   "styleTags": [
+    "针织",
+    "近景",
+    "长发"
+   ],
+   "message_id": 1270,
+   "sent_at": "2026-12-18T18:33:09.528874+00:00",
+   "sha256": "5de9838f72b7359a7d7f8469ffbe47a054f543d795e365b5d81ea9fac5af2439"
+  },
+  "1272": {
+   "person": "关晓彤",
+   "styleTags": [
+    "吊带",
+    "肩颈线条",
+    "近景",
+    "长发"
+   ],
+   "message_id": 1271,
+   "sent_at": "2026-12-18T18:33:20.991791+00:00",
+   "sha256": "7f931a2dc8831bd7f4e690f25c56aa582b90c2563da52793f5060785345b9189"
+  },
+  "1273": {
+   "person": "关晓彤",
+   "styleTags": [
+    "露腰",
+    "短上衣",
+    "近景"
+   ],
+   "message_id": 1272,
+   "sent_at": "2026-12-18T18:33:20.991791+00:00",
+   "sha256": "eaf6d451ac685668d4e5ffba09e209813d8e69ba1cc41289d7e61c654fd99ad4"
+  },
+  "1274": {
+   "person": "关晓彤",
+   "styleTags": [
+    "抹胸",
+    "肩颈线条",
+    "长发",
+    "近景"
+   ],
+   "message_id": 1273,
+   "sent_at": "2026-12-18T18:33:20.991791+00:00",
+   "sha256": "46568c1c722e69744e395af20b93383e45825282693698f18ff8878e8f82d17f"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-18T17:56:19.670356+00:00"
+   "at": "2026-12-18T18:32:45.629562+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -13640,7 +13722,7 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-18T17:56:23.739029+00:00"
+   "at": "2026-12-18T18:32:49.754831+00:00"
   }
  }
 }
