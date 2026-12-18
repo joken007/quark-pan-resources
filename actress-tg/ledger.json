@@ -13216,16 +13216,82 @@
    "message_id": 1231,
    "sent_at": "2026-12-18T14:51:32.689365+00:00",
    "sha256": "b85614dcce1f39428d7d98f8d09dcb97e432e630c2d21cf7d5e18b6fe9e40d8c"
+  },
+  "1232": {
+   "person": "周也",
+   "styleTags": [
+    "近景",
+    "清透淡妆",
+    "长发"
+   ],
+   "message_id": 1232,
+   "sent_at": "2026-12-18T15:39:49.822205+00:00",
+   "sha256": "7b26077404eb2df66317a4996adb66c3121bdbedb8a044d24c657661c5eed483"
+  },
+  "1233": {
+   "person": "周也",
+   "styleTags": [
+    "肩颈线条",
+    "长发",
+    "日常"
+   ],
+   "message_id": 1233,
+   "sent_at": "2026-12-18T15:39:49.822205+00:00",
+   "sha256": "25b6de5d3f0eb54fd14344b9cba9e21f3732499bacc18af0e6e34fc0a20e56b0"
+  },
+  "1235": {
+   "person": "张雪迎",
+   "styleTags": [
+    "肩颈线条",
+    "露肩",
+    "花",
+    "近景"
+   ],
+   "message_id": 1234,
+   "sent_at": "2026-12-18T15:39:57.948840+00:00",
+   "sha256": "5cae507a32341bacba284d2cec52eac0dbab3d37d1d08de42cbe278737dbd762"
+  },
+  "1236": {
+   "person": "张雪迎",
+   "styleTags": [
+    "抹胸",
+    "肩颈线条",
+    "夜景",
+    "长裙"
+   ],
+   "message_id": 1235,
+   "sent_at": "2026-12-18T15:39:57.948840+00:00",
+   "sha256": "00271aa76f2e970f695b70b982dc1f7d6b653c2d225ab7f236b6f53f369ddcbe"
+  },
+  "1237": {
+   "person": "周雨彤",
+   "styleTags": [
+    "吊带",
+    "短发",
+    "肩颈线条",
+    "光影"
+   ],
+   "message_id": 1236,
+   "sent_at": "2026-12-18T15:40:05.196757+00:00",
+   "sha256": "921c069699832aaa8b6da29343a6cca09853caeb600dbd439384c71007d5af4b"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-18T14:51:06.212951+00:00"
+   "at": "2026-12-18T15:39:27.314865+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
    "at": "2026-12-18T08:14:53.948862+00:00"
+  },
+  "1234": {
+   "error": "HTTPError: HTTP Error 522: Connection Timeout with Origin Server",
+   "at": "2026-12-18T15:39:47.008575+00:00"
+  },
+  "1238": {
+   "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
+   "at": "2026-12-18T15:41:10.200881+00:00"
   }
  }
 }
