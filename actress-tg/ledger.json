@@ -12227,16 +12227,189 @@
    "message_id": 1141,
    "sent_at": "2026-12-18T10:25:08.014329+00:00",
    "sha256": "fec88de238e14851ded3208ea6cce67aaede10d3e6b0b6129ade0eebf6165b32"
+  },
+  "1142": {
+   "person": "关晓彤",
+   "styleTags": [
+    "露腰",
+    "短裙",
+    "肩颈线条"
+   ],
+   "message_id": 1142,
+   "sent_at": "2026-12-18T10:57:48.739817+00:00",
+   "sha256": "27ff261d9c5a58e1d8106b303f6146d894c95ecd839f45d69a2b7dce0330f792"
+  },
+  "1143": {
+   "person": "关晓彤",
+   "styleTags": [
+    "白衬衫",
+    "露肩",
+    "沙发"
+   ],
+   "message_id": 1143,
+   "sent_at": "2026-12-18T10:57:48.739817+00:00",
+   "sha256": "59bdc21146f95c592a101fdf86f8e552ce809f23495ce4ead453df13612bed47"
+  },
+  "1144": {
+   "person": "关晓彤",
+   "styleTags": [
+    "吊带",
+    "短裙",
+    "肩颈线条"
+   ],
+   "message_id": 1144,
+   "sent_at": "2026-12-18T10:57:48.739817+00:00",
+   "sha256": "1c41faefb22cb764026f4f07d1ab11ded21b4cf60831b80d7c6e3f2fe7565307"
+  },
+  "1145": {
+   "person": "关晓彤",
+   "styleTags": [
+    "露肩",
+    "长裙",
+    "肩颈线条"
+   ],
+   "message_id": 1145,
+   "sent_at": "2026-12-18T10:57:48.739817+00:00",
+   "sha256": "bc29c2e64a27296143504c300ec88a136d3a7c710a5c15a720dbb64bdc6b3442"
+  },
+  "1146": {
+   "person": "关晓彤",
+   "styleTags": [
+    "抹胸",
+    "短裙",
+    "海边"
+   ],
+   "message_id": 1146,
+   "sent_at": "2026-12-18T10:57:48.739817+00:00",
+   "sha256": "3b2c7b266ec937056fc192cbdec8dc527086d43d8504be7286963f983113e9ba"
+  },
+  "1147": {
+   "person": "关晓彤",
+   "styleTags": [
+    "近景",
+    "自然笑",
+    "肩颈线条"
+   ],
+   "message_id": 1147,
+   "sent_at": "2026-12-18T10:57:48.739817+00:00",
+   "sha256": "1bc8836614408ad96eb607d309a75a4cfc48132e06c6b5330f2b8502158920d8"
+  },
+  "1149": {
+   "person": "祝绪丹",
+   "styleTags": [
+    "吊带",
+    "肩颈线条",
+    "自然光"
+   ],
+   "message_id": 1148,
+   "sent_at": "2026-12-18T10:59:03.083741+00:00",
+   "sha256": "d92e79f098ed304f6d650c3a974e5dd2450bb93843d6b08893eb8b1a6f428b0f"
+  },
+  "1150": {
+   "person": "祝绪丹",
+   "styleTags": [
+    "吊带",
+    "近景",
+    "肩颈线条"
+   ],
+   "message_id": 1149,
+   "sent_at": "2026-12-18T10:59:03.083741+00:00",
+   "sha256": "9235c0591ada3d6656e3c8e099146656fed2d96368d1d5f0d784ca5fcb7eee1a"
+  },
+  "1151": {
+   "person": "祝绪丹",
+   "styleTags": [
+    "吊带",
+    "长裙",
+    "海边"
+   ],
+   "message_id": 1150,
+   "sent_at": "2026-12-18T10:59:03.083741+00:00",
+   "sha256": "01b457563ad3139c99da6ec204ff7a2fda0ffde02b8a8a91460eb56c2542fe3a"
+  },
+  "1152": {
+   "person": "祝绪丹",
+   "styleTags": [
+    "针织",
+    "近景",
+    "日常"
+   ],
+   "message_id": 1151,
+   "sent_at": "2026-12-18T10:59:03.083741+00:00",
+   "sha256": "a4930da13e7d3efa3af15a1c59793bb0b4a1c66575f81f31d618c3902cbed005"
+  },
+  "1153": {
+   "person": "张子枫",
+   "styleTags": [
+    "露肩",
+    "短裙",
+    "肩颈线条"
+   ],
+   "message_id": 1152,
+   "sent_at": "2026-12-18T11:00:19.262822+00:00",
+   "sha256": "23f4135aaed4185647f240f94b81a611105434e231ae2b864b670a708156ae9c"
+  },
+  "1154": {
+   "person": "张子枫",
+   "styleTags": [
+    "短发",
+    "侧脸",
+    "自然光"
+   ],
+   "message_id": 1153,
+   "sent_at": "2026-12-18T11:00:19.262822+00:00",
+   "sha256": "259dc5faa5dd2d6a0d2178c752f624922c1b8eff1a811081661ed0d15ca812ca"
+  },
+  "1155": {
+   "person": "张子枫",
+   "styleTags": [
+    "短发",
+    "白T恤",
+    "牛仔裤"
+   ],
+   "message_id": 1154,
+   "sent_at": "2026-12-18T11:00:19.262822+00:00",
+   "sha256": "1a3e4e4cbdad807afb7bf8d40347661e6efd8036aef96a4090f91e3bb550ab4f"
+  },
+  "1157": {
+   "person": "孟子义",
+   "styleTags": [
+    "抹胸",
+    "肩颈线条",
+    "自然光"
+   ],
+   "message_id": 1155,
+   "sent_at": "2026-12-18T11:00:28.460139+00:00",
+   "sha256": "91ff93ddfaed128a99f32b03e380bd1374b468cd394ca5100fa46f55d92ff51c"
+  },
+  "1158": {
+   "person": "孟子义",
+   "styleTags": [
+    "针织开衫",
+    "短裙",
+    "坐姿"
+   ],
+   "message_id": 1156,
+   "sent_at": "2026-12-18T11:00:28.460139+00:00",
+   "sha256": "baf85fc6b3d0adba6d6ef8582c476f2300cc04e6716a4d7d36f1b8a46c99f075"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-18T10:23:26.146634+00:00"
+   "at": "2026-12-18T10:57:28.537238+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
    "at": "2026-12-18T08:14:53.948862+00:00"
+  },
+  "1148": {
+   "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
+   "at": "2026-12-18T10:58:53.578247+00:00"
+  },
+  "1156": {
+   "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
+   "at": "2026-12-18T11:00:16.587230+00:00"
   }
  }
 }
