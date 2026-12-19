@@ -15485,12 +15485,60 @@
    "message_id": 1425,
    "sent_at": "2026-12-19T05:38:34.003339+00:00",
    "sha256": "9d76f0f7fb7f646f9472d7ae283d6b15aaa26c019c0b0ab85c40859e9b906471"
+  },
+  "1428": {
+   "person": "朴恩斌",
+   "styleTags": [
+    "日常",
+    "近景",
+    "清透淡妆",
+    "肩颈线条"
+   ],
+   "message_id": 1426,
+   "sent_at": "2026-12-19T05:51:28.139854+00:00",
+   "sha256": "8ab13ad16d76ea68220bb07a853af007f1935244cf2c17e0b02cf1ef9ecadc06"
+  },
+  "1429": {
+   "person": "朴恩斌",
+   "styleTags": [
+    "针织",
+    "露肩",
+    "近景",
+    "清透淡妆"
+   ],
+   "message_id": 1427,
+   "sent_at": "2026-12-19T05:51:28.139854+00:00",
+   "sha256": "b7d80e1f9e6a25ce26d4b97fcb36e31dabe05be9e4631b91ab588917ddd821c1"
+  },
+  "1430": {
+   "person": "祝绪丹",
+   "styleTags": [
+    "吊带",
+    "自然光",
+    "长发",
+    "肩颈线条"
+   ],
+   "message_id": 1428,
+   "sent_at": "2026-12-19T05:51:36.219634+00:00",
+   "sha256": "302d17c32d29ecae9bc4885d09cdf4af314d31edb423a867143c298060f0d92a"
+  },
+  "1431": {
+   "person": "祝绪丹",
+   "styleTags": [
+    "抹胸",
+    "露肩",
+    "肩颈线条",
+    "近景"
+   ],
+   "message_id": 1429,
+   "sent_at": "2026-12-19T05:51:36.219634+00:00",
+   "sha256": "d0d2cff0234c7f5c2fec72b3ed2f2cd01134435c9dde285c1a7a48521dc7994b"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-19T05:37:54.156889+00:00"
+   "at": "2026-12-19T05:51:11.279024+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -15498,11 +15546,11 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-19T05:37:58.226765+00:00"
+   "at": "2026-12-19T05:51:15.386421+00:00"
   },
   "1369": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-19T05:38:02.263215+00:00"
+   "at": "2026-12-19T05:51:19.439591+00:00"
   }
  }
 }
