@@ -6472,8 +6472,88 @@
    "image_url": "https://q4.itc.cn/q_70/images03/20240831/21e5058c963c4910998e5098fe9b2d95.png",
    "file": null,
    "sha256": "294cc387bfecfe5f5ce35eb5cbcee4db9be6f19b699663fd18550ae93269342d"
+  },
+  {
+   "photo_id": 1454,
+   "person": "欧阳娜娜",
+   "styleTags": [
+    "抹胸",
+    "肩颈线条",
+    "长发",
+    "近景"
+   ],
+   "note": "15:01批",
+   "width": 2000,
+   "height": 3000,
+   "image_url": "https://p4.itc.cn/q_70/images01/20211105/a68a5d87808942f9b7ed20be12225d1d.jpeg",
+   "file": null,
+   "sha256": "d92e227efd5b0be20c38806a0ff436e37a2e9629098c594fc63c0592a2b70f52"
+  },
+  {
+   "photo_id": 1455,
+   "person": "欧阳娜娜",
+   "styleTags": [
+    "吊带",
+    "肩颈线条",
+    "长发",
+    "自然光"
+   ],
+   "note": "15:01批",
+   "width": 2000,
+   "height": 2745,
+   "image_url": "https://pic.rmb.bdstatic.com/bjh/cms/240831/67b9bf72ace483feb880519e97e6bd22_1725087093.4096_369.jpeg",
+   "file": null,
+   "sha256": "d62d69854f16902ab816f07fc16252f64207b966ad6587fad4c9ec3f4f2dcb76"
+  },
+  {
+   "photo_id": 1456,
+   "person": "欧阳娜娜",
+   "styleTags": [
+    "吊带",
+    "背影",
+    "回眸",
+    "日常"
+   ],
+   "note": "15:01批",
+   "width": 2000,
+   "height": 2547,
+   "image_url": "https://p9.itc.cn/images01/20231031/476b64b2bba743f1b5b26e3d595d3d64.jpeg",
+   "file": null,
+   "sha256": "8dbb9ebad4f3c079556520f83573a89f25b21d23d7c69f4b63d87fead18e38c6"
+  },
+  {
+   "photo_id": 1457,
+   "person": "张子枫",
+   "styleTags": [
+    "白T恤",
+    "坐姿",
+    "侧脸",
+    "日常"
+   ],
+   "note": "15:01批",
+   "width": 2681,
+   "height": 3073,
+   "image_url": "https://pic.rmb.bdstatic.com/bfad96f76f32c3c30162cc5e35fac4c8.jpeg",
+   "file": null,
+   "sha256": "b4863ee289202d3f6a3fa0a7ea85c853dd006702a1f9ea7aed0588331727f7cf"
+  },
+  {
+   "photo_id": 1458,
+   "person": "张子枫",
+   "styleTags": [
+    "吊带",
+    "牛仔裤",
+    "坐姿",
+    "侧脸"
+   ],
+   "note": "15:01批",
+   "width": 2000,
+   "height": 3000,
+   "image_url": "https://p5.itc.cn/images01/20220817/95697a14595c4f62bcee8f9db28d1983.jpeg",
+   "file": null,
+   "sha256": "a0727738279f8dcf5573888b0061bda729e9c6c07695bd60633d40f30a670d63"
   }
  ],
- "total": 422,
- "generatedAt": "2026-12-19T07:04:52.268088+00:00"
+ "total": 427,
+ "generatedAt": "2026-12-19T07:42:33.929815+00:00"
 }
