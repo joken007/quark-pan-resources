@@ -6552,8 +6552,88 @@
    "image_url": "https://p5.itc.cn/images01/20220817/95697a14595c4f62bcee8f9db28d1983.jpeg",
    "file": null,
    "sha256": "a0727738279f8dcf5573888b0061bda729e9c6c07695bd60633d40f30a670d63"
+  },
+  {
+   "photo_id": 1459,
+   "person": "祝绪丹",
+   "styleTags": [
+    "短裙",
+    "日常",
+    "自然笑",
+    "长发"
+   ],
+   "note": "15:31批",
+   "width": 1500,
+   "height": 2250,
+   "image_url": "https://pic.rmb.bdstatic.com/bjh/news/fd2f4a3c5ce337875749eb0ae875dbec5208.jpeg",
+   "file": null,
+   "sha256": "ab8cfdfcf0bed601f02c730705c936a060f650e112f702a60f3d81631324e418"
+  },
+  {
+   "photo_id": 1460,
+   "person": "章若楠",
+   "styleTags": [
+    "近景",
+    "清透淡妆",
+    "长发",
+    "自然光"
+   ],
+   "note": "15:31批",
+   "width": 1080,
+   "height": 2400,
+   "image_url": "https://pic.rmb.bdstatic.com/bjh/news/314c461039c47f257c31cc123e4592167314.jpeg",
+   "file": null,
+   "sha256": "e004511e492672bbaa552003ebf350d20fba614f240ea26cfc59cd07b5bfa8ae"
+  },
+  {
+   "photo_id": 1461,
+   "person": "周也",
+   "styleTags": [
+    "白T恤",
+    "近景",
+    "自然笑",
+    "清透淡妆"
+   ],
+   "note": "15:31批",
+   "width": 1759,
+   "height": 3717,
+   "image_url": "https://q9.itc.cn/images01/20240207/7acbf7e1d79e449cb95b49c05daf6bad.jpeg",
+   "file": null,
+   "sha256": "d9017ee3755b3aa5dde4ccc9d7075c028f235f892ef7a6dda9fe9039f6ace087"
+  },
+  {
+   "photo_id": 1462,
+   "person": "章若楠",
+   "styleTags": [
+    "牛仔外套",
+    "坐姿",
+    "日常",
+    "长发"
+   ],
+   "note": "15:31批",
+   "width": 2000,
+   "height": 2880,
+   "image_url": "https://p7.itc.cn/images01/20230619/402060aa09ca4953a2c54c782531248c.jpeg",
+   "file": null,
+   "sha256": "f580afc364a5fd8a09408a5062c4b1b417c0673c9fc82b99db9e9fe4778f998e"
+  },
+  {
+   "photo_id": 1463,
+   "person": "孟子义",
+   "styleTags": [
+    "肩颈线条",
+    "露肩",
+    "长发",
+    "近景"
+   ],
+   "note": "15:31批",
+   "width": 2253,
+   "height": 3000,
+   "image_url": "https://p0.ssl.img.360kuai.com/dmfd/__60/t11508c75c85df7cfdbb0c198b5.webp",
+   "file": null,
+   "sha256": "de029092c5a8097037ba45e2c2d83f0d3df658f727d6996a8332349ae2224037"
   }
  ],
- "total": 427,
- "generatedAt": "2026-12-19T07:42:33.929815+00:00"
+ "total": 432,
+ "generatedAt": "2026-12-19T08:10:10.955628+00:00"
 }
