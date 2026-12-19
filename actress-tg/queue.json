@@ -7124,8 +7124,88 @@
    "image_url": "http://img.xingxiaoculture.com/origin/2025/06/12/a6fa4982e620094dcc454146221883771749673551.jpg",
    "file": null,
    "sha256": "d9748f2ef0047d149f72280093fdb4dcd56e8204ac9de659f2efff8532cd01db"
+  },
+  {
+   "photo_id": 1495,
+   "person": "王楚然",
+   "styleTags": [
+    "日常",
+    "长发",
+    "全身",
+    "短裙"
+   ],
+   "note": "18:31批",
+   "width": 1500,
+   "height": 2181,
+   "image_url": "https://img.xingxiaoculture.com/origin/2024/07/27/d50f01bf47a5b95195c094c96a0fc2dd1722066982.jpg",
+   "file": null,
+   "sha256": "aef24d6027d07e9523a7a4b08c84d90e108a0ffd8699b48249812e778212fbb5"
+  },
+  {
+   "photo_id": 1496,
+   "person": "王楚然",
+   "styleTags": [
+    "肩颈线条",
+    "近景",
+    "长发",
+    "清透淡妆"
+   ],
+   "note": "18:31批",
+   "width": 1500,
+   "height": 1937,
+   "image_url": "https://img.xingxiaoculture.com/origin/2024/08/12/ce0478ae15be04f76a2607838aa5c7941723453780.jpg",
+   "file": null,
+   "sha256": "8ad004df8aa2e410d35d3a5f8c8b98f009344401e41e7021f464bf44cbc4af2c"
+  },
+  {
+   "photo_id": 1497,
+   "person": "赵今麦",
+   "styleTags": [
+    "抹胸",
+    "肩颈线条",
+    "近景",
+    "留白"
+   ],
+   "note": "18:31批",
+   "width": 1500,
+   "height": 2187,
+   "image_url": "https://img.xingxiaoculture.com/origin/2024/09/22/7f5c7224aaf3243b72860cd7e16cfb6a1726984051.jpg",
+   "file": null,
+   "sha256": "9e7da828d04d476b33e4ed37df7585b8d7367df10efc6af755b53ceb4c8ebf78"
+  },
+  {
+   "photo_id": 1498,
+   "person": "关晓彤",
+   "styleTags": [
+    "吊带",
+    "肩颈线条",
+    "近景",
+    "长发"
+   ],
+   "note": "18:31批",
+   "width": 1500,
+   "height": 1934,
+   "image_url": "http://img.xingxiaoculture.com/origin/2025/09/01/651756bf578b3637f73d730d8877c9b31756673210.jpg",
+   "file": null,
+   "sha256": "4fc89296af6615c0dcccf419ab8e5270ef97789fc8993072275ca8c00fd7d11f"
+  },
+  {
+   "photo_id": 1499,
+   "person": "宋雨琦",
+   "styleTags": [
+    "露腰",
+    "牛仔短裤",
+    "全身",
+    "长发"
+   ],
+   "note": "18:31批",
+   "width": 1500,
+   "height": 2186,
+   "image_url": "http://img.xingxiaoculture.com/origin/2024/11/28/8a2356950e7c494579e579851d8fcdb71732795815.jpg",
+   "file": null,
+   "sha256": "ba6a9b9843506fb175bca38b5e331247a7d1d24429991658547e7cd657c2fe0f"
   }
  ],
- "total": 463,
- "generatedAt": "2026-12-19T10:14:57.550448+00:00"
+ "total": 468,
+ "generatedAt": "2026-12-19T10:47:21.723950+00:00"
 }
