@@ -15713,12 +15713,94 @@
    "message_id": 1444,
    "sent_at": "2026-12-19T06:37:21.436527+00:00",
    "sha256": "6c3ad300cd37160d275efe524f5c66e3573e9f363c255fe36866fee94b1cdbdb"
+  },
+  "1436": {
+   "person": "赵丽颖",
+   "styleTags": [
+    "吊带",
+    "短裙",
+    "坐姿",
+    "肩颈线条"
+   ],
+   "message_id": 1445,
+   "sent_at": "2026-12-19T07:05:30.408441+00:00",
+   "sha256": "e7648585a09a2859d94e63729ba1b9347cc6b16a58faa8d3ba543d7ebf01dc58"
+  },
+  "1448": {
+   "person": "张婧仪",
+   "styleTags": [
+    "日常",
+    "长发",
+    "全身"
+   ],
+   "message_id": 1446,
+   "sent_at": "2026-12-19T07:05:41.108133+00:00",
+   "sha256": "27ad6da3419502dd12d6963712541e8395270261464d5f5e666cd81960e37f83"
+  },
+  "1449": {
+   "person": "张婧仪",
+   "styleTags": [
+    "近景",
+    "长发",
+    "自然光"
+   ],
+   "message_id": 1447,
+   "sent_at": "2026-12-19T07:05:41.108133+00:00",
+   "sha256": "f11156aa997ccb13fb02a63d2c490f0d8d9a74c25a450982be5470f9b029945d"
+  },
+  "1450": {
+   "person": "张婧仪",
+   "styleTags": [
+    "抹胸",
+    "肩颈线条",
+    "长发",
+    "自然笑"
+   ],
+   "message_id": 1448,
+   "sent_at": "2026-12-19T07:05:41.108133+00:00",
+   "sha256": "199200d00b4f72025a761333bcaa6547d0716fbaaa46473a2604641dba36dbda"
+  },
+  "1451": {
+   "person": "任敏",
+   "styleTags": [
+    "抹胸",
+    "肩颈线条",
+    "花",
+    "长发"
+   ],
+   "message_id": 1449,
+   "sent_at": "2026-12-19T07:05:47.103521+00:00",
+   "sha256": "ca481ccbdc6676cb0c9bd90dc051fc763fd9332fb3947d32d4c4fb056a57cac5"
+  },
+  "1452": {
+   "person": "李圣经",
+   "styleTags": [
+    "日常",
+    "长发",
+    "近景",
+    "坐姿"
+   ],
+   "message_id": 1450,
+   "sent_at": "2026-12-19T07:05:52.873668+00:00",
+   "sha256": "5ed79acbabff0556a6fe0336da4ab90cf46aa3a74fd58f02eabb79628b2ed202"
+  },
+  "1453": {
+   "person": "谭松韵",
+   "styleTags": [
+    "针织",
+    "花",
+    "长发",
+    "自然光"
+   ],
+   "message_id": 1451,
+   "sent_at": "2026-12-19T07:05:59.468396+00:00",
+   "sha256": "736f3bb13634e67d195708297b581726ec80e4273596caa09e2dc8a210a9bbdd"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-19T06:26:57.168131+00:00"
+   "at": "2026-12-19T07:05:13.607049+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -15726,15 +15808,11 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-19T06:27:01.223741+00:00"
+   "at": "2026-12-19T07:05:17.688430+00:00"
   },
   "1369": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-19T06:27:05.266786+00:00"
-  },
-  "1436": {
-   "error": "URLError: <urlopen error timed out>",
-   "at": "2026-12-19T06:35:25.028217+00:00"
+   "at": "2026-12-19T07:05:21.727047+00:00"
   }
  }
 }
