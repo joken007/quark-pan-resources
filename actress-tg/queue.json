@@ -4996,8 +4996,182 @@
    "image_url": "https://image.uczzd.cn/4813393478018543171.jpg?id=0",
    "file": null,
    "sha256": "a9880f664491ddd9699316ac9e3594d7ccc1d9cb6553d22187e48440adef5b87"
+  },
+  {
+   "photo_id": 1361,
+   "person": "IU",
+   "styleTags": [
+    "近景",
+    "花",
+    "清透淡妆",
+    "长发"
+   ],
+   "note": "09:01批",
+   "width": 2048,
+   "height": 2560,
+   "image_url": "https://ellethailand.com/wp-content/uploads/2025/03/07_2416-2-scaled.jpg",
+   "file": null,
+   "sha256": "45b6e7eca290a04ef896e3b7dbbfae10276f99f1cfa3ef2f93aa2d26ab65689a"
+  },
+  {
+   "photo_id": 1362,
+   "person": "IU",
+   "styleTags": [
+    "牛仔裤",
+    "露腰",
+    "日常",
+    "街道"
+   ],
+   "note": "09:01批",
+   "width": 1080,
+   "height": 1920,
+   "image_url": "https://cdn.omgidol.com/wp-content/uploads/2025/07/iu-%EC%95%84%EC%9D%B4%EC%9C%A0-photo-4.webp",
+   "file": null,
+   "sha256": "3987f0d02a13cfb2cfb30bea7522f82e921b70cbddf2f2788f69a80a563d16b1"
+  },
+  {
+   "photo_id": 1363,
+   "person": "林允儿",
+   "styleTags": [
+    "近景",
+    "白衬衫",
+    "长发",
+    "清透淡妆"
+   ],
+   "note": "09:01批",
+   "width": 1824,
+   "height": 3648,
+   "image_url": "https://p3.toutiaoimg.com/origin/tos-cn-i-qvj2lq49k0/f1bd85a5fda34b37966a4d72ae7dc5f2?from=pc.jpg",
+   "file": null,
+   "sha256": "c43b04c7a6ab6c52cb490d83b26a7c803148971652fe4336eba8eeeb40e17901"
+  },
+  {
+   "photo_id": 1364,
+   "person": "林允儿",
+   "styleTags": [
+    "自然笑",
+    "针织",
+    "草地",
+    "长发"
+   ],
+   "note": "09:01批",
+   "width": 1440,
+   "height": 2048,
+   "image_url": "https://kenh14cdn.com/2019/7/27/hinh-6-1564226825336164099360.jpg",
+   "file": null,
+   "sha256": "5abbf75eea0751b9d78c75e0e9504df6856d362656cdc9c29258898474d91f9c"
+  },
+  {
+   "photo_id": 1365,
+   "person": "裴珠泫",
+   "styleTags": [
+    "近景",
+    "长发",
+    "清透淡妆"
+   ],
+   "note": "09:01批",
+   "width": 1500,
+   "height": 2000,
+   "image_url": "https://dispatch.cdnser.be/cms-content/uploads/2026/03/16/9882c8fc-fa8d-45e2-ab96-9d351028e1cc.jpg",
+   "file": null,
+   "sha256": "04314554eeeaa11061b13c9c98538fed517c199eacd3189b4352db4b647dfa88"
+  },
+  {
+   "photo_id": 1366,
+   "person": "裴珠泫",
+   "styleTags": [
+    "长发",
+    "近景",
+    "暗调"
+   ],
+   "note": "09:01批",
+   "width": 1366,
+   "height": 1984,
+   "image_url": "http://img.xingxiaoculture.com/origin/2024/11/20/dd4f5ca050ff5b5dd51ff4ca4c69abc41732060106.jpg",
+   "file": null,
+   "sha256": "56dfd020174b61ee7752da11dc90354fbbaded08177f396db51302893e2e9e9a"
+  },
+  {
+   "photo_id": 1367,
+   "person": "裴珠泫",
+   "styleTags": [
+    "近景",
+    "清透淡妆",
+    "长发",
+    "日常"
+   ],
+   "note": "09:01批",
+   "width": 3000,
+   "height": 4000,
+   "image_url": "https://0.soompi.io/wp-content/uploads/2026/03/18081223/Irene-2-4.jpeg",
+   "file": null,
+   "sha256": "366524eb686c9f838e74ffd75a46cf5fb3bbc5f7c383bc2c3c31399a49b798cf"
+  },
+  {
+   "photo_id": 1368,
+   "person": "裴珠泫",
+   "styleTags": [
+    "抹胸",
+    "肩颈线条",
+    "长发",
+    "近景"
+   ],
+   "note": "09:01批",
+   "width": 1281,
+   "height": 1920,
+   "image_url": "https://image.koreaboo.com/2024/06/rv-irene-2an-pfp-1.jpg",
+   "file": null,
+   "sha256": "f7c05f542f6fb159e19ced410257dd7859188a96549ab6823356d3f922f98fd6"
+  },
+  {
+   "photo_id": 1369,
+   "person": "金智媛",
+   "styleTags": [
+    "牛仔裤",
+    "日常",
+    "长发",
+    "街道"
+   ],
+   "note": "09:01批",
+   "width": 1740,
+   "height": 2906,
+   "image_url": "https://assets.juksy.com/files/articles/152897/6ace20a1d0363.jpg",
+   "file": null,
+   "sha256": "6aa42982162ca4b2cdfee2d79db4a429cb04c0a650b98484bfd63e99ac8ac8ad"
+  },
+  {
+   "photo_id": 1370,
+   "person": "金智媛",
+   "styleTags": [
+    "近景",
+    "白衬衫",
+    "长发",
+    "肩颈线条"
+   ],
+   "note": "09:01批",
+   "width": 2000,
+   "height": 3000,
+   "image_url": "https://image.tmdb.org/t/p/original/eudCsxwGFiWqy5kxYWN510PuksP.jpg",
+   "file": null,
+   "sha256": "8f6b054f7b0d95983000dcd03bcc6f20dd9230a01cca7b70ee6e6093d6e57af8"
+  },
+  {
+   "photo_id": 1371,
+   "person": "金智媛",
+   "styleTags": [
+    "日常",
+    "街道",
+    "长发",
+    "全身"
+   ],
+   "note": "09:01批",
+   "width": 1707,
+   "height": 2560,
+   "image_url": "https://cdn.feetdatabase.com/photos/Kim-Ji-won-Feet-8799677.jpg",
+   "file": null,
+   "sha256": "f634cd4f96b5b8319a7eaac2f6ce7e4629f3faef8fd438185ba13d4f701ff3e5"
   }
  ],
- "total": 329,
- "generatedAt": "2026-12-19T01:10:58.770910+00:00"
+ "total": 340,
+ "generatedAt": "2026-12-19T01:50:40.679827+00:00"
 }
