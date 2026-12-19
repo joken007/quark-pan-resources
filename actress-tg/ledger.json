@@ -15915,12 +15915,84 @@
    "message_id": 1461,
    "sent_at": "2026-12-19T08:11:16.303783+00:00",
    "sha256": "b1fe68e4b1847eb6f64a11986ff8cf6ef4f8d45da87bb2a434e8346a8511cc33"
+  },
+  "1469": {
+   "person": "田曦薇",
+   "styleTags": [
+    "牛仔裤",
+    "日常",
+    "白T恤",
+    "自然笑"
+   ],
+   "message_id": 1462,
+   "sent_at": "2026-12-19T08:31:35.877724+00:00",
+   "sha256": "7705af3bd1ad742b3c04d234e24d6b9b6d8131782749d9f70491a59303f583ae"
+  },
+  "1464": {
+   "person": "王楚然",
+   "styleTags": [
+    "西装",
+    "坐姿",
+    "长发",
+    "侧脸"
+   ],
+   "message_id": 1463,
+   "sent_at": "2026-12-19T08:32:41.350829+00:00",
+   "sha256": "c8b585fc3448c93c3684bddcb35696183208f5f253e9ed6801dc6a32f0155844"
+  },
+  "1465": {
+   "person": "王楚然",
+   "styleTags": [
+    "吊带",
+    "肩颈线条",
+    "自然光",
+    "近景"
+   ],
+   "message_id": 1464,
+   "sent_at": "2026-12-19T08:32:41.350829+00:00",
+   "sha256": "6ca5425dd20bdece18b5ab70291e275f6513934b889e5ceabb8e7c3323d3ecf5"
+  },
+  "1466": {
+   "person": "赵今麦",
+   "styleTags": [
+    "针织",
+    "露腰",
+    "牛仔裤",
+    "自然笑"
+   ],
+   "message_id": 1465,
+   "sent_at": "2026-12-19T08:32:51.443284+00:00",
+   "sha256": "251eeb422c63a0442fde60da0e68b57b9e594d5600ccef0814de16ef0488a399"
+  },
+  "1467": {
+   "person": "赵今麦",
+   "styleTags": [
+    "近景",
+    "肩颈线条",
+    "清透淡妆",
+    "长发"
+   ],
+   "message_id": 1466,
+   "sent_at": "2026-12-19T08:32:51.443284+00:00",
+   "sha256": "f6f9cc03011b67dcdd6e54bdd7cb5ffa24c0af624f68d8bee1c687f3971555e6"
+  },
+  "1468": {
+   "person": "赵今麦",
+   "styleTags": [
+    "肩颈线条",
+    "近景",
+    "长发",
+    "侧脸"
+   ],
+   "message_id": 1467,
+   "sent_at": "2026-12-19T08:32:51.443284+00:00",
+   "sha256": "49929a461490f6940964e1650f9c5c30c67327e4d39eb247a0ddb05eb85110b8"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-19T08:10:32.023386+00:00"
+   "at": "2026-12-19T08:31:26.994402+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -15928,11 +16000,11 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-19T08:10:36.103506+00:00"
+   "at": "2026-12-19T08:31:31.037561+00:00"
   },
   "1369": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-19T08:10:40.143657+00:00"
+   "at": "2026-12-19T08:31:39.910303+00:00"
   }
  }
 }
