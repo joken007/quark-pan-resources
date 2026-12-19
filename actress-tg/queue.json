@@ -6728,8 +6728,102 @@
    "image_url": "https://b0.bdstatic.com/c89fb2f97a551ee60b09ebe0f0423b3f.jpg",
    "file": null,
    "sha256": "7705af3bd1ad742b3c04d234e24d6b9b6d8131782749d9f70491a59303f583ae"
+  },
+  {
+   "photo_id": 1470,
+   "person": "关晓彤",
+   "styleTags": [
+    "吊带",
+    "肩颈线条",
+    "近景",
+    "长发"
+   ],
+   "note": "16:31批",
+   "width": 1500,
+   "height": 2600,
+   "image_url": "http://img.xingxiaoculture.com/origin/2025/07/01/75a6d42b260d3950821021ea82893f341751319855.jpg",
+   "file": null,
+   "sha256": "99a76c4add13a9dd1357c43bd951c262809f4d68f303f6446e28e70fcac876e1"
+  },
+  {
+   "photo_id": 1471,
+   "person": "周也",
+   "styleTags": [
+    "白衬衫",
+    "长发",
+    "近景",
+    "自然光"
+   ],
+   "note": "16:31批",
+   "width": 1500,
+   "height": 2182,
+   "image_url": "http://img.xingxiaoculture.com/origin/2024/11/25/d094e579f753971d19e541ffe15528c51732503038.jpg",
+   "file": null,
+   "sha256": "9faacfc293af5026402ccf8b8d35cf3b7d1247215fee2f3e408f1003263940a8"
+  },
+  {
+   "photo_id": 1472,
+   "person": "章若楠",
+   "styleTags": [
+    "日常",
+    "长发",
+    "坐姿",
+    "留白"
+   ],
+   "note": "16:31批",
+   "width": 1500,
+   "height": 2181,
+   "image_url": "https://img.xingxiaoculture.com/origin/2024/08/05/e7e9a17194c46599ac26f45252fe21b11722803300.jpg",
+   "file": null,
+   "sha256": "8e2f6ddbfe8efcae5d9ff20d6127be76bf8f11ee6a812064c4f9baefbe9dc794"
+  },
+  {
+   "photo_id": 1473,
+   "person": "陈昊宇",
+   "styleTags": [
+    "近景",
+    "长发",
+    "肩颈线条"
+   ],
+   "note": "16:31批",
+   "width": 1500,
+   "height": 1936,
+   "image_url": "https://img.xingxiaoculture.com/origin/2024/08/08/e47630c44a46dd2fa33fd87e69309ef61723052657.jpg",
+   "file": null,
+   "sha256": "89d0fc68a260cc9c356830c9c01dd5207221cb30acd78c66c3459f8d7c8d5835"
+  },
+  {
+   "photo_id": 1474,
+   "person": "关晓彤",
+   "styleTags": [
+    "短发",
+    "街道",
+    "夜景",
+    "日常"
+   ],
+   "note": "16:31批",
+   "width": 1500,
+   "height": 2184,
+   "image_url": "http://img.xingxiaoculture.com/origin/2024/10/10/ef8cb3067d9da03392d3d3a5439f2de51728566885.jpg",
+   "file": null,
+   "sha256": "73b1ba645da337c9d2c6f817aa6c13aa32272d4ad87ad6a50d3f4dd2b870a088"
+  },
+  {
+   "photo_id": 1475,
+   "person": "陈昊宇",
+   "styleTags": [
+    "近景",
+    "长发",
+    "清透淡妆"
+   ],
+   "note": "16:31批",
+   "width": 1499,
+   "height": 1934,
+   "image_url": "https://img.xingxiaoculture.com/origin/2024/08/08/67a218b6ce0a469ea4d050dd92902b6d1723052675.jpg",
+   "file": null,
+   "sha256": "924a72313ade7603591ea63c8f2abf2ebec8b17d60712cdaef7b4958d19a6fb0"
   }
  ],
- "total": 438,
- "generatedAt": "2026-12-19T08:30:46.634113+00:00"
+ "total": 444,
+ "generatedAt": "2026-12-19T08:54:05.183567+00:00"
 }
