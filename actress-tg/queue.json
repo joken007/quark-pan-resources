@@ -6901,8 +6901,119 @@
    "image_url": "http://img.xingxiaoculture.com/origin/2025/09/01/6dabe2d8ff5a4f3013192921a137f8721756673226.jpg",
    "file": null,
    "sha256": "13699c78daec6b68f75b94ba8e61f0d485e31062d86591834684e9c3617eaa26"
+  },
+  {
+   "photo_id": 1481,
+   "person": "周也",
+   "styleTags": [
+    "肩颈线条",
+    "近景",
+    "长发",
+    "清透淡妆"
+   ],
+   "note": "17:31批",
+   "width": 1500,
+   "height": 2185,
+   "image_url": "http://img.xingxiaoculture.com/origin/2025/03/07/87b5eb7cfbd63fc241ed6fd7be2060381741293131.jpg",
+   "file": null,
+   "sha256": "c535923cfa4c4b0e3e95733e61566d666693d7411c026c30cd9ac7efb331a256"
+  },
+  {
+   "photo_id": 1482,
+   "person": "周也",
+   "styleTags": [
+    "日常",
+    "近景",
+    "长发",
+    "自然光"
+   ],
+   "note": "17:31批",
+   "width": 1500,
+   "height": 2185,
+   "image_url": "http://img.xingxiaoculture.com/origin/2025/03/07/b3302c41e1f8fc0c711a43dc1475f2741741293181.jpg",
+   "file": null,
+   "sha256": "80dd805be797a8aff9f68c8ea117ddef3bce1cb44a9c969487348f5713eeff30"
+  },
+  {
+   "photo_id": 1483,
+   "person": "周也",
+   "styleTags": [
+    "回眸",
+    "日常",
+    "长发",
+    "自然光"
+   ],
+   "note": "17:31批",
+   "width": 1499,
+   "height": 1933,
+   "image_url": "http://img.xingxiaoculture.com/origin/2024/11/10/0f1afd03ca31830824f0a9603c4e2b371731221229.jpg",
+   "file": null,
+   "sha256": "531ae42e518d8bdb681df8e5ae7f6e5a93d51799b02a0256d2f0858ca91d3386"
+  },
+  {
+   "photo_id": 1484,
+   "person": "李一桐",
+   "styleTags": [
+    "肩颈线条",
+    "近景",
+    "长发"
+   ],
+   "note": "17:31批",
+   "width": 1320,
+   "height": 2803,
+   "image_url": "http://img.xingxiaoculture.com/origin/2025/04/21/9105693544340a071e1ee45bd9ce1d951745206500.jpg",
+   "file": null,
+   "sha256": "051fda23876e032179902b29e917495bb695b1fc9b73a80d25088785c3ceeabb"
+  },
+  {
+   "photo_id": 1485,
+   "person": "田曦薇",
+   "styleTags": [
+    "肩颈线条",
+    "近景",
+    "自然笑",
+    "长发"
+   ],
+   "note": "17:31批",
+   "width": 1500,
+   "height": 2185,
+   "image_url": "http://img.xingxiaoculture.com/origin/2025/06/12/794a50f6e343f950c2aa8b69cfb984081749673581.jpg",
+   "file": null,
+   "sha256": "76b2beb85c001844bd4f4b23cf2dc805116802861c78789c97cc5010eddb4171"
+  },
+  {
+   "photo_id": 1486,
+   "person": "关晓彤",
+   "styleTags": [
+    "近景",
+    "长发",
+    "清透淡妆",
+    "侧脸"
+   ],
+   "note": "17:31批",
+   "width": 1500,
+   "height": 2183,
+   "image_url": "http://img.xingxiaoculture.com/origin/2025/02/22/f947b3bfde6b499f029476ed15ca72e31740191801.jpg",
+   "file": null,
+   "sha256": "396750ded779a88f430684185cd20cb87170e8582e60fcf0b27f26cb8b286af5"
+  },
+  {
+   "photo_id": 1487,
+   "person": "关晓彤",
+   "styleTags": [
+    "回眸",
+    "近景",
+    "长发",
+    "暗调"
+   ],
+   "note": "17:31批",
+   "width": 1500,
+   "height": 1931,
+   "image_url": "http://img.xingxiaoculture.com/origin/2025/09/01/99fc0ba89cd70ba20f6f7bd83cf634071756673200.jpg",
+   "file": null,
+   "sha256": "99e5c4d435d8d7fe47556dc072cbf955c9e1173d2e4b6e02b2b58559b872bee3"
   }
  ],
- "total": 449,
- "generatedAt": "2026-12-19T09:33:29.928266+00:00"
+ "total": 456,
+ "generatedAt": "2026-12-19T09:40:44.474993+00:00"
 }
