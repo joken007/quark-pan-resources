@@ -15987,12 +15987,82 @@
    "message_id": 1467,
    "sent_at": "2026-12-19T08:32:51.443284+00:00",
    "sha256": "49929a461490f6940964e1650f9c5c30c67327e4d39eb247a0ddb05eb85110b8"
+  },
+  "1470": {
+   "person": "关晓彤",
+   "styleTags": [
+    "吊带",
+    "肩颈线条",
+    "近景",
+    "长发"
+   ],
+   "message_id": 1468,
+   "sent_at": "2026-12-19T08:54:42.993381+00:00",
+   "sha256": "ea97169cc0b532c0056ba2fd20d99b28c8344a2b025eb16dc8e6e8a058783748"
+  },
+  "1474": {
+   "person": "关晓彤",
+   "styleTags": [
+    "短发",
+    "街道",
+    "夜景",
+    "日常"
+   ],
+   "message_id": 1469,
+   "sent_at": "2026-12-19T08:54:42.993381+00:00",
+   "sha256": "73b1ba645da337c9d2c6f817aa6c13aa32272d4ad87ad6a50d3f4dd2b870a088"
+  },
+  "1471": {
+   "person": "周也",
+   "styleTags": [
+    "白衬衫",
+    "长发",
+    "近景",
+    "自然光"
+   ],
+   "message_id": 1470,
+   "sent_at": "2026-12-19T08:54:49.357031+00:00",
+   "sha256": "9faacfc293af5026402ccf8b8d35cf3b7d1247215fee2f3e408f1003263940a8"
+  },
+  "1472": {
+   "person": "章若楠",
+   "styleTags": [
+    "日常",
+    "长发",
+    "坐姿",
+    "留白"
+   ],
+   "message_id": 1471,
+   "sent_at": "2026-12-19T08:54:56.316764+00:00",
+   "sha256": "8e2f6ddbfe8efcae5d9ff20d6127be76bf8f11ee6a812064c4f9baefbe9dc794"
+  },
+  "1473": {
+   "person": "陈昊宇",
+   "styleTags": [
+    "近景",
+    "长发",
+    "肩颈线条"
+   ],
+   "message_id": 1472,
+   "sent_at": "2026-12-19T08:55:06.858575+00:00",
+   "sha256": "89d0fc68a260cc9c356830c9c01dd5207221cb30acd78c66c3459f8d7c8d5835"
+  },
+  "1475": {
+   "person": "陈昊宇",
+   "styleTags": [
+    "近景",
+    "长发",
+    "清透淡妆"
+   ],
+   "message_id": 1473,
+   "sent_at": "2026-12-19T08:55:06.858575+00:00",
+   "sha256": "924a72313ade7603591ea63c8f2abf2ebec8b17d60712cdaef7b4958d19a6fb0"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-19T08:31:26.994402+00:00"
+   "at": "2026-12-19T08:54:23.714843+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -16000,11 +16070,11 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-19T08:31:31.037561+00:00"
+   "at": "2026-12-19T08:54:27.793168+00:00"
   },
   "1369": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-19T08:31:39.910303+00:00"
+   "at": "2026-12-19T08:54:31.833345+00:00"
   }
  }
 }
