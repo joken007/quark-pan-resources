@@ -16481,12 +16481,121 @@
    "message_id": 1509,
    "sent_at": "2026-12-19T11:15:59.733351+00:00",
    "sha256": "d44f48f4d61bb7fbe49591213b1e63915ed129effaa6a8e4845ab038145ca311"
+  },
+  "1513": {
+   "person": "田曦薇",
+   "styleTags": [
+    "居家",
+    "长发",
+    "近景",
+    "清透淡妆"
+   ],
+   "message_id": 1510,
+   "sent_at": "2026-12-19T11:38:48.247708+00:00",
+   "sha256": "999fa0df77ea9116ec15808af93f27319634e82e785071e8705c03f59e006aee"
+  },
+  "1514": {
+   "person": "赵今麦",
+   "styleTags": [
+    "白衬衫",
+    "牛仔裤",
+    "长发",
+    "日常"
+   ],
+   "message_id": 1511,
+   "sent_at": "2026-12-19T11:38:59.942964+00:00",
+   "sha256": "a2ba0d1eba2ef31eedd6e2fe6d44d8bf934d40959ed563b55454589eef0f2b76"
+  },
+  "1515": {
+   "person": "周也",
+   "styleTags": [
+    "白衬衫",
+    "长发",
+    "自然光",
+    "近景"
+   ],
+   "message_id": 1512,
+   "sent_at": "2026-12-19T11:39:13.792002+00:00",
+   "sha256": "08370dab7cb0c3671c4bd7b98efb0cfe919b8b626ebb210fd7bbe0f50ecdc2f0"
+  },
+  "1516": {
+   "person": "周也",
+   "styleTags": [
+    "衬衫",
+    "长发",
+    "近景",
+    "清透淡妆"
+   ],
+   "message_id": 1513,
+   "sent_at": "2026-12-19T11:39:13.792002+00:00",
+   "sha256": "ba2ca3bbb1c2143332538980b5ddd7a8d39ee730501f64c693d21669a609909d"
+  },
+  "1517": {
+   "person": "周也",
+   "styleTags": [
+    "吊带",
+    "短发",
+    "自然笑",
+    "户外",
+    "肩颈线条"
+   ],
+   "message_id": 1514,
+   "sent_at": "2026-12-19T11:39:13.792002+00:00",
+   "sha256": "17c287a3671045dbba9480d845373e60d2735a7e3e82129c2e505e509c46ea36"
+  },
+  "1518": {
+   "person": "周也",
+   "styleTags": [
+    "T恤",
+    "长发",
+    "日常",
+    "自然光"
+   ],
+   "message_id": 1515,
+   "sent_at": "2026-12-19T11:39:13.792002+00:00",
+   "sha256": "7f9838b23cf2d4f666fd2c05347fd42f13d7d8d5bca248aa0962da56e445cea1"
+  },
+  "1519": {
+   "person": "周也",
+   "styleTags": [
+    "格纹衬衫",
+    "近景",
+    "清透淡妆",
+    "日常"
+   ],
+   "message_id": 1516,
+   "sent_at": "2026-12-19T11:39:13.792002+00:00",
+   "sha256": "828cad06f0149cc92958130f44cba8011d940deb735ca28e6fe1129baba02bc5"
+  },
+  "1520": {
+   "person": "谭松韵",
+   "styleTags": [
+    "针织",
+    "短发",
+    "自然笑",
+    "近景"
+   ],
+   "message_id": 1517,
+   "sent_at": "2026-12-19T11:39:22.391031+00:00",
+   "sha256": "f0e91f75f887952453026ef921431538703ac4290550b995821d7a8a5e2c7214"
+  },
+  "1521": {
+   "person": "谭松韵",
+   "styleTags": [
+    "针织",
+    "短发",
+    "日常",
+    "坐姿"
+   ],
+   "message_id": 1518,
+   "sent_at": "2026-12-19T11:39:22.391031+00:00",
+   "sha256": "3aaf6dd2d332bcc0fb12526edfdd23c062cd913b2a5764e66e80fd475d3cef1c"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-19T11:29:19.056798+00:00"
+   "at": "2026-12-19T11:37:24.893268+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -16494,11 +16603,15 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-19T11:29:23.140347+00:00"
+   "at": "2026-12-19T11:37:28.933335+00:00"
   },
   "1369": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-19T11:29:27.168553+00:00"
+   "at": "2026-12-19T11:38:52.291212+00:00"
+  },
+  "1512": {
+   "error": "TimeoutError: The read operation timed out",
+   "at": "2026-12-19T11:38:44.793048+00:00"
   }
  }
 }
