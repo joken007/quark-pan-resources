@@ -16283,12 +16283,60 @@
    "message_id": 1492,
    "sent_at": "2026-12-19T10:16:01.502694+00:00",
    "sha256": "c7d71942ee94e6a6ae6d191fb7677fa01103d8bdaec8828a763cd9c22aa2e21c"
+  },
+  "1496": {
+   "person": "王楚然",
+   "styleTags": [
+    "肩颈线条",
+    "近景",
+    "长发",
+    "清透淡妆"
+   ],
+   "message_id": 1493,
+   "sent_at": "2026-12-19T10:49:15.343848+00:00",
+   "sha256": "8ad004df8aa2e410d35d3a5f8c8b98f009344401e41e7021f464bf44cbc4af2c"
+  },
+  "1497": {
+   "person": "赵今麦",
+   "styleTags": [
+    "抹胸",
+    "肩颈线条",
+    "近景",
+    "留白"
+   ],
+   "message_id": 1494,
+   "sent_at": "2026-12-19T10:49:46.348320+00:00",
+   "sha256": "9e7da828d04d476b33e4ed37df7585b8d7367df10efc6af755b53ceb4c8ebf78"
+  },
+  "1498": {
+   "person": "关晓彤",
+   "styleTags": [
+    "吊带",
+    "肩颈线条",
+    "近景",
+    "长发"
+   ],
+   "message_id": 1495,
+   "sent_at": "2026-12-19T10:49:54.849315+00:00",
+   "sha256": "4fc89296af6615c0dcccf419ab8e5270ef97789fc8993072275ca8c00fd7d11f"
+  },
+  "1499": {
+   "person": "宋雨琦",
+   "styleTags": [
+    "露腰",
+    "牛仔短裤",
+    "全身",
+    "长发"
+   ],
+   "message_id": 1496,
+   "sent_at": "2026-12-19T10:50:10.725029+00:00",
+   "sha256": "ba6a9b9843506fb175bca38b5e331247a7d1d24429991658547e7cd657c2fe0f"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-19T10:15:20.058382+00:00"
+   "at": "2026-12-19T10:47:58.337770+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -16296,11 +16344,15 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-19T10:15:24.145288+00:00"
+   "at": "2026-12-19T10:48:02.382211+00:00"
   },
   "1369": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-19T10:15:32.875983+00:00"
+   "at": "2026-12-19T10:48:06.423134+00:00"
+  },
+  "1495": {
+   "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
+   "at": "2026-12-19T10:49:11.713774+00:00"
   }
  }
 }
