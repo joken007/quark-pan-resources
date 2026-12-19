@@ -5394,8 +5394,72 @@
    "image_url": "https://b0.bdstatic.com/057eefecaa71d6dd14722d372e62da8d.jpg",
    "file": null,
    "sha256": "f4d591cf025f8f7b6c0a7d5683c560843e5093e052e52de07b99a90c9ae61207"
+  },
+  {
+   "photo_id": 1386,
+   "person": "孟子义",
+   "styleTags": [
+    "抹胸",
+    "长裙",
+    "肩颈线条",
+    "户外"
+   ],
+   "note": "10:31批",
+   "width": 2813,
+   "height": 3750,
+   "image_url": "https://image.uczzd.cn/3238183734301307924.jpg?id=0",
+   "file": null,
+   "sha256": "33d17b7de1ebf48432c7eea630d21ad3959d771d0cc704884ae88e3202bd79a5"
+  },
+  {
+   "photo_id": 1387,
+   "person": "孟子义",
+   "styleTags": [
+    "短裙",
+    "肩颈线条",
+    "日常",
+    "街道"
+   ],
+   "note": "10:31批",
+   "width": 2000,
+   "height": 3000,
+   "image_url": "https://image.uczzd.cn/8195331229520877205.jpg?id=0",
+   "file": null,
+   "sha256": "274ae543e8a24856d1b0951f30ba0f947220dc74acae65c8e457f6ab2aec9bfb"
+  },
+  {
+   "photo_id": 1388,
+   "person": "孟子义",
+   "styleTags": [
+    "露肩",
+    "肩颈线条",
+    "近景",
+    "清透淡妆"
+   ],
+   "note": "10:31批",
+   "width": 1280,
+   "height": 1977,
+   "image_url": "https://image.uczzd.cn/16728742821054444858.jpg?id=0",
+   "file": null,
+   "sha256": "900e58e480b8db10cc086f2e9265e374cbad959bd98b44cb42309b4ed8d95974"
+  },
+  {
+   "photo_id": 1389,
+   "person": "孟子义",
+   "styleTags": [
+    "针织",
+    "咖啡馆",
+    "自然笑",
+    "长发"
+   ],
+   "note": "10:31批",
+   "width": 1080,
+   "height": 1920,
+   "image_url": "https://i.pinimg.com/originals/2c/20/89/2c2089b06adca9339629af9bdf64fef8.jpg",
+   "file": null,
+   "sha256": "5363143aeccc6ac354d041ef53ab3cac1963a750111a95d127fbadb27f628025"
   }
  ],
- "total": 354,
- "generatedAt": "2026-12-19T02:53:38.053885+00:00"
+ "total": 358,
+ "generatedAt": "2026-12-19T03:27:43.736883+00:00"
 }
