@@ -16057,12 +16057,71 @@
    "message_id": 1473,
    "sent_at": "2026-12-19T08:55:06.858575+00:00",
    "sha256": "924a72313ade7603591ea63c8f2abf2ebec8b17d60712cdaef7b4958d19a6fb0"
+  },
+  "1476": {
+   "person": "王楚然",
+   "styleTags": [
+    "肩颈线条",
+    "近景",
+    "长发",
+    "自然笑"
+   ],
+   "message_id": 1474,
+   "sent_at": "2026-12-19T09:34:07.657186+00:00",
+   "sha256": "161cb097fbbe68cc188eee0198c13e212ebb9735816a3ff51c7ff7bede556be2"
+  },
+  "1477": {
+   "person": "赵今麦",
+   "styleTags": [
+    "肩颈线条",
+    "近景",
+    "侧脸",
+    "清透淡妆"
+   ],
+   "message_id": 1475,
+   "sent_at": "2026-12-19T09:34:15.714757+00:00",
+   "sha256": "4c09dd9210d2f6686d7b5524d39e00220bf9cf35cd964c59dedd61703ebb2301"
+  },
+  "1478": {
+   "person": "章若楠",
+   "styleTags": [
+    "日常",
+    "近景",
+    "自然笑",
+    "长发"
+   ],
+   "message_id": 1476,
+   "sent_at": "2026-12-19T09:34:23.422187+00:00",
+   "sha256": "dacc9574ece46f673a3963359dd382ec33cc829102abd7b79fd2b4119c0e1c77"
+  },
+  "1479": {
+   "person": "关晓彤",
+   "styleTags": [
+    "吊带",
+    "肩颈线条",
+    "近景",
+    "长发"
+   ],
+   "message_id": 1477,
+   "sent_at": "2026-12-19T09:34:33.761543+00:00",
+   "sha256": "85ada2c4a7ed0d13d74cfa212931d80d1e64ec4c0f615a3f7b000401a430fd8f"
+  },
+  "1480": {
+   "person": "关晓彤",
+   "styleTags": [
+    "近景",
+    "长发",
+    "暗调"
+   ],
+   "message_id": 1478,
+   "sent_at": "2026-12-19T09:34:33.761543+00:00",
+   "sha256": "13699c78daec6b68f75b94ba8e61f0d485e31062d86591834684e9c3617eaa26"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-19T08:54:23.714843+00:00"
+   "at": "2026-12-19T09:33:51.303623+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -16070,11 +16129,11 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-19T08:54:27.793168+00:00"
+   "at": "2026-12-19T09:33:55.364162+00:00"
   },
   "1369": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-19T08:54:31.833345+00:00"
+   "at": "2026-12-19T09:33:59.417084+00:00"
   }
  }
 }
