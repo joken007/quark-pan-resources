@@ -14989,12 +14989,60 @@
    "message_id": 1383,
    "sent_at": "2026-12-19T02:55:47.111683+00:00",
    "sha256": "715a042a605d940ca28d994c2e65c9b1196b5aaeaebf5c9a617e4bd09c3b92b1"
+  },
+  "1386": {
+   "person": "孟子义",
+   "styleTags": [
+    "抹胸",
+    "长裙",
+    "肩颈线条",
+    "户外"
+   ],
+   "message_id": 1384,
+   "sent_at": "2026-12-19T03:28:20.813024+00:00",
+   "sha256": "ffe13b9e985300f292eae3a3bcd534861e87470e51e3d203446d5023c81317b3"
+  },
+  "1387": {
+   "person": "孟子义",
+   "styleTags": [
+    "短裙",
+    "肩颈线条",
+    "日常",
+    "街道"
+   ],
+   "message_id": 1385,
+   "sent_at": "2026-12-19T03:28:20.813024+00:00",
+   "sha256": "210560de0d5b87de20c70ab5562acdae51dcc1ae31748dc1478c0fe6f14260d1"
+  },
+  "1388": {
+   "person": "孟子义",
+   "styleTags": [
+    "露肩",
+    "肩颈线条",
+    "近景",
+    "清透淡妆"
+   ],
+   "message_id": 1386,
+   "sent_at": "2026-12-19T03:28:20.813024+00:00",
+   "sha256": "900e58e480b8db10cc086f2e9265e374cbad959bd98b44cb42309b4ed8d95974"
+  },
+  "1389": {
+   "person": "孟子义",
+   "styleTags": [
+    "针织",
+    "咖啡馆",
+    "自然笑",
+    "长发"
+   ],
+   "message_id": 1387,
+   "sent_at": "2026-12-19T03:28:20.813024+00:00",
+   "sha256": "5363143aeccc6ac354d041ef53ab3cac1963a750111a95d127fbadb27f628025"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-19T02:54:22.416811+00:00"
+   "at": "2026-12-19T03:28:01.568020+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -15002,11 +15050,11 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-19T02:54:26.485852+00:00"
+   "at": "2026-12-19T03:28:05.673325+00:00"
   },
   "1369": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-19T02:54:30.535589+00:00"
+   "at": "2026-12-19T03:28:09.730173+00:00"
   }
  }
 }
