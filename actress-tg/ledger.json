@@ -15795,12 +15795,72 @@
    "message_id": 1451,
    "sent_at": "2026-12-19T07:05:59.468396+00:00",
    "sha256": "736f3bb13634e67d195708297b581726ec80e4273596caa09e2dc8a210a9bbdd"
+  },
+  "1454": {
+   "person": "欧阳娜娜",
+   "styleTags": [
+    "抹胸",
+    "肩颈线条",
+    "长发",
+    "近景"
+   ],
+   "message_id": 1452,
+   "sent_at": "2026-12-19T07:43:16.193479+00:00",
+   "sha256": "46ad7674fe82114ec6bd57e0f452c1f6f470a9834767fc2717332bdee3b25262"
+  },
+  "1455": {
+   "person": "欧阳娜娜",
+   "styleTags": [
+    "吊带",
+    "肩颈线条",
+    "长发",
+    "自然光"
+   ],
+   "message_id": 1453,
+   "sent_at": "2026-12-19T07:43:16.193479+00:00",
+   "sha256": "3447f4dc608417f7f0aabb20a2bb5b5b4d5ed34d068b336f3b1d92d51ac14972"
+  },
+  "1456": {
+   "person": "欧阳娜娜",
+   "styleTags": [
+    "吊带",
+    "背影",
+    "回眸",
+    "日常"
+   ],
+   "message_id": 1454,
+   "sent_at": "2026-12-19T07:43:16.193479+00:00",
+   "sha256": "8dbb9ebad4f3c079556520f83573a89f25b21d23d7c69f4b63d87fead18e38c6"
+  },
+  "1457": {
+   "person": "张子枫",
+   "styleTags": [
+    "白T恤",
+    "坐姿",
+    "侧脸",
+    "日常"
+   ],
+   "message_id": 1455,
+   "sent_at": "2026-12-19T07:43:26.179712+00:00",
+   "sha256": "e2b95bae24e64797ac8bf90274d2278905b7a66dd8ec1a3800709a327b3b046c"
+  },
+  "1458": {
+   "person": "张子枫",
+   "styleTags": [
+    "吊带",
+    "牛仔裤",
+    "坐姿",
+    "侧脸"
+   ],
+   "message_id": 1456,
+   "sent_at": "2026-12-19T07:43:26.179712+00:00",
+   "sha256": "8cd74c2e17c18eceeb2cd29dc54837fbaf881f1cda8b86856969d16877fa2109"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-19T07:05:13.607049+00:00"
+   "at": "2026-12-19T07:42:54.649734+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -15808,11 +15868,11 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-19T07:05:17.688430+00:00"
+   "at": "2026-12-19T07:42:58.817265+00:00"
   },
   "1369": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-19T07:05:21.727047+00:00"
+   "at": "2026-12-19T07:43:02.876125+00:00"
   }
  }
 }
