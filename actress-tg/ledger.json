@@ -15414,12 +15414,83 @@
    "message_id": 1419,
    "sent_at": "2026-12-19T05:35:40.342473+00:00",
    "sha256": "6b36e4e42cda58ed6bd25685ec23dbcde2d0c1941c62f3d52e59c9e5b675593d"
+  },
+  "1422": {
+   "person": "梁洁",
+   "styleTags": [
+    "日常",
+    "留白",
+    "自然光",
+    "肩颈线条"
+   ],
+   "message_id": 1420,
+   "sent_at": "2026-12-19T05:38:14.390212+00:00",
+   "sha256": "50b2332c817d5ffbc795af9bc0f494e977142fd31b9e06e8da2504ba5d6daa43"
+  },
+  "1425": {
+   "person": "梁洁",
+   "styleTags": [
+    "花",
+    "近景",
+    "肩颈线条",
+    "清透淡妆"
+   ],
+   "message_id": 1421,
+   "sent_at": "2026-12-19T05:38:14.390212+00:00",
+   "sha256": "244a35e8213fdcd8947483d81af354ba0c21c0872b685aa4e7936ea5e40800ab"
+  },
+  "1427": {
+   "person": "梁洁",
+   "styleTags": [
+    "日常",
+    "户外",
+    "自然光",
+    "肩颈线条"
+   ],
+   "message_id": 1422,
+   "sent_at": "2026-12-19T05:38:14.390212+00:00",
+   "sha256": "335ee87a04feaa03b27bf893e4e8e3e6ff8680167cfab47c32a5638f56396194"
+  },
+  "1423": {
+   "person": "金裕贞",
+   "styleTags": [
+    "日常",
+    "近景",
+    "自然笑",
+    "肩颈线条"
+   ],
+   "message_id": 1423,
+   "sent_at": "2026-12-19T05:38:28.428783+00:00",
+   "sha256": "af6df24735417c993c8b0da86b76b6befa4b49f42d64b991ff27c8ad6e133321"
+  },
+  "1424": {
+   "person": "金裕贞",
+   "styleTags": [
+    "日常",
+    "海边",
+    "自然光",
+    "留白"
+   ],
+   "message_id": 1424,
+   "sent_at": "2026-12-19T05:38:28.428783+00:00",
+   "sha256": "e438964d0b9d203442ea6074e6d704744be5bf14846c09404c18c258d0e8f97c"
+  },
+  "1426": {
+   "person": "李惠利",
+   "styleTags": [
+    "吊带",
+    "近景",
+    "肩颈线条"
+   ],
+   "message_id": 1425,
+   "sent_at": "2026-12-19T05:38:34.003339+00:00",
+   "sha256": "9d76f0f7fb7f646f9472d7ae283d6b15aaa26c019c0b0ab85c40859e9b906471"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-19T05:35:23.765480+00:00"
+   "at": "2026-12-19T05:37:54.156889+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -15427,11 +15498,11 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-19T05:35:27.877611+00:00"
+   "at": "2026-12-19T05:37:58.226765+00:00"
   },
   "1369": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-19T05:35:31.938873+00:00"
+   "at": "2026-12-19T05:38:02.263215+00:00"
   }
  }
 }
