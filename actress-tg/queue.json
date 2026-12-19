@@ -6378,8 +6378,102 @@
    "image_url": "https://i.pinimg.com/originals/3f/56/ca/3f56ca4bfcf49edfb53786ccefe09c22.jpg",
    "file": null,
    "sha256": "6c3ad300cd37160d275efe524f5c66e3573e9f363c255fe36866fee94b1cdbdb"
+  },
+  {
+   "photo_id": 1448,
+   "person": "张婧仪",
+   "styleTags": [
+    "日常",
+    "长发",
+    "全身"
+   ],
+   "note": "14:31批",
+   "width": 2048,
+   "height": 3070,
+   "image_url": "https://n.sinaimg.cn/sinakd/sni/318/w2048h3070/20261217/5364-2d73a61fb4207e3b8f324c52e35a5f8c.jpg",
+   "file": null,
+   "sha256": "3db7b48376bfda8b9c1d9693039914b7f343aae514ffc2e925f43e17110c3153"
+  },
+  {
+   "photo_id": 1449,
+   "person": "张婧仪",
+   "styleTags": [
+    "近景",
+    "长发",
+    "自然光"
+   ],
+   "note": "14:31批",
+   "width": 2048,
+   "height": 2731,
+   "image_url": "https://n.sinaimg.cn/sinakd20123/779/w2048h2731/20261216/f316-89dc1544466543e719fd6ad9d313f3e6.jpg",
+   "file": null,
+   "sha256": "a74dd5e171209297dfd20576c808a70041f85f428e2d21cda2e1f6969e0a036d"
+  },
+  {
+   "photo_id": 1450,
+   "person": "张婧仪",
+   "styleTags": [
+    "抹胸",
+    "肩颈线条",
+    "长发",
+    "自然笑"
+   ],
+   "note": "14:31批",
+   "width": 2000,
+   "height": 2998,
+   "image_url": "https://image.uczzd.cn/9101376782054197971.jpg?id=0",
+   "file": null,
+   "sha256": "cd85765b5d48742311412610e9331e7bce6e5c0b2001a4f13f449ab069112f36"
+  },
+  {
+   "photo_id": 1451,
+   "person": "任敏",
+   "styleTags": [
+    "抹胸",
+    "肩颈线条",
+    "花",
+    "长发"
+   ],
+   "note": "14:31批",
+   "width": 1996,
+   "height": 2664,
+   "image_url": "https://p7.itc.cn/q_70/images03/20230708/4ce45800d07246d2b3342498245202aa.jpeg",
+   "file": null,
+   "sha256": "767fc8d76ed467c49ac563e0cea38c812cc8699f7f79b7cedb87abb3544ac0e9"
+  },
+  {
+   "photo_id": 1452,
+   "person": "李圣经",
+   "styleTags": [
+    "日常",
+    "长发",
+    "近景",
+    "坐姿"
+   ],
+   "note": "14:31批",
+   "width": 1920,
+   "height": 2400,
+   "image_url": "https://img.bingfong.com/bingfeng/forum/202102/07/223003vymk612vo0mfa2z2.jpeg",
+   "file": null,
+   "sha256": "5ed79acbabff0556a6fe0336da4ab90cf46aa3a74fd58f02eabb79628b2ed202"
+  },
+  {
+   "photo_id": 1453,
+   "person": "谭松韵",
+   "styleTags": [
+    "针织",
+    "花",
+    "长发",
+    "自然光"
+   ],
+   "note": "14:31批",
+   "width": 2000,
+   "height": 2786,
+   "image_url": "https://q4.itc.cn/q_70/images03/20240831/21e5058c963c4910998e5098fe9b2d95.png",
+   "file": null,
+   "sha256": "294cc387bfecfe5f5ce35eb5cbcee4db9be6f19b699663fd18550ae93269342d"
   }
  ],
- "total": 416,
- "generatedAt": "2026-12-19T06:26:21.601187+00:00"
+ "total": 422,
+ "generatedAt": "2026-12-19T07:04:52.268088+00:00"
 }
