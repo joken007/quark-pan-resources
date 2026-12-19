@@ -14703,12 +14703,130 @@
    "message_id": 1359,
    "sent_at": "2026-12-19T01:11:57.235596+00:00",
    "sha256": "a9880f664491ddd9699316ac9e3594d7ccc1d9cb6553d22187e48440adef5b87"
+  },
+  "1361": {
+   "person": "IU",
+   "styleTags": [
+    "近景",
+    "花",
+    "清透淡妆",
+    "长发"
+   ],
+   "message_id": 1360,
+   "sent_at": "2026-12-19T01:51:04.727238+00:00",
+   "sha256": "45b6e7eca290a04ef896e3b7dbbfae10276f99f1cfa3ef2f93aa2d26ab65689a"
+  },
+  "1362": {
+   "person": "IU",
+   "styleTags": [
+    "牛仔裤",
+    "露腰",
+    "日常",
+    "街道"
+   ],
+   "message_id": 1361,
+   "sent_at": "2026-12-19T01:51:04.727238+00:00",
+   "sha256": "650076612ec0e3b6876e51e23b7a6f30b1acfd7b03338a16ac410becdab7b654"
+  },
+  "1363": {
+   "person": "林允儿",
+   "styleTags": [
+    "近景",
+    "白衬衫",
+    "长发",
+    "清透淡妆"
+   ],
+   "message_id": 1362,
+   "sent_at": "2026-12-19T01:51:20.660522+00:00",
+   "sha256": "bbcb75c2a64dda2e283d5e03f42ec6495f7f3362eece9d159e82641d3519b8e3"
+  },
+  "1364": {
+   "person": "林允儿",
+   "styleTags": [
+    "自然笑",
+    "针织",
+    "草地",
+    "长发"
+   ],
+   "message_id": 1363,
+   "sent_at": "2026-12-19T01:51:20.660522+00:00",
+   "sha256": "5abbf75eea0751b9d78c75e0e9504df6856d362656cdc9c29258898474d91f9c"
+  },
+  "1365": {
+   "person": "裴珠泫",
+   "styleTags": [
+    "近景",
+    "长发",
+    "清透淡妆"
+   ],
+   "message_id": 1364,
+   "sent_at": "2026-12-19T01:51:57.253963+00:00",
+   "sha256": "04314554eeeaa11061b13c9c98538fed517c199eacd3189b4352db4b647dfa88"
+  },
+  "1366": {
+   "person": "裴珠泫",
+   "styleTags": [
+    "长发",
+    "近景",
+    "暗调"
+   ],
+   "message_id": 1365,
+   "sent_at": "2026-12-19T01:51:57.253963+00:00",
+   "sha256": "56dfd020174b61ee7752da11dc90354fbbaded08177f396db51302893e2e9e9a"
+  },
+  "1367": {
+   "person": "裴珠泫",
+   "styleTags": [
+    "近景",
+    "清透淡妆",
+    "长发",
+    "日常"
+   ],
+   "message_id": 1366,
+   "sent_at": "2026-12-19T01:51:57.253963+00:00",
+   "sha256": "76e454d4368273600be2ed50c7331e053e1b0ba2ae05e92a3726c162292b9e9d"
+  },
+  "1368": {
+   "person": "裴珠泫",
+   "styleTags": [
+    "抹胸",
+    "肩颈线条",
+    "长发",
+    "近景"
+   ],
+   "message_id": 1367,
+   "sent_at": "2026-12-19T01:51:57.253963+00:00",
+   "sha256": "f7c05f542f6fb159e19ced410257dd7859188a96549ab6823356d3f922f98fd6"
+  },
+  "1370": {
+   "person": "金智媛",
+   "styleTags": [
+    "近景",
+    "白衬衫",
+    "长发",
+    "肩颈线条"
+   ],
+   "message_id": 1368,
+   "sent_at": "2026-12-19T01:52:04.628869+00:00",
+   "sha256": "485c788b6c88dd0b313ffb6680535ce3df828f4239eabcc41143712bee819ce1"
+  },
+  "1371": {
+   "person": "金智媛",
+   "styleTags": [
+    "日常",
+    "街道",
+    "长发",
+    "全身"
+   ],
+   "message_id": 1369,
+   "sent_at": "2026-12-19T01:52:04.628869+00:00",
+   "sha256": "f634cd4f96b5b8319a7eaac2f6ce7e4629f3faef8fd438185ba13d4f701ff3e5"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-19T01:11:21.122642+00:00"
+   "at": "2026-12-19T01:50:59.425366+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -14716,7 +14834,11 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-19T01:11:25.239748+00:00"
+   "at": "2026-12-19T01:51:08.856898+00:00"
+  },
+  "1369": {
+   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "at": "2026-12-19T01:52:01.324416+00:00"
   }
  }
 }
