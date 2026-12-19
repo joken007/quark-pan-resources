@@ -18268,12 +18268,24 @@
    "message_id": 1659,
    "sent_at": "2026-12-19T16:03:03.894209+00:00",
    "sha256": "7cc46de4f18f2a303bb27e2f0802da8821af0e6d8d81b85cfc9c90385b002314"
+  },
+  "1648": {
+   "person": "李一桐",
+   "styleTags": [
+    "白衬衫",
+    "短裙",
+    "长发",
+    "坐姿"
+   ],
+   "message_id": 1660,
+   "sent_at": "2026-12-19T16:03:43.643295+00:00",
+   "sha256": "3a226c0eeca70a323ceea04b56de260dbe72dc5595bf25c8a1b22ec3a8422b63"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-19T16:00:31.260541+00:00"
+   "at": "2026-12-19T16:03:25.203531+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -18281,15 +18293,11 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-19T16:00:35.390390+00:00"
+   "at": "2026-12-19T16:03:29.261723+00:00"
   },
   "1369": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-19T16:00:39.439098+00:00"
-  },
-  "1648": {
-   "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
-   "at": "2026-12-19T16:02:11.602906+00:00"
+   "at": "2026-12-19T16:03:33.292541+00:00"
   }
  }
 }
