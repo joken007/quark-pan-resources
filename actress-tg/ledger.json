@@ -16199,12 +16199,96 @@
    "message_id": 1485,
    "sent_at": "2026-12-19T09:41:47.912793+00:00",
    "sha256": "99e5c4d435d8d7fe47556dc072cbf955c9e1173d2e4b6e02b2b58559b872bee3"
+  },
+  "1494": {
+   "person": "田曦薇",
+   "styleTags": [
+    "吊带",
+    "肩颈线条",
+    "自然笑",
+    "长发"
+   ],
+   "message_id": 1486,
+   "sent_at": "2026-12-19T10:15:28.837540+00:00",
+   "sha256": "d9748f2ef0047d149f72280093fdb4dcd56e8204ac9de659f2efff8532cd01db"
+  },
+  "1488": {
+   "person": "王楚然",
+   "styleTags": [
+    "肩颈线条",
+    "近景",
+    "长发",
+    "清透淡妆"
+   ],
+   "message_id": 1487,
+   "sent_at": "2026-12-19T10:15:43.415494+00:00",
+   "sha256": "85ba630ba3a6d813f569292f7d589a46904c5481f77f9f46a737d1d9a115da1e"
+  },
+  "1489": {
+   "person": "王楚然",
+   "styleTags": [
+    "日常",
+    "长发",
+    "街道",
+    "全身"
+   ],
+   "message_id": 1488,
+   "sent_at": "2026-12-19T10:15:43.415494+00:00",
+   "sha256": "c4d90a186eca17624974e3da3073906fcd75bec9bf51ad396fbf5c60ae9e96cf"
+  },
+  "1490": {
+   "person": "李一桐",
+   "styleTags": [
+    "吊带",
+    "肩颈线条",
+    "沙发",
+    "长发"
+   ],
+   "message_id": 1489,
+   "sent_at": "2026-12-19T10:15:53.292253+00:00",
+   "sha256": "7bb2072a3adf954afb942351f3138e9b3ab1a890909c90109321fce1c7a8c9a0"
+  },
+  "1491": {
+   "person": "李一桐",
+   "styleTags": [
+    "侧脸",
+    "长发",
+    "留白",
+    "近景"
+   ],
+   "message_id": 1490,
+   "sent_at": "2026-12-19T10:15:53.292253+00:00",
+   "sha256": "f590ad7119b1f7eb6def12e15b7ff363985861cc309fa16fb86bd99c9a9f09df"
+  },
+  "1492": {
+   "person": "赵今麦",
+   "styleTags": [
+    "肩颈线条",
+    "近景",
+    "清透淡妆",
+    "长发"
+   ],
+   "message_id": 1491,
+   "sent_at": "2026-12-19T10:16:01.502694+00:00",
+   "sha256": "aae3b134a303185e248b4a737c206cfc93998dde8d3e85d29809f1232be77ed4"
+  },
+  "1493": {
+   "person": "赵今麦",
+   "styleTags": [
+    "近景",
+    "长发",
+    "清透淡妆",
+    "留白"
+   ],
+   "message_id": 1492,
+   "sent_at": "2026-12-19T10:16:01.502694+00:00",
+   "sha256": "c7d71942ee94e6a6ae6d191fb7677fa01103d8bdaec8828a763cd9c22aa2e21c"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-19T09:41:07.868573+00:00"
+   "at": "2026-12-19T10:15:20.058382+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -16212,11 +16296,11 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-19T09:41:11.956382+00:00"
+   "at": "2026-12-19T10:15:24.145288+00:00"
   },
   "1369": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-19T09:41:21.123061+00:00"
+   "at": "2026-12-19T10:15:32.875983+00:00"
   }
  }
 }
