@@ -15294,12 +15294,120 @@
    "message_id": 1409,
    "sent_at": "2026-12-19T04:40:04.884895+00:00",
    "sha256": "18cc5ad4753bf1bf8c541cf69828f08a6b01dc38e094cadf213af8c172e9892f"
+  },
+  "1412": {
+   "person": "倪妮",
+   "styleTags": [
+    "短发",
+    "露肩",
+    "肩颈线条",
+    "近景"
+   ],
+   "message_id": 1410,
+   "sent_at": "2026-12-19T05:14:40.051958+00:00",
+   "sha256": "3d1141bccd052a27a2e9d176364ce2b82ecad8a5ca9e1be41cfede6c7bee45c5"
+  },
+  "1419": {
+   "person": "倪妮",
+   "styleTags": [
+    "西装外套",
+    "短裙",
+    "长发",
+    "坐姿"
+   ],
+   "message_id": 1411,
+   "sent_at": "2026-12-19T05:14:40.051958+00:00",
+   "sha256": "6e4e1b3a6cfb28788114ab082b19356526b45811ea6eb0caca1080d96853ed2c"
+  },
+  "1413": {
+   "person": "高允真",
+   "styleTags": [
+    "针织",
+    "清透淡妆",
+    "日常",
+    "留白"
+   ],
+   "message_id": 1412,
+   "sent_at": "2026-12-19T05:14:50.435085+00:00",
+   "sha256": "828878dcf850cf48d3554445cc22ea52e0da0d629bc5371e9c292bd055eb0f8d"
+  },
+  "1414": {
+   "person": "高允真",
+   "styleTags": [
+    "露肩",
+    "肩颈线条",
+    "长发",
+    "近景"
+   ],
+   "message_id": 1413,
+   "sent_at": "2026-12-19T05:14:50.435085+00:00",
+   "sha256": "4d86e9056ebcf4072ae08fc3433e81d855ee5dda780ff2255bda30478aa3ad88"
+  },
+  "1417": {
+   "person": "高允真",
+   "styleTags": [
+    "吊带",
+    "肩颈线条",
+    "近景",
+    "长发"
+   ],
+   "message_id": 1414,
+   "sent_at": "2026-12-19T05:14:50.435085+00:00",
+   "sha256": "c24e4356dcda544747ed964dba4050fe0219aa9f4cf9ffceab97972ec28bdbb8"
+  },
+  "1415": {
+   "person": "宋雨琦",
+   "styleTags": [
+    "吊带",
+    "肩颈线条",
+    "长发",
+    "近景"
+   ],
+   "message_id": 1415,
+   "sent_at": "2026-12-19T05:16:06.779324+00:00",
+   "sha256": "73555bb873711e62f21676afa2275c03b0988e51fe29aaa0b5b328fb7752d46b"
+  },
+  "1416": {
+   "person": "宋雨琦",
+   "styleTags": [
+    "日常",
+    "自然笑",
+    "咖啡馆",
+    "长发"
+   ],
+   "message_id": 1416,
+   "sent_at": "2026-12-19T05:16:06.779324+00:00",
+   "sha256": "6a4bc97fadf691e5e88caf9b34f55a8c3c0cb5eb4a40a9a995c4c319c28ee955"
+  },
+  "1420": {
+   "person": "宋雨琦",
+   "styleTags": [
+    "短发",
+    "短裙",
+    "露腰",
+    "全身"
+   ],
+   "message_id": 1417,
+   "sent_at": "2026-12-19T05:16:06.779324+00:00",
+   "sha256": "e690a634a3d72f2751db9b57a42de2f027fdcc1bbf06b5b3119358d8391b78e9"
+  },
+  "1421": {
+   "person": "宋雨琦",
+   "styleTags": [
+    "近景",
+    "清透淡妆",
+    "长发",
+    "日常"
+   ],
+   "message_id": 1418,
+   "sent_at": "2026-12-19T05:16:06.779324+00:00",
+   "sha256": "8fc98961526eab250138c6b716b3da16bcffc55be0c0c0bf918509d7afe55c96"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-19T04:38:44.314160+00:00"
+   "at": "2026-12-19T05:14:07.167385+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -15307,11 +15415,15 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-19T04:38:48.400794+00:00"
+   "at": "2026-12-19T05:14:11.229165+00:00"
   },
   "1369": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-19T04:38:52.441932+00:00"
+   "at": "2026-12-19T05:14:15.274520+00:00"
+  },
+  "1418": {
+   "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
+   "at": "2026-12-19T05:15:58.610237+00:00"
   }
  }
 }
