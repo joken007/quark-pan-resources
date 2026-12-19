@@ -7012,8 +7012,120 @@
    "image_url": "http://img.xingxiaoculture.com/origin/2025/09/01/99fc0ba89cd70ba20f6f7bd83cf634071756673200.jpg",
    "file": null,
    "sha256": "99e5c4d435d8d7fe47556dc072cbf955c9e1173d2e4b6e02b2b58559b872bee3"
+  },
+  {
+   "photo_id": 1488,
+   "person": "王楚然",
+   "styleTags": [
+    "肩颈线条",
+    "近景",
+    "长发",
+    "清透淡妆"
+   ],
+   "note": "18:01批",
+   "width": 1500,
+   "height": 1937,
+   "image_url": "https://img.xingxiaoculture.com/origin/2024/08/12/a1ff4c43dc5d5511c3d0dac9cb71549b1723453857.jpg",
+   "file": null,
+   "sha256": "85ba630ba3a6d813f569292f7d589a46904c5481f77f9f46a737d1d9a115da1e"
+  },
+  {
+   "photo_id": 1489,
+   "person": "王楚然",
+   "styleTags": [
+    "日常",
+    "长发",
+    "街道",
+    "全身"
+   ],
+   "note": "18:01批",
+   "width": 1499,
+   "height": 2236,
+   "image_url": "https://img.xingxiaoculture.com/origin/2024/07/27/023032d707bfcd87a9a44c6ff28827641722066997.jpg",
+   "file": null,
+   "sha256": "c4d90a186eca17624974e3da3073906fcd75bec9bf51ad396fbf5c60ae9e96cf"
+  },
+  {
+   "photo_id": 1490,
+   "person": "李一桐",
+   "styleTags": [
+    "吊带",
+    "肩颈线条",
+    "沙发",
+    "长发"
+   ],
+   "note": "18:01批",
+   "width": 1320,
+   "height": 2803,
+   "image_url": "http://img.xingxiaoculture.com/origin/2025/04/21/b504b22c3d58a3315a58e8e422f54c271745206467.jpg",
+   "file": null,
+   "sha256": "300ea10d91bd54c56715f0b0eeeb7a0247c995058ad233ed46962310e079f169"
+  },
+  {
+   "photo_id": 1491,
+   "person": "李一桐",
+   "styleTags": [
+    "侧脸",
+    "长发",
+    "留白",
+    "近景"
+   ],
+   "note": "18:01批",
+   "width": 1320,
+   "height": 2803,
+   "image_url": "http://img.xingxiaoculture.com/origin/2025/04/21/70e698bde6704f2e07a29dca290f7d4a1745206516.jpg",
+   "file": null,
+   "sha256": "fe3cb1e0851194020ac5cdd837cd82b1daeea3c0c3b666fb36680c56034d0b13"
+  },
+  {
+   "photo_id": 1492,
+   "person": "赵今麦",
+   "styleTags": [
+    "肩颈线条",
+    "近景",
+    "清透淡妆",
+    "长发"
+   ],
+   "note": "18:01批",
+   "width": 1499,
+   "height": 2186,
+   "image_url": "https://img.xingxiaoculture.com/origin/2024/09/22/a280b586666d52f0872ab261cadbfa2e1726984134.jpg",
+   "file": null,
+   "sha256": "aae3b134a303185e248b4a737c206cfc93998dde8d3e85d29809f1232be77ed4"
+  },
+  {
+   "photo_id": 1493,
+   "person": "赵今麦",
+   "styleTags": [
+    "近景",
+    "长发",
+    "清透淡妆",
+    "留白"
+   ],
+   "note": "18:01批",
+   "width": 1992,
+   "height": 2516,
+   "image_url": "https://p4.itc.cn/q_70/images03/20230127/c1ee488bc766404a83468f8d962f45c7.jpeg",
+   "file": null,
+   "sha256": "c7d71942ee94e6a6ae6d191fb7677fa01103d8bdaec8828a763cd9c22aa2e21c"
+  },
+  {
+   "photo_id": 1494,
+   "person": "田曦薇",
+   "styleTags": [
+    "吊带",
+    "肩颈线条",
+    "自然笑",
+    "长发"
+   ],
+   "note": "18:01批",
+   "width": 1500,
+   "height": 2185,
+   "image_url": "http://img.xingxiaoculture.com/origin/2025/06/12/a6fa4982e620094dcc454146221883771749673551.jpg",
+   "file": null,
+   "sha256": "d9748f2ef0047d149f72280093fdb4dcd56e8204ac9de659f2efff8532cd01db"
   }
  ],
- "total": 456,
- "generatedAt": "2026-12-19T09:40:44.474993+00:00"
+ "total": 463,
+ "generatedAt": "2026-12-19T10:14:57.550448+00:00"
 }
