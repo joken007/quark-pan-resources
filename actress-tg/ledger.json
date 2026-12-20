@@ -30423,12 +30423,24 @@
    "message_id": 2703,
    "sent_at": "2026-12-20T18:34:35.509881+00:00",
    "sha256": "ba178486a3af0eaadb17dade7d19514558e0bd332b9c88c7204a171a4214000a"
+  },
+  "2687": {
+   "person": "姜惠元",
+   "styleTags": [
+    "迷你裙",
+    "过膝靴",
+    "坐姿",
+    "长发"
+   ],
+   "message_id": 2704,
+   "sent_at": "2026-12-20T18:42:50.956896+00:00",
+   "sha256": "cb137e04f72a68379c74c15678afc18894e0942fb22a0137c24a4b32508e216c"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-20T18:31:46.598894+00:00"
+   "at": "2026-12-20T18:42:33.449173+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -30436,15 +30448,11 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-20T18:31:50.786757+00:00"
+   "at": "2026-12-20T18:42:37.546932+00:00"
   },
   "1369": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-20T18:31:54.860263+00:00"
-  },
-  "2687": {
-   "error": "URLError: <urlopen error timed out>",
-   "at": "2026-12-20T18:34:09.381018+00:00"
+   "at": "2026-12-20T18:42:41.626982+00:00"
   }
  }
 }
