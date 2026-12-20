@@ -32445,12 +32445,223 @@
    "message_id": 2883,
    "sent_at": "2026-12-20T22:46:25.780018+00:00",
    "sha256": "deaf6259456940559fe9173342e8fd99be9124fd3725d68208a579889ac55d42"
+  },
+  "2887": {
+   "person": "高允真",
+   "styleTags": [
+    "吊带",
+    "长裙",
+    "坐姿",
+    "腿部线条"
+   ],
+   "message_id": 2884,
+   "sent_at": "2026-12-20T23:13:13.293631+00:00",
+   "sha256": "a5a9f11efad14588a08ceb4cf596b3cba8c9f05dfd812e12b19a4e48b0b5271c"
+  },
+  "2888": {
+   "person": "高允真",
+   "styleTags": [
+    "露背",
+    "躺姿",
+    "肩颈线条"
+   ],
+   "message_id": 2885,
+   "sent_at": "2026-12-20T23:13:13.293631+00:00",
+   "sha256": "ef75d7b2470f7511183169fb38f76d068764653c632f7de2bb5afb78726bbd4a"
+  },
+  "2889": {
+   "person": "高允真",
+   "styleTags": [
+    "回眸",
+    "杂志大片"
+   ],
+   "message_id": 2886,
+   "sent_at": "2026-12-20T23:13:13.293631+00:00",
+   "sha256": "1c41d41505acaf4501b48c2dbfe61be1c93d4c232b8a0fb38b417dd4ba8e8b35"
+  },
+  "2890": {
+   "person": "高允真",
+   "styleTags": [
+    "近景",
+    "杂志大片"
+   ],
+   "message_id": 2887,
+   "sent_at": "2026-12-20T23:13:13.293631+00:00",
+   "sha256": "28b023cfc125a673ac204257652bbf7e54949c2f56a033f3507c43a54c7b50f7"
+  },
+  "2891": {
+   "person": "高允真",
+   "styleTags": [
+    "吊带",
+    "近景",
+    "肩颈线条"
+   ],
+   "message_id": 2888,
+   "sent_at": "2026-12-20T23:13:13.293631+00:00",
+   "sha256": "6473e9069cf5ab77eec2db7e1bac9f2aac42f59c6c01d8144923bcb917de5b27"
+  },
+  "2892": {
+   "person": "Jennie",
+   "styleTags": [
+    "CK内衣",
+    "内衣广告",
+    "露腰"
+   ],
+   "message_id": 2889,
+   "sent_at": "2026-12-20T23:13:22.145303+00:00",
+   "sha256": "00c37860fcf02d8851c49b6e1d556674b20b1ad984e3532f6cd543c255f965f3"
+  },
+  "2893": {
+   "person": "Jennie",
+   "styleTags": [
+    "CK内衣",
+    "内衣广告",
+    "躺姿",
+    "腰线"
+   ],
+   "message_id": 2890,
+   "sent_at": "2026-12-20T23:13:22.145303+00:00",
+   "sha256": "6f9ed57e909d735f6a03336a6031671f88c37e6cd694c071cccc04818b7ac4e2"
+  },
+  "2895": {
+   "person": "Jennie",
+   "styleTags": [
+    "吊带",
+    "缎面",
+    "躺姿"
+   ],
+   "message_id": 2891,
+   "sent_at": "2026-12-20T23:13:22.145303+00:00",
+   "sha256": "de1690bb44bffe0802b1eb0a7fa0be8424ca0dcced9ffc9cfe2fe9b198d1262d"
+  },
+  "2896": {
+   "person": "Jennie",
+   "styleTags": [
+    "高开衩",
+    "贴身",
+    "坐姿"
+   ],
+   "message_id": 2892,
+   "sent_at": "2026-12-20T23:13:22.145303+00:00",
+   "sha256": "6c093bf352b2e1f06eabacd5056be688d6c9500f1942db9bcd59afa2684809d7"
+  },
+  "2897": {
+   "person": "北川景子",
+   "styleTags": [
+    "吊带",
+    "缎面",
+    "高开衩",
+    "腿部线条"
+   ],
+   "message_id": 2893,
+   "sent_at": "2026-12-20T23:13:31.656464+00:00",
+   "sha256": "d06ccd350a412a8a8819ceb80aff10d6e11ea86e73783d8bf62b7cc8cf26aa6b"
+  },
+  "2898": {
+   "person": "北川景子",
+   "styleTags": [
+    "吊带",
+    "缎面",
+    "坐姿",
+    "腿部线条"
+   ],
+   "message_id": 2894,
+   "sent_at": "2026-12-20T23:13:31.656464+00:00",
+   "sha256": "ea065580f83af7388bebef1fc6f85ec3c916554d0a18c4c8207cc8354481d977"
+  },
+  "2899": {
+   "person": "北川景子",
+   "styleTags": [
+    "吊带",
+    "露背",
+    "肩颈线条"
+   ],
+   "message_id": 2895,
+   "sent_at": "2026-12-20T23:13:31.656464+00:00",
+   "sha256": "56267d3fa767b0266b3f867512f9c9b4015fcd7254d16b2c6fcf3e6e3f53e113"
+  },
+  "2900": {
+   "person": "北川景子",
+   "styleTags": [
+    "无袖",
+    "肩颈线条",
+    "近景"
+   ],
+   "message_id": 2896,
+   "sent_at": "2026-12-20T23:13:31.656464+00:00",
+   "sha256": "3d7db88b4638d792ce3009c316567361eb47fb4eeb24995b589774245cec3825"
+  },
+  "2901": {
+   "person": "北川景子",
+   "styleTags": [
+    "露肩",
+    "短发",
+    "肩颈线条"
+   ],
+   "message_id": 2897,
+   "sent_at": "2026-12-20T23:13:31.656464+00:00",
+   "sha256": "bf6011163c72ba1064933cbeb697a059506806b03bbebeba55d106bc625a159b"
+  },
+  "2902": {
+   "person": "堀田真由",
+   "styleTags": [
+    "露腰",
+    "露脐",
+    "牛仔裤",
+    "短款上衣"
+   ],
+   "message_id": 2898,
+   "sent_at": "2026-12-20T23:13:40.511494+00:00",
+   "sha256": "150e123babfba08194fa2c21711877c2a70417fb028aab3e0d9271f814dbb7a3"
+  },
+  "2903": {
+   "person": "堀田真由",
+   "styleTags": [
+    "吊带",
+    "蕾丝",
+    "近景",
+    "肩颈线条"
+   ],
+   "message_id": 2899,
+   "sent_at": "2026-12-20T23:13:40.511494+00:00",
+   "sha256": "a772a01ca2c47f10e3ffa139c8c6ef9b36fab48c849874754914fa7457f64c5a"
+  },
+  "2904": {
+   "person": "堀田真由",
+   "styleTags": [
+    "缎面",
+    "腿部线条",
+    "短发"
+   ],
+   "message_id": 2900,
+   "sent_at": "2026-12-20T23:13:40.511494+00:00",
+   "sha256": "3193f968aaa0ca5316d2395a4bf996b12f19a96e571d35ac2d6cd6b0dc495c73"
+  },
+  "2905": {
+   "person": "堀田真由",
+   "styleTags": [
+    "无袖",
+    "日常"
+   ],
+   "message_id": 2901,
+   "sent_at": "2026-12-20T23:13:40.511494+00:00",
+   "sha256": "127d0dcd8473eaceaf08671ce827b736612c9af384e38210d1d44e57accf98ba"
+  },
+  "2906": {
+   "person": "堀田真由",
+   "styleTags": [
+    "日常",
+    "近景"
+   ],
+   "message_id": 2902,
+   "sent_at": "2026-12-20T23:13:40.511494+00:00",
+   "sha256": "974e133b812358df1db76e963420d184e4a28983cc77c9f0e12d1fced9af7ddb"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-20T22:45:22.996276+00:00"
+   "at": "2026-12-20T23:12:47.162630+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -32458,15 +32669,19 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-20T22:45:27.211530+00:00"
+   "at": "2026-12-20T23:12:51.315957+00:00"
   },
   "1369": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-20T22:45:31.270075+00:00"
+   "at": "2026-12-20T23:12:55.365351+00:00"
   },
   "2769": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-20T22:45:23.109555+00:00"
+   "at": "2026-12-20T23:12:47.218990+00:00"
+  },
+  "2894": {
+   "error": "UnidentifiedImageError: cannot identify image file <_io.BytesIO object at 0x7f8b376773d0>",
+   "at": "2026-12-20T23:13:19.878496+00:00"
   }
  }
 }
