@@ -19683,8 +19683,323 @@
    "image_url": "http://img.xingxiaoculture.com/origin/2025/07/30/bec2079ae0a0d0914db300951fabfbdd1753834161.jpg",
    "file": null,
    "sha256": "6323616cdea4058faaa0ecd17fc5a038faab8decaf50c230235f620b9ae237ed"
+  },
+  {
+   "photo_id": 2287,
+   "person": "章若楠",
+   "styleTags": [
+    "近景",
+    "长发",
+    "自然光",
+    "留白"
+   ],
+   "note": "16:01批",
+   "width": 1500,
+   "height": 3178,
+   "image_url": "http://img.xingxiaoculture.com/origin/2024/11/14/51203b3564b5e5ec1fe59ce29d1c85341731599306.jpg",
+   "file": null,
+   "sha256": "e076235f9c1acd2330fb839aeb4b09a7fdf947b02e66d145822eb44f14820f6d"
+  },
+  {
+   "photo_id": 2288,
+   "person": "章若楠",
+   "styleTags": [
+    "短裙",
+    "全身",
+    "长发"
+   ],
+   "note": "16:01批",
+   "width": 1450,
+   "height": 3157,
+   "image_url": "http://img.xingxiaoculture.com/origin/2024/10/25/a44cdbd1266d81994d58c7ab6b8777ae1729827158.jpg",
+   "file": null,
+   "sha256": "ebbd4b585b50440d932e81a872155e82b58817973ac67d69c4c074f67f132252"
+  },
+  {
+   "photo_id": 2289,
+   "person": "章若楠",
+   "styleTags": [
+    "近景",
+    "自然笑",
+    "清透淡妆"
+   ],
+   "note": "16:01批",
+   "width": 1500,
+   "height": 2595,
+   "image_url": "http://img.xingxiaoculture.com/origin/2024/11/06/2dd6374f1cac99413de4a133dd2e2d651730901889.jpg",
+   "file": null,
+   "sha256": "94ce5cdfce1294048723a52c11ea2c88351e76a5759b858772425a036e93f07a"
+  },
+  {
+   "photo_id": 2290,
+   "person": "章若楠",
+   "styleTags": [
+    "针织",
+    "自然笑",
+    "户外",
+    "长发"
+   ],
+   "note": "16:01批",
+   "width": 1499,
+   "height": 2186,
+   "image_url": "http://img.xingxiaoculture.com/origin/2024/11/15/60201d4656b56b0cbdfbb584da0fc3c71731617932.jpg",
+   "file": null,
+   "sha256": "80e76d16728c16bef045893ca84d435e003dfeb7fefd8ef673016a8e7fc43d54"
+  },
+  {
+   "photo_id": 2291,
+   "person": "章若楠",
+   "styleTags": [
+    "牛仔外套",
+    "户外",
+    "近景"
+   ],
+   "note": "16:01批",
+   "width": 1500,
+   "height": 2187,
+   "image_url": "http://img.xingxiaoculture.com/origin/2024/11/02/044f2015bcd26d793e37bf3920deea6a1730488759.jpg",
+   "file": null,
+   "sha256": "f1c021e394d773942e43c9f4ce73628f9f83f19bab208f2d6cdda334ac152bf3"
+  },
+  {
+   "photo_id": 2292,
+   "person": "关晓彤",
+   "styleTags": [
+    "吊带",
+    "长裙",
+    "高开衩",
+    "街道"
+   ],
+   "note": "16:01批",
+   "width": 1500,
+   "height": 2601,
+   "image_url": "http://img.xingxiaoculture.com/origin/2024/11/01/97fd70d1c6e7466bf09034f2f45161f51730397869.jpg",
+   "file": null,
+   "sha256": "a379dc14a1b610e2e5e799dea7319635e2068b9cca29d088b6a3b3a089161252"
+  },
+  {
+   "photo_id": 2293,
+   "person": "关晓彤",
+   "styleTags": [
+    "吊带",
+    "短裙",
+    "全身",
+    "户外"
+   ],
+   "note": "16:01批",
+   "width": 1500,
+   "height": 2600,
+   "image_url": "http://img.xingxiaoculture.com/origin/2024/11/01/2329702acf81c39d6c05fec765d4bef11730397860.jpg",
+   "file": null,
+   "sha256": "c1a9bd2bc8c230420b49a891afca649bb466ca51df936545b50047a272c58bc5"
+  },
+  {
+   "photo_id": 2294,
+   "person": "关晓彤",
+   "styleTags": [
+    "短发",
+    "咖啡馆",
+    "肩颈线条",
+    "自然笑"
+   ],
+   "note": "16:01批",
+   "width": 1500,
+   "height": 2185,
+   "image_url": "https://img.xingxiaoculture.com/origin/2024/09/09/ebbba6e4ee694bca15da2443cfcbd6d51725883526.jpg",
+   "file": null,
+   "sha256": "4b2fb27c0a1729dcbc70be7683e49ba3f4599948ccbcc47c85e6a92bfbca507e"
+  },
+  {
+   "photo_id": 2295,
+   "person": "关晓彤",
+   "styleTags": [
+    "西装",
+    "短裙",
+    "全身",
+    "楼梯"
+   ],
+   "note": "16:01批",
+   "width": 1500,
+   "height": 2184,
+   "image_url": "http://img.xingxiaoculture.com/origin/2024/11/01/2c9a8a59395fc19ceb6919649cc71c9c1730397911.jpg",
+   "file": null,
+   "sha256": "30f29692e7f4046574f782dd281d99d2a6050ef9faee12017739e1dffeb0003c"
+  },
+  {
+   "photo_id": 2296,
+   "person": "关晓彤",
+   "styleTags": [
+    "抹胸",
+    "短裙",
+    "高开衩",
+    "肩颈线条"
+   ],
+   "note": "16:01批",
+   "width": 1499,
+   "height": 2183,
+   "image_url": "http://img.xingxiaoculture.com/origin/2024/11/01/efcb74afe163a0c2258360376bf821401730397776.jpg",
+   "file": null,
+   "sha256": "428b763e632d2458b64fa71f36b7dd69e4e85c2102564112e2c3f9a898e5f7b8"
+  },
+  {
+   "photo_id": 2297,
+   "person": "李一桐",
+   "styleTags": [
+    "针织",
+    "坐姿",
+    "肩颈线条",
+    "留白"
+   ],
+   "note": "16:01批",
+   "width": 1500,
+   "height": 2931,
+   "image_url": "https://img.xingxiaoculture.com/origin/2024/09/01/f53b59b57026a38962d795a4de448ebf1725192003.jpg",
+   "file": null,
+   "sha256": "8abc88e80ec07f998ec6cd6aa53674334de2eafefb3f4daffbfbe29e6375bb9c"
+  },
+  {
+   "photo_id": 2298,
+   "person": "李一桐",
+   "styleTags": [
+    "近景",
+    "长发",
+    "清透淡妆"
+   ],
+   "note": "16:01批",
+   "width": 1499,
+   "height": 2186,
+   "image_url": "http://img.xingxiaoculture.com/origin/2025/06/12/a2611af3e8fc0b9874a5a52c3832d6371749674921.jpg",
+   "file": null,
+   "sha256": "de92217fc92dad188ee1a7ffe57ab71b116742b6f9916cd8acbe5c5dd816e3f0"
+  },
+  {
+   "photo_id": 2299,
+   "person": "李一桐",
+   "styleTags": [
+    "全身",
+    "长发",
+    "留白"
+   ],
+   "note": "16:01批",
+   "width": 1499,
+   "height": 2185,
+   "image_url": "http://img.xingxiaoculture.com/origin/2025/06/12/0e173b7e32417b4caf501b5b9672e4cd1749694823.jpg",
+   "file": null,
+   "sha256": "a24cbc7708566f8944691bf3f8019165f86a931ffeeeda84d3e63f21cd3e4269"
+  },
+  {
+   "photo_id": 2300,
+   "person": "李一桐",
+   "styleTags": [
+    "露肩",
+    "长裙",
+    "自然笑",
+    "户外"
+   ],
+   "note": "16:01批",
+   "width": 1500,
+   "height": 2184,
+   "image_url": "http://img.xingxiaoculture.com/origin/2024/11/06/3740d81ed9025dc745ebd70776b9fe931730834291.jpg",
+   "file": null,
+   "sha256": "1055e43017e469ceeee3b90c2921537b9a260f771e65a6d871efe3a5588db69a"
+  },
+  {
+   "photo_id": 2301,
+   "person": "李一桐",
+   "styleTags": [
+    "近景",
+    "肩颈线条",
+    "自然光"
+   ],
+   "note": "16:01批",
+   "width": 1499,
+   "height": 2183,
+   "image_url": "https://img.xingxiaoculture.com/origin/2024/09/15/c66fc5e8a7f5d4172e2643f653c796311726351756.jpg",
+   "file": null,
+   "sha256": "c68134804b6b09482dfa83022a3e304d3efbfd3fd5fbe0ced758f6304b0bddf2"
+  },
+  {
+   "photo_id": 2302,
+   "person": "谭松韵",
+   "styleTags": [
+    "吊带",
+    "长裙",
+    "海边",
+    "全身"
+   ],
+   "note": "16:01批",
+   "width": 1500,
+   "height": 2601,
+   "image_url": "https://img.xingxiaoculture.com/origin/2024/08/29/822da3dd098c595f0b34831dc1e82c111724892932.jpg",
+   "file": null,
+   "sha256": "14c006a384c63619f0d943622f94a343e80f7bd7c012b3ccd3a1f6ef1af33fb4"
+  },
+  {
+   "photo_id": 2303,
+   "person": "谭松韵",
+   "styleTags": [
+    "运动背心",
+    "露腰",
+    "坐姿",
+    "自然笑"
+   ],
+   "note": "16:01批",
+   "width": 1500,
+   "height": 2182,
+   "image_url": "http://img.xingxiaoculture.com/origin/2025/02/24/b7c82c553109cbbfc41f8acd357012b01740388172.jpg",
+   "file": null,
+   "sha256": "b7e4a0f5f7c0773f1cfcec5e4cfc0ae15217d15bdc513cd69c9a09f82e5945b2"
+  },
+  {
+   "photo_id": 2304,
+   "person": "谭松韵",
+   "styleTags": [
+    "短发",
+    "围巾",
+    "侧脸",
+    "自然笑",
+    "留白"
+   ],
+   "note": "16:01批",
+   "width": 1500,
+   "height": 2181,
+   "image_url": "https://img.xingxiaoculture.com/origin/2024/07/25/475bf48944ae00f8d831e918c7ff2f061721840313.jpg",
+   "file": null,
+   "sha256": "e792ef558ac112e2db69cc8728e3e64f5194e7b6f29ee19252d62137ed273fbc"
+  },
+  {
+   "photo_id": 2305,
+   "person": "谭松韵",
+   "styleTags": [
+    "卫衣",
+    "近景",
+    "自然笑",
+    "长发"
+   ],
+   "note": "16:01批",
+   "width": 1500,
+   "height": 2186,
+   "image_url": "http://img.xingxiaoculture.com/origin/2024/10/24/471bcf8ca16abe5eccccf22a7e7905521729766375.jpg",
+   "file": null,
+   "sha256": "ac8dff409621d0d7430be50eeac6da8ee7c52179c47544428c8013951574c27a"
+  },
+  {
+   "photo_id": 2306,
+   "person": "谭松韵",
+   "styleTags": [
+    "短发",
+    "针织",
+    "近景",
+    "暗背景"
+   ],
+   "note": "16:01批",
+   "width": 1499,
+   "height": 2186,
+   "image_url": "https://img.xingxiaoculture.com/origin/2024/07/23/5c8f41b5f3f0e3053088f0dd3e17ea0b1721743065.jpg",
+   "file": null,
+   "sha256": "921900cc2dcfef86f73564f694090e98f0a604a61de03784a483ec2ca3c000f9"
   }
  ],
- "total": 1255,
- "generatedAt": "2026-12-20T07:39:00.168171+00:00"
+ "total": 1275,
+ "generatedAt": "2026-12-20T08:10:06.884089+00:00"
 }
