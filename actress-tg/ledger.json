@@ -28358,12 +28358,225 @@
    "message_id": 2524,
    "sent_at": "2026-12-20T14:04:07.465738+00:00",
    "sha256": "649d858f62ea924ba8b3d1533ba5412595c11d664494f763380ca52c6d80414f"
+  },
+  "2527": {
+   "person": "Jennie",
+   "styleTags": [
+    "CK内衣",
+    "内衣广告",
+    "露腰",
+    "肩颈线条"
+   ],
+   "message_id": 2525,
+   "sent_at": "2026-12-20T14:22:13.006316+00:00",
+   "sha256": "6e2eae939c23b9ed7ad0d310fd0835938b2bd1660c9fabda8e03a6ff94c90e08"
+  },
+  "2528": {
+   "person": "Jennie",
+   "styleTags": [
+    "CK内衣",
+    "内衣广告",
+    "露腰",
+    "露脐"
+   ],
+   "message_id": 2526,
+   "sent_at": "2026-12-20T14:22:13.006316+00:00",
+   "sha256": "b644697e16445e601733db28a1d5209fe9096187037c255a748de871af08063c"
+  },
+  "2529": {
+   "person": "Jennie",
+   "styleTags": [
+    "CK内衣",
+    "牛仔裤",
+    "露腰",
+    "坐姿"
+   ],
+   "message_id": 2527,
+   "sent_at": "2026-12-20T14:22:13.006316+00:00",
+   "sha256": "609cd62011548cd53b26b2bf518f2a42dab201af229b957f1b470658109e36aa"
+  },
+  "2530": {
+   "person": "Jennie",
+   "styleTags": [
+    "CK内衣",
+    "内衣广告",
+    "坐姿",
+    "肩颈线条"
+   ],
+   "message_id": 2528,
+   "sent_at": "2026-12-20T14:22:13.006316+00:00",
+   "sha256": "852bbab800dda03790b23a727616703dcd0636b679d3fecc1e2c201eae13c250"
+  },
+  "2531": {
+   "person": "Jennie",
+   "styleTags": [
+    "CK内衣",
+    "短款上衣",
+    "露腰",
+    "躺姿"
+   ],
+   "message_id": 2529,
+   "sent_at": "2026-12-20T14:22:13.006316+00:00",
+   "sha256": "ea8ca3f4583b95fc80cce264eca9447b4311ad2971a4d8cee0ecdaf666200918"
+  },
+  "2532": {
+   "person": "金智秀",
+   "styleTags": [
+    "吊带",
+    "长裙",
+    "肩颈线条"
+   ],
+   "message_id": 2530,
+   "sent_at": "2026-12-20T14:24:19.457230+00:00",
+   "sha256": "b2738e224f0b9501570faec7e4ee8ccc77b968a5fe54d6bfc09b9e9b981909ec"
+  },
+  "2533": {
+   "person": "金智秀",
+   "styleTags": [
+    "白衬衣",
+    "露肩",
+    "坐姿",
+    "肩颈线条"
+   ],
+   "message_id": 2531,
+   "sent_at": "2026-12-20T14:24:19.457230+00:00",
+   "sha256": "76db18131df2f456b74d34939ac73017e556ffc8ed69f35d61ad6525f6a27f87"
+  },
+  "2535": {
+   "person": "金智秀",
+   "styleTags": [
+    "吊带",
+    "缎面",
+    "躺姿",
+    "肩颈线条"
+   ],
+   "message_id": 2532,
+   "sent_at": "2026-12-20T14:24:19.457230+00:00",
+   "sha256": "8fe29325736b8931144dc1c3c259aa7d3bced7ac0b2b9c78107d6cf696917dec"
+  },
+  "2536": {
+   "person": "金智秀",
+   "styleTags": [
+    "挂脖",
+    "亮片",
+    "迷你裙",
+    "修身连衣裙"
+   ],
+   "message_id": 2533,
+   "sent_at": "2026-12-20T14:24:19.457230+00:00",
+   "sha256": "a83038320db8215359b2c80668007f4db6b0f04bac0951b5dc412bfb65e4d6df"
+  },
+  "2537": {
+   "person": "今田美樱",
+   "styleTags": [
+    "吊带",
+    "坐姿",
+    "肩颈线条"
+   ],
+   "message_id": 2534,
+   "sent_at": "2026-12-20T14:24:34.804328+00:00",
+   "sha256": "24aef3c28c62474064181f12c391e89136b357880a8e59df4b8ce4a7cba16fa8"
+  },
+  "2538": {
+   "person": "今田美樱",
+   "styleTags": [
+    "吊带",
+    "露背",
+    "背影",
+    "回眸"
+   ],
+   "message_id": 2535,
+   "sent_at": "2026-12-20T14:24:34.804328+00:00",
+   "sha256": "50dcd6cde2583659ab139c99cca391b10b5e4426765328958dbd3aa059ec4c86"
+  },
+  "2540": {
+   "person": "今田美樱",
+   "styleTags": [
+    "薄纱",
+    "无袖",
+    "湿发",
+    "肩颈线条"
+   ],
+   "message_id": 2536,
+   "sent_at": "2026-12-20T14:24:34.804328+00:00",
+   "sha256": "1dbdad373ba3b826caadc9371b200fd293c2c485eb1a3101d22cf7693658b16e"
+  },
+  "2541": {
+   "person": "今田美樱",
+   "styleTags": [
+    "泳装",
+    "海边",
+    "回眸",
+    "肩颈线条"
+   ],
+   "message_id": 2537,
+   "sent_at": "2026-12-20T14:24:34.804328+00:00",
+   "sha256": "4c8c3ac3c4b676491c9552ef8d36cd5875e5d9279674fb31acb284d0301bb23f"
+  },
+  "2542": {
+   "person": "滨边美波",
+   "styleTags": [
+    "泳装",
+    "露背",
+    "背影",
+    "海边"
+   ],
+   "message_id": 2538,
+   "sent_at": "2026-12-20T14:24:44.674020+00:00",
+   "sha256": "274bc913336a8ab386151d0fd6ff62b007e5685c408e51b864ccab94e94503f3"
+  },
+  "2543": {
+   "person": "滨边美波",
+   "styleTags": [
+    "吊带",
+    "缎面",
+    "湿发",
+    "肩颈线条"
+   ],
+   "message_id": 2539,
+   "sent_at": "2026-12-20T14:24:44.674020+00:00",
+   "sha256": "fab168de27728db0c58fa1667f22040e7627b86ccc86e14a1de670adff704edb"
+  },
+  "2544": {
+   "person": "滨边美波",
+   "styleTags": [
+    "吊带",
+    "薄纱",
+    "泳装",
+    "海边"
+   ],
+   "message_id": 2540,
+   "sent_at": "2026-12-20T14:24:44.674020+00:00",
+   "sha256": "dc11e15856eb7123e4af256b233d519dd895c5dd6fe3b3a285be9db06673ac48"
+  },
+  "2545": {
+   "person": "滨边美波",
+   "styleTags": [
+    "近景",
+    "薄纱",
+    "肩颈线条"
+   ],
+   "message_id": 2541,
+   "sent_at": "2026-12-20T14:24:44.674020+00:00",
+   "sha256": "94bb0fe579c9c66b13219adfb1e823a860a8e6b01b98d7eab1f6a005ca267fa0"
+  },
+  "2546": {
+   "person": "滨边美波",
+   "styleTags": [
+    "缎面",
+    "薄纱",
+    "长裙",
+    "躺姿"
+   ],
+   "message_id": 2542,
+   "sent_at": "2026-12-20T14:24:44.674020+00:00",
+   "sha256": "74028ac33d7639935fbe7d58d0573794cd623cb005ceb03b08c3da99c8aaba0a"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-20T14:03:49.882804+00:00"
+   "at": "2026-12-20T14:21:52.830666+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -28371,11 +28584,19 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-20T14:03:53.946470+00:00"
+   "at": "2026-12-20T14:21:56.884756+00:00"
   },
   "1369": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-20T14:03:57.988144+00:00"
+   "at": "2026-12-20T14:22:00.917825+00:00"
+  },
+  "2534": {
+   "error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+   "at": "2026-12-20T14:24:17.357293+00:00"
+  },
+  "2539": {
+   "error": "UnidentifiedImageError: cannot identify image file <_io.BytesIO object at 0x7fc64d1b3c90>",
+   "at": "2026-12-20T14:24:27.155524+00:00"
   }
  }
 }
