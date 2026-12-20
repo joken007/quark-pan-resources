@@ -27678,12 +27678,216 @@
    "message_id": 2463,
    "sent_at": "2026-12-20T12:14:25.417437+00:00",
    "sha256": "6227b89aad441a66dabfac1c5fa7f3f8da5f6f672bde156df087044b55281dd8"
+  },
+  "2461": {
+   "person": "田曦薇",
+   "styleTags": [
+    "日常",
+    "长裙",
+    "全身"
+   ],
+   "message_id": 2464,
+   "sent_at": "2026-12-20T12:40:51.585201+00:00",
+   "sha256": "12f7f2f31affce203912e387712f4dd79eee6a824c441555b45e3c5dc2b2d66b"
+  },
+  "2467": {
+   "person": "王楚然",
+   "styleTags": [
+    "迷你裙",
+    "肩颈线条",
+    "过膝靴"
+   ],
+   "message_id": 2465,
+   "sent_at": "2026-12-20T12:41:14.309404+00:00",
+   "sha256": "59c94675e2caad1624154be24e7155fae75ff0826a06088c80ccd050a47209c9"
+  },
+  "2468": {
+   "person": "王楚然",
+   "styleTags": [
+    "一字肩",
+    "牛仔裤",
+    "肩颈线条"
+   ],
+   "message_id": 2466,
+   "sent_at": "2026-12-20T12:41:14.309404+00:00",
+   "sha256": "3c029a0e83d2416cd0dc897f57ffbc70377db54f6cea4ce7cae9127f7f9d228b"
+  },
+  "2469": {
+   "person": "王楚然",
+   "styleTags": [
+    "吊带",
+    "长裙",
+    "肩颈线条"
+   ],
+   "message_id": 2467,
+   "sent_at": "2026-12-20T12:41:14.309404+00:00",
+   "sha256": "fe6da560b4feecb968d357df3b04842fc7ef6e86bd436f71f10bf35173bab410"
+  },
+  "2470": {
+   "person": "王楚然",
+   "styleTags": [
+    "近景",
+    "长发"
+   ],
+   "message_id": 2468,
+   "sent_at": "2026-12-20T12:41:14.309404+00:00",
+   "sha256": "62dcd64379e32202ee930e5f7e3852fb350df0fbe6197d168cea5ac99dac56ab"
+  },
+  "2471": {
+   "person": "王楚然",
+   "styleTags": [
+    "长裙",
+    "户外"
+   ],
+   "message_id": 2469,
+   "sent_at": "2026-12-20T12:41:14.309404+00:00",
+   "sha256": "bf49e56ca771c3cf10674e377675db1bd5c23c6694a84fdc18ba956cc41661ee"
+  },
+  "2472": {
+   "person": "周也",
+   "styleTags": [
+    "露背",
+    "贴身",
+    "肩颈线条"
+   ],
+   "message_id": 2470,
+   "sent_at": "2026-12-20T12:42:28.340078+00:00",
+   "sha256": "9e59dd57f64c8d883a2140e5367db9d66f2eee0cc32e43d96c0fdc08eed905de"
+  },
+  "2474": {
+   "person": "周也",
+   "styleTags": [
+    "一字肩",
+    "肩颈线条"
+   ],
+   "message_id": 2471,
+   "sent_at": "2026-12-20T12:42:28.340078+00:00",
+   "sha256": "1edce0d991087ea3fdc1d5bc6c621f5fbdb7889a6fdc2440784e912d1f7f6131"
+  },
+  "2475": {
+   "person": "周也",
+   "styleTags": [
+    "吊带",
+    "长裙",
+    "肩颈线条"
+   ],
+   "message_id": 2472,
+   "sent_at": "2026-12-20T12:42:28.340078+00:00",
+   "sha256": "256c4efae5b8f12d7f4ee151257963ab3e30b623e94c9662d3bf348c6ef9777c"
+  },
+  "2476": {
+   "person": "周也",
+   "styleTags": [
+    "单肩",
+    "高开衩",
+    "长裙"
+   ],
+   "message_id": 2473,
+   "sent_at": "2026-12-20T12:42:28.340078+00:00",
+   "sha256": "9dd3b5de724123463f6b3c0ff5580f23d238fa1b581b6b840956a564e141ce2d"
+  },
+  "2477": {
+   "person": "鞠婧祎",
+   "styleTags": [
+    "一字肩",
+    "缎面",
+    "肩颈线条"
+   ],
+   "message_id": 2474,
+   "sent_at": "2026-12-20T12:44:55.823975+00:00",
+   "sha256": "02c4dc6bfe1744406c92699df2ef6cf3a5a31ebd32119cc6eb49be60736461d6"
+  },
+  "2479": {
+   "person": "鞠婧祎",
+   "styleTags": [
+    "近景",
+    "肩颈线条"
+   ],
+   "message_id": 2475,
+   "sent_at": "2026-12-20T12:44:55.823975+00:00",
+   "sha256": "086906a5a8615677f2ae1f1461323d475fe18d78fb42665e342d29685b0a3902"
+  },
+  "2480": {
+   "person": "鞠婧祎",
+   "styleTags": [
+    "短裙",
+    "针织"
+   ],
+   "message_id": 2476,
+   "sent_at": "2026-12-20T12:44:55.823975+00:00",
+   "sha256": "4ad5fb305b0166a1f9896e2a4a4a71924847bd37bb41b754a39b5e59dd81e938"
+  },
+  "2481": {
+   "person": "鞠婧祎",
+   "styleTags": [
+    "户外",
+    "长发",
+    "自然笑"
+   ],
+   "message_id": 2477,
+   "sent_at": "2026-12-20T12:44:55.823975+00:00",
+   "sha256": "88168fe48f89f037a23abb263a8b670c0f258ae82c2ef59a1fa5567d7476b11a"
+  },
+  "2482": {
+   "person": "宋雨琦",
+   "styleTags": [
+    "吊带",
+    "热裤",
+    "露腰",
+    "皮革"
+   ],
+   "message_id": 2478,
+   "sent_at": "2026-12-20T12:45:49.006020+00:00",
+   "sha256": "c0a399918fd3abda9a6e4347fe924d4a082d4cf6b885037fb3c1694e4b3772f9"
+  },
+  "2483": {
+   "person": "宋雨琦",
+   "styleTags": [
+    "吊带",
+    "露肩",
+    "肩颈线条"
+   ],
+   "message_id": 2479,
+   "sent_at": "2026-12-20T12:45:49.006020+00:00",
+   "sha256": "9054191f826d9d88672048b98973ada0bff397471c27d3a080630e0a073c7fed"
+  },
+  "2484": {
+   "person": "宋雨琦",
+   "styleTags": [
+    "镂空",
+    "露腰",
+    "热裤"
+   ],
+   "message_id": 2480,
+   "sent_at": "2026-12-20T12:45:49.006020+00:00",
+   "sha256": "938118933de06c9d008fa7b922b7f7f63916a3803ade191f2d7c1c68447703b8"
+  },
+  "2485": {
+   "person": "宋雨琦",
+   "styleTags": [
+    "单肩",
+    "露肩",
+    "肩颈线条"
+   ],
+   "message_id": 2481,
+   "sent_at": "2026-12-20T12:45:49.006020+00:00",
+   "sha256": "0c7032da4d1f29e032d1001f22176da09219bb97b2c620bbd004dd4e947c17bf"
+  },
+  "2486": {
+   "person": "宋雨琦",
+   "styleTags": [
+    "皮革",
+    "坐姿"
+   ],
+   "message_id": 2482,
+   "sent_at": "2026-12-20T12:45:49.006020+00:00",
+   "sha256": "752781f47ec335a6d73497af9509fcb55b7bbd141bdd5534d926565f4fd3f905"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-20T12:11:49.763891+00:00"
+   "at": "2026-12-20T12:40:43.881433+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -27691,15 +27895,19 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-20T12:11:53.825938+00:00"
+   "at": "2026-12-20T12:40:47.989900+00:00"
   },
   "1369": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-20T12:13:07.604297+00:00"
+   "at": "2026-12-20T12:40:55.638393+00:00"
   },
-  "2461": {
-   "error": "TimeoutError: timed out",
-   "at": "2026-12-20T12:13:00.184865+00:00"
+  "2473": {
+   "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
+   "at": "2026-12-20T12:42:21.315493+00:00"
+  },
+  "2478": {
+   "error": "TimeoutError: The read operation timed out",
+   "at": "2026-12-20T12:43:37.126025+00:00"
   }
  }
 }
