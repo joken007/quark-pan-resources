@@ -31268,12 +31268,303 @@
    "message_id": 2777,
    "sent_at": "2026-12-20T20:28:25.247707+00:00",
    "sha256": "215d8bf3ddcfd594d356ea6686d1bea3e133ac15e674bcc0a35dbbf09f2a2ce7"
+  },
+  "2768": {
+   "person": "IU",
+   "styleTags": [
+    "露肩",
+    "白衬衣",
+    "编发",
+    "近景"
+   ],
+   "message_id": 2778,
+   "sent_at": "2026-12-20T20:43:28.078405+00:00",
+   "sha256": "8d110a4522f9f8f996bddc7f2106fa36acfdfb2625c3047ce65f56497c89e84a"
+  },
+  "2771": {
+   "person": "IU",
+   "styleTags": [
+    "修身连衣裙",
+    "长发",
+    "坐姿"
+   ],
+   "message_id": 2779,
+   "sent_at": "2026-12-20T20:43:28.078405+00:00",
+   "sha256": "72e16573c93ca86318c127c0b460cd620a802d26e37c0b3bef4f700c98cfdbbf"
+  },
+  "2782": {
+   "person": "樱田日和",
+   "styleTags": [
+    "露背",
+    "吊带",
+    "回眸",
+    "床边"
+   ],
+   "message_id": 2780,
+   "sent_at": "2026-12-20T20:43:49.081375+00:00",
+   "sha256": "d2bf4704b722b92feca3ece6693731249ee3ecbef0ddaf9f505947f2cdb146e3"
+  },
+  "2783": {
+   "person": "樱田日和",
+   "styleTags": [
+    "吊带",
+    "修身连衣裙",
+    "户外",
+    "长发"
+   ],
+   "message_id": 2781,
+   "sent_at": "2026-12-20T20:43:49.081375+00:00",
+   "sha256": "e73902e39f595235699ec54d5cda92edb9d1fa928ecfa117df7e746d8e195faf"
+  },
+  "2784": {
+   "person": "樱田日和",
+   "styleTags": [
+    "吊带",
+    "腿部线条",
+    "坐姿",
+    "居家"
+   ],
+   "message_id": 2782,
+   "sent_at": "2026-12-20T20:43:49.081375+00:00",
+   "sha256": "13e1e874133d8dc8003833cf743addc40b3f3c492d2093c06569927a58c471d6"
+  },
+  "2785": {
+   "person": "樱田日和",
+   "styleTags": [
+    "吊带",
+    "蕾丝",
+    "肩颈线条",
+    "短发"
+   ],
+   "message_id": 2783,
+   "sent_at": "2026-12-20T20:43:49.081375+00:00",
+   "sha256": "d91781cd7c0596803639f52a4cb449879778b6497a94ad47a570f236cefff807"
+  },
+  "2787": {
+   "person": "关晓彤",
+   "styleTags": [
+    "单肩",
+    "迷你裙",
+    "肩颈线条"
+   ],
+   "message_id": 2784,
+   "sent_at": "2026-12-20T20:44:02.078225+00:00",
+   "sha256": "a0bf9cd9ae4eaa02042a829545a7bee7d7ec6ccea8eee7f8876354f69bf35587"
+  },
+  "2788": {
+   "person": "关晓彤",
+   "styleTags": [
+    "吊带",
+    "修身连衣裙",
+    "坐姿"
+   ],
+   "message_id": 2785,
+   "sent_at": "2026-12-20T20:44:02.078225+00:00",
+   "sha256": "651a5df566b4539b6809da0bd71ba58b1d033746178e5a4eb9fc36b1efb93a73"
+  },
+  "2789": {
+   "person": "关晓彤",
+   "styleTags": [
+    "吊带",
+    "贴身",
+    "海边"
+   ],
+   "message_id": 2786,
+   "sent_at": "2026-12-20T20:44:02.078225+00:00",
+   "sha256": "decc986328991f4247f999daf0e317aa636cf7f1bcab43caae41625a5187c4c6"
+  },
+  "2790": {
+   "person": "关晓彤",
+   "styleTags": [
+    "吊带",
+    "缎面",
+    "侧脸"
+   ],
+   "message_id": 2787,
+   "sent_at": "2026-12-20T20:44:02.078225+00:00",
+   "sha256": "2a7f4bb0865e029c0933f0215475ee8a0386fa3ff7a3a76699e820b0dc7a9cac"
+  },
+  "2791": {
+   "person": "关晓彤",
+   "styleTags": [
+    "自然笑",
+    "长发",
+    "日常"
+   ],
+   "message_id": 2788,
+   "sent_at": "2026-12-20T20:44:02.078225+00:00",
+   "sha256": "032e864d930bc98ef61bbba9e0269d94fb04da8329670cc06d52aeb6698e4e35"
+  },
+  "2792": {
+   "person": "章若楠",
+   "styleTags": [
+    "一字肩",
+    "长裙",
+    "肩颈线条"
+   ],
+   "message_id": 2789,
+   "sent_at": "2026-12-20T20:44:14.188345+00:00",
+   "sha256": "876ba7e27ad9cf80b81a08b80ebbc94b520e10118d64e8b1a36af614b5ab33a8"
+  },
+  "2793": {
+   "person": "章若楠",
+   "styleTags": [
+    "蕾丝",
+    "长裙",
+    "肩颈线条"
+   ],
+   "message_id": 2790,
+   "sent_at": "2026-12-20T20:44:14.188345+00:00",
+   "sha256": "5c3fd67f85390285d2fcf9c60624532e3b7be7095d7b8d2bb25bd7dd2779edf1"
+  },
+  "2794": {
+   "person": "章若楠",
+   "styleTags": [
+    "镂空",
+    "贴身",
+    "近景"
+   ],
+   "message_id": 2791,
+   "sent_at": "2026-12-20T20:44:14.188345+00:00",
+   "sha256": "387bd639f7bcfe510edf864564cd984c60ddafffb528f663ad1398e883c3d94c"
+  },
+  "2795": {
+   "person": "章若楠",
+   "styleTags": [
+    "白衬衣",
+    "近景",
+    "长发"
+   ],
+   "message_id": 2792,
+   "sent_at": "2026-12-20T20:44:14.188345+00:00",
+   "sha256": "56a2e0bb76fa5121a0a223e3ecf74eee6ffd2d04ad5600a626cb24d96c996fd0"
+  },
+  "2796": {
+   "person": "章若楠",
+   "styleTags": [
+    "白衬衣",
+    "户外",
+    "自然笑"
+   ],
+   "message_id": 2793,
+   "sent_at": "2026-12-20T20:44:14.188345+00:00",
+   "sha256": "b3b0f595cc5d2fddafe60b17b5ccd42dd882397f79be2cb2dd365a9a7320f8af"
+  },
+  "2797": {
+   "person": "谭松韵",
+   "styleTags": [
+    "露背",
+    "长裙",
+    "回眸"
+   ],
+   "message_id": 2794,
+   "sent_at": "2026-12-20T20:44:26.475128+00:00",
+   "sha256": "2c521c53c9013312be57834b47e60f22a322311fb5b257c0e5137e0897a53621"
+  },
+  "2798": {
+   "person": "谭松韵",
+   "styleTags": [
+    "吊带",
+    "肩颈线条",
+    "近景"
+   ],
+   "message_id": 2795,
+   "sent_at": "2026-12-20T20:44:26.475128+00:00",
+   "sha256": "912be3e4ff13429f7be2643a61508d15716ac930d5958b8365776ac10496798f"
+  },
+  "2799": {
+   "person": "谭松韵",
+   "styleTags": [
+    "挂脖",
+    "长裙",
+    "肩颈线条"
+   ],
+   "message_id": 2796,
+   "sent_at": "2026-12-20T20:44:26.475128+00:00",
+   "sha256": "bfe1a7de5f57e807ca577ead3ef2ce792288b583f25cd3c5a26770157dc2f93f"
+  },
+  "2800": {
+   "person": "谭松韵",
+   "styleTags": [
+    "无袖",
+    "肩颈线条",
+    "近景"
+   ],
+   "message_id": 2797,
+   "sent_at": "2026-12-20T20:44:26.475128+00:00",
+   "sha256": "388acdbccefe6e8c2c42484eebc86e492d881337d43f0e839ad8206bb2d25327"
+  },
+  "2801": {
+   "person": "谭松韵",
+   "styleTags": [
+    "无袖",
+    "露腰",
+    "夜晚"
+   ],
+   "message_id": 2798,
+   "sent_at": "2026-12-20T20:44:26.475128+00:00",
+   "sha256": "dd6c9f54107920a08cc0aea789aad188406a0b3a28ded48c481bdca04b4b05df"
+  },
+  "2802": {
+   "person": "李一桐",
+   "styleTags": [
+    "挂脖",
+    "缎面",
+    "肩颈线条"
+   ],
+   "message_id": 2799,
+   "sent_at": "2026-12-20T20:44:40.185649+00:00",
+   "sha256": "12a0d66af6d930fa81c9d74e1c94f93fe2a3ff4a0eb68242974405bb7e87eec6"
+  },
+  "2803": {
+   "person": "李一桐",
+   "styleTags": [
+    "抹胸",
+    "长裙",
+    "坐姿"
+   ],
+   "message_id": 2800,
+   "sent_at": "2026-12-20T20:44:40.185649+00:00",
+   "sha256": "7f949e3da76baa52d55045e8271cb26cf444d009e9784a457f4caf0d23120e96"
+  },
+  "2804": {
+   "person": "李一桐",
+   "styleTags": [
+    "吊带",
+    "牛仔裤",
+    "坐姿"
+   ],
+   "message_id": 2801,
+   "sent_at": "2026-12-20T20:44:40.185649+00:00",
+   "sha256": "683c3a9fc35f7550f137bec7992183fe1b82c619df8699a7c49b1f51a5cdbb50"
+  },
+  "2805": {
+   "person": "李一桐",
+   "styleTags": [
+    "一字肩",
+    "露背",
+    "回眸"
+   ],
+   "message_id": 2802,
+   "sent_at": "2026-12-20T20:44:40.185649+00:00",
+   "sha256": "747de69c3ac19791dee79542f84cb20f742cd5e41c5cabe7a3fa7d6e7d086724"
+  },
+  "2806": {
+   "person": "李一桐",
+   "styleTags": [
+    "无袖",
+    "贴身",
+    "肩颈线条"
+   ],
+   "message_id": 2803,
+   "sent_at": "2026-12-20T20:44:40.185649+00:00",
+   "sha256": "a6937055734140aa223be0fa95f00d2d8e5c4eab2714f5c1ced7f7dc2a730aee"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-20T20:27:44.645489+00:00"
+   "at": "2026-12-20T20:43:24.540206+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -31281,39 +31572,15 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-20T20:27:54.566573+00:00"
+   "at": "2026-12-20T20:43:32.203368+00:00"
   },
   "1369": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-20T20:27:58.613700+00:00"
-  },
-  "2768": {
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-20T20:27:45.229588+00:00"
+   "at": "2026-12-20T20:43:36.276982+00:00"
   },
   "2769": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-20T20:27:45.265316+00:00"
-  },
-  "2771": {
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-20T20:27:47.390986+00:00"
-  },
-  "2782": {
-   "error": "UnidentifiedImageError: cannot identify image file <_io.BytesIO object at 0x7fbeaac6a200>",
-   "at": "2026-12-20T20:28:20.870353+00:00"
-  },
-  "2783": {
-   "error": "UnidentifiedImageError: cannot identify image file <_io.BytesIO object at 0x7fbea9c37150>",
-   "at": "2026-12-20T20:28:21.230406+00:00"
-  },
-  "2784": {
-   "error": "UnidentifiedImageError: cannot identify image file <_io.BytesIO object at 0x7fbea9c370b0>",
-   "at": "2026-12-20T20:28:21.641511+00:00"
-  },
-  "2785": {
-   "error": "UnidentifiedImageError: cannot identify image file <_io.BytesIO object at 0x7fbea9c36f70>",
-   "at": "2026-12-20T20:28:22.048999+00:00"
+   "at": "2026-12-20T20:43:25.164833+00:00"
   }
  }
 }
