@@ -28571,12 +28571,190 @@
    "message_id": 2542,
    "sent_at": "2026-12-20T14:24:44.674020+00:00",
    "sha256": "74028ac33d7639935fbe7d58d0573794cd623cb005ceb03b08c3da99c8aaba0a"
+  },
+  "2552": {
+   "person": "田曦薇",
+   "styleTags": [
+    "泳装",
+    "海边",
+    "肩颈线条"
+   ],
+   "message_id": 2543,
+   "sent_at": "2026-12-20T14:42:51.815824+00:00",
+   "sha256": "2a476a6c5f98f4a6bca223650b0217d0478791b382b43e06692a6fed3bcceb24"
+  },
+  "2553": {
+   "person": "田曦薇",
+   "styleTags": [
+    "吊带",
+    "蕾丝",
+    "居家"
+   ],
+   "message_id": 2544,
+   "sent_at": "2026-12-20T14:42:51.815824+00:00",
+   "sha256": "b8a7e12bd8a425600659a639f2fa77654705970fe48038f1a024d7787c45205e"
+  },
+  "2554": {
+   "person": "田曦薇",
+   "styleTags": [
+    "镂空",
+    "吊带",
+    "肩颈线条"
+   ],
+   "message_id": 2545,
+   "sent_at": "2026-12-20T14:42:51.815824+00:00",
+   "sha256": "3f91d8cd8b971a3374ba82862f2b6a04952b9e983e904a127e904931d544ef78"
+  },
+  "2555": {
+   "person": "田曦薇",
+   "styleTags": [
+    "薄纱",
+    "近景",
+    "肩颈线条"
+   ],
+   "message_id": 2546,
+   "sent_at": "2026-12-20T14:42:51.815824+00:00",
+   "sha256": "4cf270532a6f8bdd2309482f84439abdd5007e48b919581035443466dff85cb0"
+  },
+  "2556": {
+   "person": "田曦薇",
+   "styleTags": [
+    "日常",
+    "近景",
+    "自然笑"
+   ],
+   "message_id": 2547,
+   "sent_at": "2026-12-20T14:42:51.815824+00:00",
+   "sha256": "a1c0386b42157819b2382bac5a8e315c5073dd155658593e96edf7261f47dd00"
+  },
+  "2534": {
+   "person": "金智秀",
+   "styleTags": [
+    "修身连衣裙",
+    "迷你裙",
+    "贴身",
+    "肩颈线条"
+   ],
+   "message_id": 2548,
+   "sent_at": "2026-12-20T14:43:02.080844+00:00",
+   "sha256": "7ffc5f8d071031d87e827e7c0d1983ca96c981fdb8263062108f8f822acf5d9c"
+  },
+  "2539": {
+   "person": "今田美樱",
+   "styleTags": [
+    "泳装",
+    "比基尼",
+    "露腰",
+    "坐姿"
+   ],
+   "message_id": 2549,
+   "sent_at": "2026-12-20T14:43:09.626421+00:00",
+   "sha256": "931423984b2ee253b3ec544ca39dc4f83f31402a157ade48f9088079ae8beb78"
+  },
+  "2547": {
+   "person": "章若楠",
+   "styleTags": [
+    "吊带",
+    "肩颈线条",
+    "夜景"
+   ],
+   "message_id": 2550,
+   "sent_at": "2026-12-20T14:43:23.132720+00:00",
+   "sha256": "8b08ea4892c1503ff5a5f6199202c2082877c14130b5c9337927d46b0a54ea89"
+  },
+  "2548": {
+   "person": "章若楠",
+   "styleTags": [
+    "抹胸",
+    "肩颈线条",
+    "户外"
+   ],
+   "message_id": 2551,
+   "sent_at": "2026-12-20T14:43:23.132720+00:00",
+   "sha256": "f9b34bfad1be813f64c1cce299d29261f9a22b360f153c68ec060a3c9db5d6cb"
+  },
+  "2549": {
+   "person": "章若楠",
+   "styleTags": [
+    "露腰",
+    "坐姿",
+    "居家"
+   ],
+   "message_id": 2552,
+   "sent_at": "2026-12-20T14:43:23.132720+00:00",
+   "sha256": "a4779f7ba00bd98999ed528516241448d1209e8517b0056a7d4b07052b8dfd72"
+  },
+  "2550": {
+   "person": "章若楠",
+   "styleTags": [
+    "挂脖",
+    "短裙",
+    "肩颈线条"
+   ],
+   "message_id": 2553,
+   "sent_at": "2026-12-20T14:43:23.132720+00:00",
+   "sha256": "c9a481507f540fb38be3bc557a4838e0c47f536880bd20ec1066086dd8437aea"
+  },
+  "2551": {
+   "person": "章若楠",
+   "styleTags": [
+    "针织",
+    "日常",
+    "近景"
+   ],
+   "message_id": 2554,
+   "sent_at": "2026-12-20T14:43:23.132720+00:00",
+   "sha256": "b2726e371cacd338bba582e65a030f606903aaa59b1f6508a5f59d68785ebde0"
+  },
+  "2558": {
+   "person": "赵今麦",
+   "styleTags": [
+    "皮革",
+    "肩颈线条",
+    "近景"
+   ],
+   "message_id": 2555,
+   "sent_at": "2026-12-20T14:47:07.027865+00:00",
+   "sha256": "b5fa0b9fe166162699bab3cb8b580b29d43e9c30426e3afe7ceb6658b8f1c1ce"
+  },
+  "2559": {
+   "person": "赵今麦",
+   "styleTags": [
+    "露背",
+    "背影",
+    "回眸"
+   ],
+   "message_id": 2556,
+   "sent_at": "2026-12-20T14:47:07.027865+00:00",
+   "sha256": "abacb9bec5bbe498d03c7b1e7f4fe5b84b1c640823faf93daacb109c5bd7d21d"
+  },
+  "2561": {
+   "person": "赵今麦",
+   "styleTags": [
+    "夜景",
+    "回眸",
+    "日常"
+   ],
+   "message_id": 2557,
+   "sent_at": "2026-12-20T14:47:07.027865+00:00",
+   "sha256": "0121b761356aab0305773498f793e9022fead0e40977bae6368c886a61bf7fd3"
+  },
+  "2566": {
+   "person": "鞠婧祎",
+   "styleTags": [
+    "露肩",
+    "肩颈线条",
+    "户外"
+   ],
+   "message_id": 2558,
+   "sent_at": "2026-12-20T14:52:40.955517+00:00",
+   "sha256": "2c514474b9d362f2f1cf9ade70d19a0e3d4595c69ecc5bdbfb0a583af7b9e8bd"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-20T14:21:52.830666+00:00"
+   "at": "2026-12-20T14:42:36.813305+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -28584,19 +28762,35 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-20T14:21:56.884756+00:00"
+   "at": "2026-12-20T14:42:40.928053+00:00"
   },
   "1369": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-20T14:22:00.917825+00:00"
+   "at": "2026-12-20T14:42:55.877974+00:00"
   },
-  "2534": {
-   "error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
-   "at": "2026-12-20T14:24:17.357293+00:00"
+  "2557": {
+   "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
+   "at": "2026-12-20T14:44:27.444854+00:00"
   },
-  "2539": {
-   "error": "UnidentifiedImageError: cannot identify image file <_io.BytesIO object at 0x7fc64d1b3c90>",
-   "at": "2026-12-20T14:24:27.155524+00:00"
+  "2560": {
+   "error": "TimeoutError: timed out",
+   "at": "2026-12-20T14:47:02.534751+00:00"
+  },
+  "2562": {
+   "error": "TimeoutError: The read operation timed out",
+   "at": "2026-12-20T14:48:23.912938+00:00"
+  },
+  "2563": {
+   "error": "TimeoutError: timed out",
+   "at": "2026-12-20T14:49:24.425688+00:00"
+  },
+  "2564": {
+   "error": "TimeoutError: timed out",
+   "at": "2026-12-20T14:51:25.034644+00:00"
+  },
+  "2565": {
+   "error": "RemoteDisconnected: Remote end closed connection without response",
+   "at": "2026-12-20T14:52:10.727051+00:00"
   }
  }
 }
