@@ -31114,12 +31114,166 @@
    "message_id": 2764,
    "sent_at": "2026-12-20T19:47:01.731077+00:00",
    "sha256": "a74735e3ef1f7f6794bf9baa3228053e02db35e99326e88610feaa6d546f33e2"
+  },
+  "2767": {
+   "person": "IU",
+   "styleTags": [
+    "挂脖",
+    "缎面",
+    "肩颈线条",
+    "近景"
+   ],
+   "message_id": 2765,
+   "sent_at": "2026-12-20T20:27:50.517139+00:00",
+   "sha256": "0c4f05a9dd0d2d06d907cb8b7db3629407d256c1d35af8a1c37b54d08f7f372a"
+  },
+  "2770": {
+   "person": "IU",
+   "styleTags": [
+    "吊带",
+    "衬衫",
+    "坐姿",
+    "长发"
+   ],
+   "message_id": 2766,
+   "sent_at": "2026-12-20T20:27:50.517139+00:00",
+   "sha256": "50df97510ce9dd5a6a98b64180eae65f47844f44d30e9d1a53add5892cdbf269"
+  },
+  "2772": {
+   "person": "赵美延",
+   "styleTags": [
+    "缎面",
+    "露腰",
+    "高开衩",
+    "长裙"
+   ],
+   "message_id": 2767,
+   "sent_at": "2026-12-20T20:28:07.639827+00:00",
+   "sha256": "e387ade1eb431814fcd2e398605cdad7446587a10a7d7efc5b521809975bfe00"
+  },
+  "2773": {
+   "person": "赵美延",
+   "styleTags": [
+    "迷你裙",
+    "腿部线条",
+    "针织",
+    "长发"
+   ],
+   "message_id": 2768,
+   "sent_at": "2026-12-20T20:28:07.639827+00:00",
+   "sha256": "f9f18261671b5c640c0ded5ac64b61ddd972177c8b143a922e80d927f1a995d8"
+  },
+  "2774": {
+   "person": "赵美延",
+   "styleTags": [
+    "露肩",
+    "肩颈线条",
+    "长发",
+    "近景"
+   ],
+   "message_id": 2769,
+   "sent_at": "2026-12-20T20:28:07.639827+00:00",
+   "sha256": "ee154170c4d9bf3d85503113af7ce66bc2195c9a453f4a7f33566dd1272f494d"
+  },
+  "2775": {
+   "person": "赵美延",
+   "styleTags": [
+    "薄纱",
+    "修身连衣裙",
+    "坐姿",
+    "长发"
+   ],
+   "message_id": 2770,
+   "sent_at": "2026-12-20T20:28:07.639827+00:00",
+   "sha256": "cf8bd98753c256ac521129766ceac01730969a7993039d76f550c304e24d0e3b"
+  },
+  "2776": {
+   "person": "赵美延",
+   "styleTags": [
+    "抹胸",
+    "短裙",
+    "肩颈线条",
+    "长发"
+   ],
+   "message_id": 2771,
+   "sent_at": "2026-12-20T20:28:07.639827+00:00",
+   "sha256": "a9a0af30d9f00573272382b0155af0208fdf6055057a48a51e0f75e9d494c2ca"
+  },
+  "2777": {
+   "person": "出口夏希",
+   "styleTags": [
+    "露背",
+    "长裙",
+    "海边",
+    "回眸"
+   ],
+   "message_id": 2772,
+   "sent_at": "2026-12-20T20:28:16.423201+00:00",
+   "sha256": "ba9e00dc37c57d6f507813ca2ee8484dcc396609f394ba8ad832835756edb870"
+  },
+  "2778": {
+   "person": "出口夏希",
+   "styleTags": [
+    "吊带",
+    "长裙",
+    "短发",
+    "坐姿"
+   ],
+   "message_id": 2773,
+   "sent_at": "2026-12-20T20:28:16.423201+00:00",
+   "sha256": "e659ec723ce8c23beae0a3211eb5f4e04c52b50a11707dda3b67b30375eca3e6"
+  },
+  "2779": {
+   "person": "出口夏希",
+   "styleTags": [
+    "吊带",
+    "肩颈线条",
+    "短发",
+    "户外"
+   ],
+   "message_id": 2774,
+   "sent_at": "2026-12-20T20:28:16.423201+00:00",
+   "sha256": "7d3c77c7a5ab4c934bbcb63bbcfee1d839b38e7d8b2a261d49c7746f8376baa2"
+  },
+  "2780": {
+   "person": "出口夏希",
+   "styleTags": [
+    "薄纱",
+    "近景",
+    "长发"
+   ],
+   "message_id": 2775,
+   "sent_at": "2026-12-20T20:28:16.423201+00:00",
+   "sha256": "554ff1777d214f12393cc3ea139f8155a7e38b787cf696929da7806e0c75aca6"
+  },
+  "2781": {
+   "person": "出口夏希",
+   "styleTags": [
+    "吊带",
+    "海边",
+    "自然笑"
+   ],
+   "message_id": 2776,
+   "sent_at": "2026-12-20T20:28:16.423201+00:00",
+   "sha256": "f06eafc5e21956c3c3aa0ca65d5361dbc060be0145ff4f405adc7682655dc1b0"
+  },
+  "2786": {
+   "person": "樱田日和",
+   "styleTags": [
+    "泳装",
+    "坐姿",
+    "湿发",
+    "户外"
+   ],
+   "message_id": 2777,
+   "sent_at": "2026-12-20T20:28:25.247707+00:00",
+   "sha256": "215d8bf3ddcfd594d356ea6686d1bea3e133ac15e674bcc0a35dbbf09f2a2ce7"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-20T19:45:20.689067+00:00"
+   "at": "2026-12-20T20:27:44.645489+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -31127,11 +31281,39 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-20T19:45:24.757287+00:00"
+   "at": "2026-12-20T20:27:54.566573+00:00"
   },
   "1369": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-20T19:45:28.803554+00:00"
+   "at": "2026-12-20T20:27:58.613700+00:00"
+  },
+  "2768": {
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "at": "2026-12-20T20:27:45.229588+00:00"
+  },
+  "2769": {
+   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "at": "2026-12-20T20:27:45.265316+00:00"
+  },
+  "2771": {
+   "error": "HTTPError: HTTP Error 429: Too Many Requests",
+   "at": "2026-12-20T20:27:47.390986+00:00"
+  },
+  "2782": {
+   "error": "UnidentifiedImageError: cannot identify image file <_io.BytesIO object at 0x7fbeaac6a200>",
+   "at": "2026-12-20T20:28:20.870353+00:00"
+  },
+  "2783": {
+   "error": "UnidentifiedImageError: cannot identify image file <_io.BytesIO object at 0x7fbea9c37150>",
+   "at": "2026-12-20T20:28:21.230406+00:00"
+  },
+  "2784": {
+   "error": "UnidentifiedImageError: cannot identify image file <_io.BytesIO object at 0x7fbea9c370b0>",
+   "at": "2026-12-20T20:28:21.641511+00:00"
+  },
+  "2785": {
+   "error": "UnidentifiedImageError: cannot identify image file <_io.BytesIO object at 0x7fbea9c36f70>",
+   "at": "2026-12-20T20:28:22.048999+00:00"
   }
  }
 }
