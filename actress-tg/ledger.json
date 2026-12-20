@@ -29022,12 +29022,233 @@
    "message_id": 2582,
    "sent_at": "2026-12-20T15:23:47.277287+00:00",
    "sha256": "b80535a0d744e8f82d906f0ec0defabeca5943a4ad7de93015ff770c584c8758"
+  },
+  "2557": {
+   "person": "赵今麦",
+   "styleTags": [
+    "薄纱",
+    "肩颈线条",
+    "近景"
+   ],
+   "message_id": 2583,
+   "sent_at": "2026-12-20T15:41:34.753085+00:00",
+   "sha256": "11d7b9938af97c501f7da927d689ea3270438f6544f4c19a6ff65654cfc7aa6c"
+  },
+  "2574": {
+   "person": "Rosé",
+   "styleTags": [
+    "抹胸",
+    "碎花裙",
+    "肩颈线条",
+    "坐姿"
+   ],
+   "message_id": 2584,
+   "sent_at": "2026-12-20T15:41:42.781243+00:00",
+   "sha256": "b6df872a6df0aa4b886980d602a92d3eb83682b34dcc80b71cc33ec215980b61"
+  },
+  "2587": {
+   "person": "王楚然",
+   "styleTags": [
+    "抹胸",
+    "肩颈线条",
+    "长裙"
+   ],
+   "message_id": 2585,
+   "sent_at": "2026-12-20T15:41:57.767085+00:00",
+   "sha256": "fca11c1a0e3c1d4df51d75d6d7483f7985fb9cd862763ea59c5e0b2eaab6952d"
+  },
+  "2588": {
+   "person": "王楚然",
+   "styleTags": [
+    "吊带",
+    "露腰",
+    "短上衣"
+   ],
+   "message_id": 2586,
+   "sent_at": "2026-12-20T15:41:57.767085+00:00",
+   "sha256": "c082d3cf15514ecb7c24b46287773afbb2c2fbb313dcc68f30dc858fc6e53a04"
+  },
+  "2589": {
+   "person": "王楚然",
+   "styleTags": [
+    "吊带",
+    "肩颈线条",
+    "回眸"
+   ],
+   "message_id": 2587,
+   "sent_at": "2026-12-20T15:41:57.767085+00:00",
+   "sha256": "5f000236b1ce57909bf6b37f0a77703e902ae3d93d6c8b924c957b3512f294ad"
+  },
+  "2590": {
+   "person": "王楚然",
+   "styleTags": [
+    "单肩",
+    "长裙",
+    "肩颈线条"
+   ],
+   "message_id": 2588,
+   "sent_at": "2026-12-20T15:41:57.767085+00:00",
+   "sha256": "16af65da07b3a7a777551eb8627cebbf90aaaff37b167a22668f6728167b440d"
+  },
+  "2591": {
+   "person": "王楚然",
+   "styleTags": [
+    "短裙",
+    "腿部线条",
+    "日常"
+   ],
+   "message_id": 2589,
+   "sent_at": "2026-12-20T15:41:57.767085+00:00",
+   "sha256": "52f14d6c43e0b71ea9ab9a594cd41c5425090f9901ea87c7d4af421018b41105"
+  },
+  "2592": {
+   "person": "周也",
+   "styleTags": [
+    "挂脖",
+    "肩颈线条",
+    "近景"
+   ],
+   "message_id": 2590,
+   "sent_at": "2026-12-20T15:42:23.040474+00:00",
+   "sha256": "23c0858993b1ae8adfa716464c3029f1d9e1015ab7dc32bf843f6b167246eed7"
+  },
+  "2593": {
+   "person": "周也",
+   "styleTags": [
+    "抹胸",
+    "肩颈线条",
+    "海边"
+   ],
+   "message_id": 2591,
+   "sent_at": "2026-12-20T15:42:23.040474+00:00",
+   "sha256": "9b4049b6ff6f736e0b1e70461132ef763cb5038f4a7542367f99e24fc78f04ac"
+  },
+  "2594": {
+   "person": "周也",
+   "styleTags": [
+    "吊带",
+    "长裙",
+    "肩颈线条"
+   ],
+   "message_id": 2592,
+   "sent_at": "2026-12-20T15:42:23.040474+00:00",
+   "sha256": "851a7d0f175e5473a8a20f8c938c51d41d649dc013b044efcdc01e15c341b9be"
+  },
+  "2595": {
+   "person": "周也",
+   "styleTags": [
+    "吊带",
+    "露肩",
+    "坐姿"
+   ],
+   "message_id": 2593,
+   "sent_at": "2026-12-20T15:42:23.040474+00:00",
+   "sha256": "c3b1c1294ae88bce0168219f1cfb5ec3c4cb03cfb518c7d744f79e298bcb3a70"
+  },
+  "2596": {
+   "person": "周也",
+   "styleTags": [
+    "近景",
+    "日常",
+    "自然光"
+   ],
+   "message_id": 2594,
+   "sent_at": "2026-12-20T15:42:23.040474+00:00",
+   "sha256": "e27b21d9aeb4298ba15b44a3e2dd59b0d8d3f606e834693f0ee6870c74bb67ea"
+  },
+  "2598": {
+   "person": "陈昊宇",
+   "styleTags": [
+    "吊带",
+    "肩颈线条",
+    "舞台"
+   ],
+   "message_id": 2595,
+   "sent_at": "2026-12-20T15:45:50.597921+00:00",
+   "sha256": "b6ba80128e018c6729b7abc91e64fb0fcf2365bd81461f423d4d0246dcf6dc48"
+  },
+  "2600": {
+   "person": "陈昊宇",
+   "styleTags": [
+    "侧脸",
+    "近景",
+    "自然光"
+   ],
+   "message_id": 2596,
+   "sent_at": "2026-12-20T15:45:50.597921+00:00",
+   "sha256": "a1d1097cf2d0a6f8a27b64dc02ac84c1a8f57830001746b82e9e164fefb4a3fb"
+  },
+  "2601": {
+   "person": "陈昊宇",
+   "styleTags": [
+    "日常",
+    "近景",
+    "室内"
+   ],
+   "message_id": 2597,
+   "sent_at": "2026-12-20T15:45:50.597921+00:00",
+   "sha256": "f84dc35ef88d7f769b9bda8b540f212eff62a07a7d65061ad7b8287806926d3f"
+  },
+  "2602": {
+   "person": "宋雨琦",
+   "styleTags": [
+    "吊带",
+    "短裙",
+    "肩颈线条"
+   ],
+   "message_id": 2598,
+   "sent_at": "2026-12-20T15:46:05.437719+00:00",
+   "sha256": "acd38f408c5a533658979d3730f1552e08f74448bc6f897836ec951925834d6d"
+  },
+  "2603": {
+   "person": "宋雨琦",
+   "styleTags": [
+    "露腰",
+    "短上衣",
+    "舞台"
+   ],
+   "message_id": 2599,
+   "sent_at": "2026-12-20T15:46:05.437719+00:00",
+   "sha256": "0b765d5de0c8d0b8d186cdd4065eb4414f97226a12521152aaeec909e8bcba53"
+  },
+  "2604": {
+   "person": "宋雨琦",
+   "styleTags": [
+    "露腰",
+    "牛仔裤",
+    "短上衣"
+   ],
+   "message_id": 2600,
+   "sent_at": "2026-12-20T15:46:05.437719+00:00",
+   "sha256": "c8af6fa0cfa277bc212171bd6ea6d404c1162427f704f1d3907654bf999a33c3"
+  },
+  "2605": {
+   "person": "宋雨琦",
+   "styleTags": [
+    "短上衣",
+    "露腰",
+    "近景"
+   ],
+   "message_id": 2601,
+   "sent_at": "2026-12-20T15:46:05.437719+00:00",
+   "sha256": "2a305e07aeef645f93c82daf83ba0f44232d002e98ce0dde615464141ce9aec7"
+  },
+  "2606": {
+   "person": "宋雨琦",
+   "styleTags": [
+    "抹胸",
+    "肩颈线条",
+    "近景"
+   ],
+   "message_id": 2602,
+   "sent_at": "2026-12-20T15:46:05.437719+00:00",
+   "sha256": "0495f2704cfd7f97265d1b510d44485bace912775133b772cffd674347418183"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-20T15:16:47.631305+00:00"
+   "at": "2026-12-20T15:41:18.225985+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -29035,19 +29256,19 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-20T15:16:51.721195+00:00"
+   "at": "2026-12-20T15:41:22.340363+00:00"
   },
   "1369": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-20T15:16:55.760463+00:00"
+   "at": "2026-12-20T15:41:26.404996+00:00"
   },
-  "2557": {
-   "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
-   "at": "2026-12-20T15:18:01.133240+00:00"
+  "2597": {
+   "error": "TimeoutError: The read operation timed out",
+   "at": "2026-12-20T15:44:51.635208+00:00"
   },
-  "2574": {
-   "error": "URLError: <urlopen error timed out>",
-   "at": "2026-12-20T15:19:51.279049+00:00"
+  "2599": {
+   "error": "RemoteDisconnected: Remote end closed connection without response",
+   "at": "2026-12-20T15:45:45.610446+00:00"
   }
  }
 }
