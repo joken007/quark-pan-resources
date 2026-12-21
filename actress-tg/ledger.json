@@ -44918,12 +44918,177 @@
    "message_id": 4000,
    "sent_at": "2026-12-21T15:46:43.689790+00:00",
    "sha256": "6ff5a50ade9d921919853c565718f23d07b364c2cf12615355809ae955f914d0"
+  },
+  "4017": {
+   "person": "田曦薇",
+   "styleTags": [
+    "高开衩",
+    "长裙",
+    "腿部线条"
+   ],
+   "message_id": 4001,
+   "sent_at": "2026-12-21T16:06:48.285394+00:00",
+   "sha256": "04859f555041c8b3905ee1f6629fed5fd977b15205ab0176fc2f1f9de2bdf1f8"
+  },
+  "4018": {
+   "person": "田曦薇",
+   "styleTags": [
+    "一字肩",
+    "坐姿",
+    "肩颈线条"
+   ],
+   "message_id": 4002,
+   "sent_at": "2026-12-21T16:06:48.285394+00:00",
+   "sha256": "9a58fe960ff370d108822d33172d836a2bbbe32d22d449c0648553edb5e08a96"
+  },
+  "4019": {
+   "person": "田曦薇",
+   "styleTags": [
+    "挂脖",
+    "肩颈线条",
+    "自然笑"
+   ],
+   "message_id": 4003,
+   "sent_at": "2026-12-21T16:06:48.285394+00:00",
+   "sha256": "c9775a03c366f26347b65c3b1470290eb3dd2538e43c29f3357851503e0925d2"
+  },
+  "4010": {
+   "person": "章若楠",
+   "styleTags": [
+    "吊带",
+    "肩颈线条",
+    "户外"
+   ],
+   "message_id": 4004,
+   "sent_at": "2026-12-21T16:07:08.231673+00:00",
+   "sha256": "00c0aaf184f9306e32fe7540c3f41660b507fb082661903cba7c28be40cf25ac"
+  },
+  "4011": {
+   "person": "章若楠",
+   "styleTags": [
+    "抹胸",
+    "肩颈线条",
+    "街道"
+   ],
+   "message_id": 4005,
+   "sent_at": "2026-12-21T16:07:08.231673+00:00",
+   "sha256": "e821bace191ffaa9f9c6896505ede903424c3041e306f673026e6e2d86b60333"
+  },
+  "4012": {
+   "person": "章若楠",
+   "styleTags": [
+    "抹胸",
+    "肩颈线条",
+    "户外"
+   ],
+   "message_id": 4006,
+   "sent_at": "2026-12-21T16:07:08.231673+00:00",
+   "sha256": "ff23fe2a723d5eace3171e9d8cea67b79896a9aff91f3ee6c1c96e62457bd7fa"
+  },
+  "4013": {
+   "person": "章若楠",
+   "styleTags": [
+    "侧脸",
+    "长发",
+    "留白"
+   ],
+   "message_id": 4007,
+   "sent_at": "2026-12-21T16:07:08.231673+00:00",
+   "sha256": "74368c00feed9cc1793b5347047d300596f16d6d51422d75e8fb68aa2ac19105"
+  },
+  "4020": {
+   "person": "赵今麦",
+   "styleTags": [
+    "露腰",
+    "针织",
+    "自然笑"
+   ],
+   "message_id": 4008,
+   "sent_at": "2026-12-21T16:07:20.538565+00:00",
+   "sha256": "1f5849be5a17b92a7c5c887f0494c47ac805b43183bc21e73b07b1070649af8c"
+  },
+  "4021": {
+   "person": "赵今麦",
+   "styleTags": [
+    "露肩",
+    "肩颈线条",
+    "回眸"
+   ],
+   "message_id": 4009,
+   "sent_at": "2026-12-21T16:07:20.538565+00:00",
+   "sha256": "eba6c67516b230d1e449780bae54217a10648c5616b82a5e571cdcf0f9bfe594"
+  },
+  "4022": {
+   "person": "赵今麦",
+   "styleTags": [
+    "吊带",
+    "长裙",
+    "海边"
+   ],
+   "message_id": 4010,
+   "sent_at": "2026-12-21T16:07:20.538565+00:00",
+   "sha256": "dddc3d0aded7f52fa12f3215640ff42ee383c71a28fa68a51f990f64ab1ee575"
+  },
+  "4023": {
+   "person": "赵今麦",
+   "styleTags": [
+    "近景",
+    "清透淡妆",
+    "日常"
+   ],
+   "message_id": 4011,
+   "sent_at": "2026-12-21T16:07:20.538565+00:00",
+   "sha256": "4b7db1504ec16488f83d63966ff72106ae35fc0f94d17224aa42bcda5a3868e8"
+  },
+  "4024": {
+   "person": "谭松韵",
+   "styleTags": [
+    "抹胸",
+    "缎面",
+    "肩颈线条"
+   ],
+   "message_id": 4012,
+   "sent_at": "2026-12-21T16:08:34.538069+00:00",
+   "sha256": "52f606dd6319233ba6143ac013ffa7fb5a2ce6960ebf21093ad1c34a4d83400a"
+  },
+  "4026": {
+   "person": "谭松韵",
+   "styleTags": [
+    "吊带",
+    "长裙",
+    "海边"
+   ],
+   "message_id": 4013,
+   "sent_at": "2026-12-21T16:08:34.538069+00:00",
+   "sha256": "4219d55081681e2ebbcf1db1270b0f0d081730b2064ddc15019355b2cc98ff5a"
+  },
+  "4027": {
+   "person": "谭松韵",
+   "styleTags": [
+    "吊带",
+    "肩颈线条",
+    "近景"
+   ],
+   "message_id": 4014,
+   "sent_at": "2026-12-21T16:08:34.538069+00:00",
+   "sha256": "86e448870c9baa2e5d0edd0cabe4c7544df5a543d4b8a972cb9924ee2182eea1"
+  },
+  "4028": {
+   "person": "谭松韵",
+   "styleTags": [
+    "抹胸",
+    "长裙",
+    "肩颈线条"
+   ],
+   "message_id": 4015,
+   "sent_at": "2026-12-21T16:08:34.538069+00:00",
+   "sha256": "643f842210c9575ea3891dde20a86d46daf3ec8ad8efb7e336a80c561d7913a8"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-21T15:45:50.711080+00:00"
+   "at": "2026-12-21T16:04:31.034825+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -44931,15 +45096,31 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-21T15:45:54.911913+00:00"
+   "at": "2026-12-21T16:04:35.247375+00:00"
   },
   "1369": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-21T15:45:58.995338+00:00"
+   "at": "2026-12-21T16:06:52.361235+00:00"
   },
   "2769": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-21T15:45:50.758165+00:00"
+   "at": "2026-12-21T16:04:31.131899+00:00"
+  },
+  "4015": {
+   "error": "TimeoutError: The read operation timed out",
+   "at": "2026-12-21T16:05:40.711368+00:00"
+  },
+  "4016": {
+   "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
+   "at": "2026-12-21T16:06:40.930402+00:00"
+  },
+  "4014": {
+   "error": "HTTPError: HTTP Error 404: Not Found",
+   "at": "2026-12-21T16:07:05.246214+00:00"
+  },
+  "4025": {
+   "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
+   "at": "2026-12-21T16:08:27.073276+00:00"
   }
  }
 }
