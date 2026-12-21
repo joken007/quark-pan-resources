@@ -46128,12 +46128,111 @@
    "message_id": 4110,
    "sent_at": "2026-12-21T17:32:22.197093+00:00",
    "sha256": "16010c247c467fc184fc354b5340b34cb17d2abceeffe28ff0a9247b06d276b0"
+  },
+  "4121": {
+   "person": "裴珠泫",
+   "styleTags": [
+    "蕾丝",
+    "束身",
+    "露腰"
+   ],
+   "message_id": 4111,
+   "sent_at": "2026-12-21T17:48:34.695392+00:00",
+   "sha256": "33d58f11c41910ee4fb05ea87f48564b6dd37b2c012a15cacac25c2fe11021b9"
+  },
+  "4122": {
+   "person": "裴珠泫",
+   "styleTags": [
+    "镂空",
+    "露腰",
+    "修身连衣裙"
+   ],
+   "message_id": 4112,
+   "sent_at": "2026-12-21T17:48:34.695392+00:00",
+   "sha256": "9a0abb0dbd27d48ba92df8c98789e3c09f9f0649bc158b91f3b4fa5852e27ba8"
+  },
+  "4123": {
+   "person": "李惠利",
+   "styleTags": [
+    "牛仔裤",
+    "短发",
+    "日常"
+   ],
+   "message_id": 4113,
+   "sent_at": "2026-12-21T17:48:42.142003+00:00",
+   "sha256": "c90021d91d27da6f25a06d84262ccc9eb16c0db01b27bda33f2183960eb34db3"
+  },
+  "4124": {
+   "person": "李惠利",
+   "styleTags": [
+    "近景",
+    "躺姿",
+    "自然光"
+   ],
+   "message_id": 4114,
+   "sent_at": "2026-12-21T17:48:42.142003+00:00",
+   "sha256": "01e15ef51d73b31c73cce42183134d2f109193a3ab081f6dc149998f6c7891e9"
+  },
+  "4125": {
+   "person": "Lisa",
+   "styleTags": [
+    "吊带",
+    "迷你裙",
+    "海边"
+   ],
+   "message_id": 4115,
+   "sent_at": "2026-12-21T17:48:51.385219+00:00",
+   "sha256": "65641c69efc7dbadc8a538e63192119e7f44faee3f8acf3eac433dc6c3057b9b"
+  },
+  "4126": {
+   "person": "Lisa",
+   "styleTags": [
+    "湿发",
+    "露肩",
+    "泳装"
+   ],
+   "message_id": 4116,
+   "sent_at": "2026-12-21T17:48:51.385219+00:00",
+   "sha256": "c6248379b3630ea85a1382d94d3daa065244c0ddb80f807e31c7cfabbb588714"
+  },
+  "4127": {
+   "person": "Lisa",
+   "styleTags": [
+    "短款上衣",
+    "牛仔裤",
+    "露腰"
+   ],
+   "message_id": 4117,
+   "sent_at": "2026-12-21T17:48:51.385219+00:00",
+   "sha256": "bebc865da3607406532f0de23785f32adc2ec89ce485246794fd68cd29360c9e"
+  },
+  "4128": {
+   "person": "金智秀",
+   "styleTags": [
+    "薄纱",
+    "躺姿",
+    "肩颈线条"
+   ],
+   "message_id": 4118,
+   "sent_at": "2026-12-21T17:48:58.667152+00:00",
+   "sha256": "823ac91344601332b88f58b234c6113fde44547f58c846d1f1b9af872611df37"
+  },
+  "4129": {
+   "person": "金智秀",
+   "styleTags": [
+    "一字肩",
+    "缎面",
+    "肩颈线条"
+   ],
+   "message_id": 4119,
+   "sent_at": "2026-12-21T17:48:58.667152+00:00",
+   "sha256": "6839590811288ac69e52332042e2d8ba31d88eb54a41b51278092bb212d77c08"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-21T17:34:18.960129+00:00"
+   "at": "2026-12-21T17:48:13.069107+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -46141,19 +46240,19 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-21T17:34:23.307034+00:00"
+   "at": "2026-12-21T17:48:17.240877+00:00"
   },
   "1369": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-21T17:34:27.396045+00:00"
+   "at": "2026-12-21T17:48:21.292521+00:00"
   },
   "2769": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-21T17:34:19.100459+00:00"
+   "at": "2026-12-21T17:48:13.137007+00:00"
   },
   "4014": {
    "error": "HTTPError: HTTP Error 404: Not Found",
-   "at": "2026-12-21T17:34:31.593394+00:00"
+   "at": "2026-12-21T17:48:25.397474+00:00"
   }
  }
 }
