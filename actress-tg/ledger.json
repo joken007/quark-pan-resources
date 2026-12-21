@@ -39355,12 +39355,88 @@
    "message_id": 3502,
    "sent_at": "2026-12-21T08:30:45.661569+00:00",
    "sha256": "6922e678d00c89dce1ab258ee3ce2baf14cde441370f2cb19caecf9a33dbd001"
+  },
+  "3506": {
+   "person": "林允儿",
+   "styleTags": [
+    "蕾丝",
+    "近景",
+    "肩颈线条"
+   ],
+   "message_id": 3503,
+   "sent_at": "2026-12-21T09:00:44.820355+00:00",
+   "sha256": "86801f2f1db86e9fd9d1d94db60794029bdbdcf28161291b656772865c3a6f1e"
+  },
+  "3507": {
+   "person": "林允儿",
+   "styleTags": [
+    "露肩",
+    "吊带",
+    "肩颈线条"
+   ],
+   "message_id": 3504,
+   "sent_at": "2026-12-21T09:00:44.820355+00:00",
+   "sha256": "9e574345d63baf2f1610a4bbb4075b4e65112341130a2534d5f6bdda3b65c3bb"
+  },
+  "3508": {
+   "person": "林允儿",
+   "styleTags": [
+    "抹胸",
+    "肩颈线条",
+    "近景"
+   ],
+   "message_id": 3505,
+   "sent_at": "2026-12-21T09:00:44.820355+00:00",
+   "sha256": "6257a93349995138b3becdd9e9204d41ab68e02d04e098dc5a3edce46b697af1"
+  },
+  "3509": {
+   "person": "林允儿",
+   "styleTags": [
+    "缎面",
+    "露肩",
+    "坐姿"
+   ],
+   "message_id": 3506,
+   "sent_at": "2026-12-21T09:00:44.820355+00:00",
+   "sha256": "96ee3edad0ce6670cfc17cbc88a88acde49c08fc91e091294f8eab6425a56d62"
+  },
+  "3510": {
+   "person": "林允儿",
+   "styleTags": [
+    "白衬衣",
+    "牛仔裤",
+    "全身"
+   ],
+   "message_id": 3507,
+   "sent_at": "2026-12-21T09:00:44.820355+00:00",
+   "sha256": "5b8d110467585d6e26b5c6e7d9c9e96205c9db4bb8ec5fc5558e68a9f371c6c3"
+  },
+  "3511": {
+   "person": "郑秀晶",
+   "styleTags": [
+    "日常",
+    "近景"
+   ],
+   "message_id": 3508,
+   "sent_at": "2026-12-21T09:00:50.406095+00:00",
+   "sha256": "17e72e68886c88c95841f2f6566dfc2c4226359965ad4c418b9034440b50380e"
+  },
+  "3512": {
+   "person": "李圣经",
+   "styleTags": [
+    "蕾丝",
+    "短裙",
+    "回眸"
+   ],
+   "message_id": 3509,
+   "sent_at": "2026-12-21T09:00:57.301719+00:00",
+   "sha256": "d1049b617f512f9598909834af40db14a6a3c41c080f94a775b4ba38a1a1c39a"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-21T08:28:47.977871+00:00"
+   "at": "2026-12-21T09:00:28.854112+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -39368,15 +39444,15 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-21T08:28:52.068935+00:00"
+   "at": "2026-12-21T09:00:33.028585+00:00"
   },
   "1369": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-21T08:28:56.115509+00:00"
+   "at": "2026-12-21T09:00:37.095039+00:00"
   },
   "2769": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-21T08:28:48.015897+00:00"
+   "at": "2026-12-21T09:00:28.930603+00:00"
   }
  }
 }
