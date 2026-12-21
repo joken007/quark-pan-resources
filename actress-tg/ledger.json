@@ -47684,12 +47684,269 @@
    "message_id": 4251,
    "sent_at": "2026-12-21T19:59:08.900447+00:00",
    "sha256": "2fdc2e64cb65529abcb65199061db4bcd45d090ff17940b64c74494a9d22ef27"
+  },
+  "4264": {
+   "person": "IU",
+   "styleTags": [
+    "露肩",
+    "缎面",
+    "肩颈线条",
+    "长裙"
+   ],
+   "message_id": 4252,
+   "sent_at": "2026-12-21T19:59:34.830655+00:00",
+   "sha256": "c0cbc0e3f4c30042a475ca99c41e02713b200a1037bf2928ddba0e178e342427"
+  },
+  "4265": {
+   "person": "IU",
+   "styleTags": [
+    "单肩",
+    "露腰",
+    "肩颈线条",
+    "长裙"
+   ],
+   "message_id": 4253,
+   "sent_at": "2026-12-21T19:59:34.830655+00:00",
+   "sha256": "e34f715c0a6d27fb01ebb25c0acb477f1ea9b28cfb469d6348935dd25b9fe47d"
+  },
+  "4266": {
+   "person": "IU",
+   "styleTags": [
+    "吊带",
+    "薄纱",
+    "坐姿",
+    "长裙"
+   ],
+   "message_id": 4254,
+   "sent_at": "2026-12-21T19:59:34.830655+00:00",
+   "sha256": "c84b1c807fdf13e03f5b5d42af7bfff3741e03fc21bfd0dbaf8cad7dbc16e557"
+  },
+  "4267": {
+   "person": "IU",
+   "styleTags": [
+    "蕾丝",
+    "坐姿",
+    "肩颈线条",
+    "腿部线条"
+   ],
+   "message_id": 4255,
+   "sent_at": "2026-12-21T19:59:34.830655+00:00",
+   "sha256": "376d124b540d6121c2eae2f2bbe2a01e71c1b8c3c83a014db43b1ceb99f27b5a"
+  },
+  "4268": {
+   "person": "IU",
+   "styleTags": [
+    "短裤",
+    "腿部线条",
+    "全身",
+    "杂志大片"
+   ],
+   "message_id": 4256,
+   "sent_at": "2026-12-21T19:59:34.830655+00:00",
+   "sha256": "5ac3e7ab2faa9d97ac5eb1514acc58691d0555ec5e4c510cca95118b14834242"
+  },
+  "4258": {
+   "person": "王玉雯",
+   "styleTags": [
+    "日常",
+    "坐姿",
+    "户外"
+   ],
+   "message_id": 4257,
+   "sent_at": "2026-12-21T19:59:57.418632+00:00",
+   "sha256": "d2839d7fce8eaa90b65924b7ccd03764fbf07d02b7f2bb13ddc5a048bb2661f2"
+  },
+  "4259": {
+   "person": "王玉雯",
+   "styleTags": [
+    "短裙",
+    "过膝靴",
+    "街道"
+   ],
+   "message_id": 4258,
+   "sent_at": "2026-12-21T19:59:57.418632+00:00",
+   "sha256": "4b788d4fde0c3c60b8254162bc41156374e8af6b0cff0b17ac97ef9b74aeaec9"
+  },
+  "4269": {
+   "person": "林允儿",
+   "styleTags": [
+    "吊带",
+    "针织",
+    "肩颈线条",
+    "自然光"
+   ],
+   "message_id": 4259,
+   "sent_at": "2026-12-21T20:00:10.484364+00:00",
+   "sha256": "423358efce36ca59d913c50097fb7e4bd30f73353c1d0d28f40cf1f3483512f6"
+  },
+  "4270": {
+   "person": "林允儿",
+   "styleTags": [
+    "蕾丝",
+    "近景",
+    "肩颈线条"
+   ],
+   "message_id": 4260,
+   "sent_at": "2026-12-21T20:00:10.484364+00:00",
+   "sha256": "90d9d820f9d5f27213c2fff4d66a47167b2343b9e5ce3f17a608a77bf5fd4be4"
+  },
+  "4271": {
+   "person": "林允儿",
+   "styleTags": [
+    "吊带",
+    "薄纱",
+    "坐姿",
+    "肩颈线条"
+   ],
+   "message_id": 4261,
+   "sent_at": "2026-12-21T20:00:10.484364+00:00",
+   "sha256": "a072089eab77e5de5582bd56fc713c9c3d47f1c7d67ace8a2a72c8b0ad491859"
+  },
+  "4272": {
+   "person": "林允儿",
+   "styleTags": [
+    "短发",
+    "坐姿",
+    "日常"
+   ],
+   "message_id": 4262,
+   "sent_at": "2026-12-21T20:00:10.484364+00:00",
+   "sha256": "01a2a9e80718d89cfa18933c09f451d5981b37ed646e77a692c84e7f67bffbaf"
+  },
+  "4273": {
+   "person": "林允儿",
+   "styleTags": [
+    "白衬衣",
+    "露腰",
+    "躺姿",
+    "自然笑"
+   ],
+   "message_id": 4263,
+   "sent_at": "2026-12-21T20:00:10.484364+00:00",
+   "sha256": "4d25b5c2c905917fff782ff9213547995a9ac1138483f3d7ac1dc0bc5e2b3df5"
+  },
+  "4274": {
+   "person": "郑秀晶",
+   "styleTags": [
+    "迷你裙",
+    "过膝靴",
+    "腿部线条",
+    "杂志大片"
+   ],
+   "message_id": 4264,
+   "sent_at": "2026-12-21T20:00:21.445580+00:00",
+   "sha256": "5d1f8ebcc9f8b8dffdc990d756c51e361678d7607930793f173a69178c51a2f1"
+  },
+  "4275": {
+   "person": "郑秀晶",
+   "styleTags": [
+    "露背",
+    "缎面",
+    "背影",
+    "肩颈线条"
+   ],
+   "message_id": 4265,
+   "sent_at": "2026-12-21T20:00:21.445580+00:00",
+   "sha256": "3ccedfa56958f8c2057631cc87e0ea76f594cfe105248a1fdf916fd20cf26a43"
+  },
+  "4276": {
+   "person": "郑秀晶",
+   "styleTags": [
+    "抹胸",
+    "肩颈线条",
+    "侧脸"
+   ],
+   "message_id": 4266,
+   "sent_at": "2026-12-21T20:00:21.445580+00:00",
+   "sha256": "c353dbf78b9835c6e3db4b0261cf31baa068e716bdf84def4b80fda0d02f2394"
+  },
+  "4277": {
+   "person": "郑秀晶",
+   "styleTags": [
+    "贴身",
+    "收腰",
+    "长发",
+    "杂志大片"
+   ],
+   "message_id": 4267,
+   "sent_at": "2026-12-21T20:00:21.445580+00:00",
+   "sha256": "0395e9050bb27167a8c0fe04e093032d56c25e2a864b440daa7dca48522533bc"
+  },
+  "4278": {
+   "person": "郑秀晶",
+   "styleTags": [
+    "抹胸",
+    "露腰",
+    "肩颈线条"
+   ],
+   "message_id": 4268,
+   "sent_at": "2026-12-21T20:00:21.445580+00:00",
+   "sha256": "894173cfc0cfea24c42fedbfcba55d1d20c4fd0251c2bda1ddc8c5b4c8acb2c4"
+  },
+  "4279": {
+   "person": "朴秀荣",
+   "styleTags": [
+    "露肩",
+    "碎花裙",
+    "回眸",
+    "肩颈线条"
+   ],
+   "message_id": 4269,
+   "sent_at": "2026-12-21T20:00:31.216397+00:00",
+   "sha256": "2602b817feebbdec03f5aee403a0142be55f8d2301ea420f1d817d35ff872780"
+  },
+  "4280": {
+   "person": "朴秀荣",
+   "styleTags": [
+    "吊带",
+    "薄纱",
+    "侧脸",
+    "肩颈线条"
+   ],
+   "message_id": 4270,
+   "sent_at": "2026-12-21T20:00:31.216397+00:00",
+   "sha256": "fd0fa9d8fec456a8ba3826f47aa5b43ef96b04070340f860d07529d5357cf19e"
+  },
+  "4281": {
+   "person": "朴秀荣",
+   "styleTags": [
+    "露肩",
+    "短裙",
+    "肩颈线条"
+   ],
+   "message_id": 4271,
+   "sent_at": "2026-12-21T20:00:31.216397+00:00",
+   "sha256": "be30488243b8b9d4efd51ff4beac2b9192f2a1e73296e5c2bfc3a92bc37bf4af"
+  },
+  "4282": {
+   "person": "朴秀荣",
+   "styleTags": [
+    "吊带",
+    "短发",
+    "近景",
+    "肩颈线条"
+   ],
+   "message_id": 4272,
+   "sent_at": "2026-12-21T20:00:31.216397+00:00",
+   "sha256": "ae418678e244acdbfe409d8e24251bc60a15a0a60f3d533f9637cae1a2ad86ec"
+  },
+  "4283": {
+   "person": "朴秀荣",
+   "styleTags": [
+    "吊带",
+    "缎面",
+    "躺姿",
+    "肩颈线条"
+   ],
+   "message_id": 4273,
+   "sent_at": "2026-12-21T20:00:31.216397+00:00",
+   "sha256": "e71166c50a705c69d79f3474cc73cb48ebcf079ad56aa31afc677eece03da1ae"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-21T19:38:40.598889+00:00"
+   "at": "2026-12-21T19:59:30.038814+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -47697,27 +47954,19 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-21T19:38:44.695148+00:00"
+   "at": "2026-12-21T19:59:39.091250+00:00"
   },
   "1369": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-21T19:38:48.759410+00:00"
+   "at": "2026-12-21T19:59:43.417943+00:00"
   },
   "2769": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-21T19:38:40.628485+00:00"
+   "at": "2026-12-21T19:59:30.287946+00:00"
   },
   "4014": {
    "error": "HTTPError: HTTP Error 404: Not Found",
-   "at": "2026-12-21T19:38:52.820242+00:00"
-  },
-  "4258": {
-   "error": "URLError: <urlopen error timed out>",
-   "at": "2026-12-21T19:50:55.001914+00:00"
-  },
-  "4259": {
-   "error": "URLError: <urlopen error timed out>",
-   "at": "2026-12-21T19:58:55.594249+00:00"
+   "at": "2026-12-21T19:59:47.535414+00:00"
   }
  }
 }
