@@ -41187,12 +41187,211 @@
    "message_id": 3662,
    "sent_at": "2026-12-21T11:40:30.762901+00:00",
    "sha256": "677a1f074b6c02ba3d5499af298f9f7bd12bd2d97c961fbb951eb4ad3e607f0e"
+  },
+  "3676": {
+   "person": "金智秀",
+   "styleTags": [
+    "网纱",
+    "露肩",
+    "肩颈线条"
+   ],
+   "message_id": 3663,
+   "sent_at": "2026-12-21T11:49:41.794581+00:00",
+   "sha256": "452f70eef810f09372092e1d04a7fd1a49d179cc776cce85ff3211101825d9af"
+  },
+  "3678": {
+   "person": "金智秀",
+   "styleTags": [
+    "近景",
+    "长发"
+   ],
+   "message_id": 3664,
+   "sent_at": "2026-12-21T11:49:41.794581+00:00",
+   "sha256": "c4e5fbb6b1916be50bfa722a73b1c26344a59805092eedb3c5c0c4b0c2005877"
+  },
+  "3679": {
+   "person": "金智秀",
+   "styleTags": [
+    "挂脖",
+    "露腰",
+    "肩颈线条"
+   ],
+   "message_id": 3665,
+   "sent_at": "2026-12-21T11:49:41.794581+00:00",
+   "sha256": "352adf04952cc9e2d470635fb09955037d46f446c9e9627df4aad3a9cb1b0fc7"
+  },
+  "3680": {
+   "person": "金智秀",
+   "styleTags": [
+    "蕾丝",
+    "躺姿",
+    "露肩"
+   ],
+   "message_id": 3666,
+   "sent_at": "2026-12-21T11:49:41.794581+00:00",
+   "sha256": "870bb5efae0dfc80481c4a7185d2d2851dde47465bb313a541bbf73ac21f36ab"
+  },
+  "3681": {
+   "person": "Jennie",
+   "styleTags": [
+    "吊带",
+    "蕾丝",
+    "肩颈线条",
+    "近景"
+   ],
+   "message_id": 3667,
+   "sent_at": "2026-12-21T11:49:55.088778+00:00",
+   "sha256": "ee90c0abbb5225a5fa6799a7cdc7be39b467f9039885b87224591d9de99d2db3"
+  },
+  "3682": {
+   "person": "Jennie",
+   "styleTags": [
+    "CK内衣",
+    "内衣广告",
+    "躺姿",
+    "露腰"
+   ],
+   "message_id": 3668,
+   "sent_at": "2026-12-21T11:49:55.088778+00:00",
+   "sha256": "5d5ffe905879c84fc65cc00522ebe5e5fe4ccbfeacab1b3af601305b2d69a8fc"
+  },
+  "3683": {
+   "person": "Jennie",
+   "styleTags": [
+    "CK内衣",
+    "内衣广告",
+    "全身"
+   ],
+   "message_id": 3669,
+   "sent_at": "2026-12-21T11:49:55.088778+00:00",
+   "sha256": "5dfe6c9b01da6596cc68d60f8273791427bcec5640a7356955d243a724dfc30b"
+  },
+  "3684": {
+   "person": "Jennie",
+   "styleTags": [
+    "吊带",
+    "修身连衣裙"
+   ],
+   "message_id": 3670,
+   "sent_at": "2026-12-21T11:49:55.088778+00:00",
+   "sha256": "2d49856d312688c63cb2986d9644d29aba42f5beaac3ce1c5d4215c404710e86"
+  },
+  "3685": {
+   "person": "Jennie",
+   "styleTags": [
+    "缎面",
+    "吊带",
+    "躺姿"
+   ],
+   "message_id": 3671,
+   "sent_at": "2026-12-21T11:49:55.088778+00:00",
+   "sha256": "752206c9d6e28ce00dabf2bdedc8298c80ab9a102838d962dcbb6a63d5f92970"
+  },
+  "3686": {
+   "person": "Jennie",
+   "styleTags": [
+    "露肩",
+    "一字肩",
+    "舞台",
+    "肩颈线条"
+   ],
+   "message_id": 3672,
+   "sent_at": "2026-12-21T11:49:55.088778+00:00",
+   "sha256": "9be15a38b1d193af0fc02fbb2846fa90e6ea9736b5911de0448a1da25942129a"
+  },
+  "3687": {
+   "person": "张元英",
+   "styleTags": [
+    "吊带",
+    "缎面",
+    "肩颈线条"
+   ],
+   "message_id": 3673,
+   "sent_at": "2026-12-21T11:50:06.244926+00:00",
+   "sha256": "f35d9a304f9b566cdf162f579998524b2b5968cb991841b6db82dae03deb2941"
+  },
+  "3688": {
+   "person": "张元英",
+   "styleTags": [
+    "一字肩",
+    "露肩",
+    "修身连衣裙"
+   ],
+   "message_id": 3674,
+   "sent_at": "2026-12-21T11:50:06.244926+00:00",
+   "sha256": "b1d317380151a11668125a5b7fdff6650277030aaadcb0463df6904e9b1d5e4e"
+  },
+  "3689": {
+   "person": "张元英",
+   "styleTags": [
+    "皮革",
+    "露腰",
+    "短款上衣"
+   ],
+   "message_id": 3675,
+   "sent_at": "2026-12-21T11:50:06.244926+00:00",
+   "sha256": "48858a0b7ccedb56f6921a7cadc6955c787e6de7a7d597a86b9be3b6aeef6133"
+  },
+  "3690": {
+   "person": "张元英",
+   "styleTags": [
+    "单肩",
+    "近景",
+    "肩颈线条"
+   ],
+   "message_id": 3676,
+   "sent_at": "2026-12-21T11:50:06.244926+00:00",
+   "sha256": "ffbbf5889284caf480ce2430e8521c68af78c6c52676745b7866fe507481be83"
+  },
+  "3691": {
+   "person": "张元英",
+   "styleTags": [
+    "肩颈线条",
+    "近景"
+   ],
+   "message_id": 3677,
+   "sent_at": "2026-12-21T11:50:06.244926+00:00",
+   "sha256": "76fdc68f8b0738da8c1503222e1b2259ba69f3607804e8328614c4b61fa6c4a5"
+  },
+  "3692": {
+   "person": "申有娜",
+   "styleTags": [
+    "抹胸",
+    "蕾丝",
+    "束身",
+    "舞台"
+   ],
+   "message_id": 3678,
+   "sent_at": "2026-12-21T11:50:15.413531+00:00",
+   "sha256": "7a7931820bfc52de1baf64faec8c046fea1890a8777cf33a361f7a3ac98c9eba"
+  },
+  "3693": {
+   "person": "申有娜",
+   "styleTags": [
+    "露腰",
+    "舞台",
+    "腿部线条"
+   ],
+   "message_id": 3679,
+   "sent_at": "2026-12-21T11:50:15.413531+00:00",
+   "sha256": "5d3793f796d1d63790aacb79522f1c26982b1a483e8ffae9412bf9edc9b58ab5"
+  },
+  "3694": {
+   "person": "申有娜",
+   "styleTags": [
+    "露肩",
+    "肩颈线条",
+    "近景"
+   ],
+   "message_id": 3680,
+   "sent_at": "2026-12-21T11:50:15.413531+00:00",
+   "sha256": "6be66c8cd9b49122014a71fc8eee37d9d9d597dbf7af3edcbb86fbd14382eccb"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-21T11:34:25.622013+00:00"
+   "at": "2026-12-21T11:46:39.206891+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -41200,19 +41399,23 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-21T11:34:29.737793+00:00"
+   "at": "2026-12-21T11:46:43.461576+00:00"
   },
   "1369": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-21T11:34:33.793864+00:00"
+   "at": "2026-12-21T11:46:47.547133+00:00"
   },
   "2769": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-21T11:34:25.658380+00:00"
+   "at": "2026-12-21T11:46:39.308121+00:00"
   },
   "3672": {
    "error": "TimeoutError: timed out",
-   "at": "2026-12-21T11:40:00.486377+00:00"
+   "at": "2026-12-21T11:49:29.278626+00:00"
+  },
+  "3677": {
+   "error": "IncompleteRead: IncompleteRead(1048576 bytes read, 930114 more expected)",
+   "at": "2026-12-21T11:49:36.515429+00:00"
   }
  }
 }
