@@ -35989,12 +35989,221 @@
    "message_id": 3203,
    "sent_at": "2026-12-21T04:47:46.511826+00:00",
    "sha256": "cc7fd270dfc12408acdc628e2637fd7c1cdb32004743af962c382d3d58ba42cd"
+  },
+  "3207": {
+   "person": "章若楠",
+   "styleTags": [
+    "抹胸",
+    "长发",
+    "肩颈线条"
+   ],
+   "message_id": 3204,
+   "sent_at": "2026-12-21T05:07:31.583559+00:00",
+   "sha256": "78472cbd41787d581de3d9f7b63ca5bf0b2cad41f8e63c9658d8caef52f6d1e1"
+  },
+  "3209": {
+   "person": "章若楠",
+   "styleTags": [
+    "白衬衣",
+    "近景",
+    "长发"
+   ],
+   "message_id": 3205,
+   "sent_at": "2026-12-21T05:07:31.583559+00:00",
+   "sha256": "9ccb6d2b461b2f872d8204dfb7f5f3120105cc8dede9813cb00e16be329f485e"
+  },
+  "3210": {
+   "person": "章若楠",
+   "styleTags": [
+    "露肩",
+    "长裙",
+    "坐姿"
+   ],
+   "message_id": 3206,
+   "sent_at": "2026-12-21T05:07:31.583559+00:00",
+   "sha256": "bd4a6ed4e284ed2da23c1c3c5229e19b5772039d9500085fa713c2440ba11f8c"
+  },
+  "3211": {
+   "person": "章若楠",
+   "styleTags": [
+    "抹胸",
+    "肩颈线条",
+    "近景"
+   ],
+   "message_id": 3207,
+   "sent_at": "2026-12-21T05:07:31.583559+00:00",
+   "sha256": "67d4e90e2c82b0015154948f837cb5f3caff6f5de8388398c78da28a92570cc5"
+  },
+  "3212": {
+   "person": "谭松韵",
+   "styleTags": [
+    "日常",
+    "夜景",
+    "近景"
+   ],
+   "message_id": 3208,
+   "sent_at": "2026-12-21T05:07:45.977923+00:00",
+   "sha256": "c11cab408bc60637439eb2f32134392d2e75a051411eff103935f214a39c78c9"
+  },
+  "3213": {
+   "person": "谭松韵",
+   "styleTags": [
+    "露背",
+    "背影",
+    "回眸"
+   ],
+   "message_id": 3209,
+   "sent_at": "2026-12-21T05:07:45.977923+00:00",
+   "sha256": "90beb7752d5aa5b93bb33ac972a0b412c2cc7255915b65f653a13fa0a4001057"
+  },
+  "3214": {
+   "person": "谭松韵",
+   "styleTags": [
+    "吊带",
+    "躺姿",
+    "肩颈线条"
+   ],
+   "message_id": 3210,
+   "sent_at": "2026-12-21T05:07:45.977923+00:00",
+   "sha256": "f6ac9e3e2ebb9d5dfd3ef43d2de81de564a9cb0cce8489f4b02d69609c5335e5"
+  },
+  "3215": {
+   "person": "谭松韵",
+   "styleTags": [
+    "日常",
+    "全身",
+    "夜景"
+   ],
+   "message_id": 3211,
+   "sent_at": "2026-12-21T05:07:45.977923+00:00",
+   "sha256": "9fd7ea4b87dd12da55c1e0cb578f0084cc4c6b11c936e4d170bf853f36c0efcf"
+  },
+  "3216": {
+   "person": "谭松韵",
+   "styleTags": [
+    "无袖",
+    "户外",
+    "长发"
+   ],
+   "message_id": 3212,
+   "sent_at": "2026-12-21T05:07:45.977923+00:00",
+   "sha256": "bbea7cedf38d4596500a69347c8a2ad4561da5a5bd241004ff0078fb92003d2b"
+  },
+  "3217": {
+   "person": "李一桐",
+   "styleTags": [
+    "挂脖",
+    "肩颈线条",
+    "近景"
+   ],
+   "message_id": 3213,
+   "sent_at": "2026-12-21T05:08:20.850690+00:00",
+   "sha256": "dc3d7aeca7806ab349b80de966856d6b45bdfae8e716e0ae2745e649dd92071d"
+  },
+  "3218": {
+   "person": "李一桐",
+   "styleTags": [
+    "近景",
+    "长发",
+    "自然光"
+   ],
+   "message_id": 3214,
+   "sent_at": "2026-12-21T05:08:20.850690+00:00",
+   "sha256": "9612ac45547a723ee1e25dc68a5b9dcdc6a70e6f45dad27aecb013e76ef26c2b"
+  },
+  "3219": {
+   "person": "李一桐",
+   "styleTags": [
+    "日常",
+    "近景",
+    "长发"
+   ],
+   "message_id": 3215,
+   "sent_at": "2026-12-21T05:08:20.850690+00:00",
+   "sha256": "14054986e12bb8bb11e75cfc7383779c5c1c4b17022f7d12b63e98880fefb24a"
+  },
+  "3220": {
+   "person": "李一桐",
+   "styleTags": [
+    "无袖",
+    "收腰",
+    "长裙"
+   ],
+   "message_id": 3216,
+   "sent_at": "2026-12-21T05:08:20.850690+00:00",
+   "sha256": "cbfc679395dc825d2d4bea31ce5dfc49f0fc481f8e743bbe8ea9ed67f4109ae4"
+  },
+  "3221": {
+   "person": "李一桐",
+   "styleTags": [
+    "抹胸",
+    "长裙",
+    "肩颈线条"
+   ],
+   "message_id": 3217,
+   "sent_at": "2026-12-21T05:08:20.850690+00:00",
+   "sha256": "8a296d5f9591ae54c5912cc273fdce87be5b08489f39fb4da7984c293cd51a45"
+  },
+  "3222": {
+   "person": "陈昊宇",
+   "styleTags": [
+    "吊带",
+    "舞台",
+    "长裙"
+   ],
+   "message_id": 3218,
+   "sent_at": "2026-12-21T05:09:07.575349+00:00",
+   "sha256": "ed94719593edda45b6914c85116750817d13fafc30aafeeb5724d0b8aff65ad7"
+  },
+  "3223": {
+   "person": "陈昊宇",
+   "styleTags": [
+    "抹胸",
+    "舞台",
+    "肩颈线条"
+   ],
+   "message_id": 3219,
+   "sent_at": "2026-12-21T05:09:07.575349+00:00",
+   "sha256": "118abacbad44e713d60d01d5f323312d609fe6ced4140996af3763d28ab63f31"
+  },
+  "3224": {
+   "person": "陈昊宇",
+   "styleTags": [
+    "抹胸",
+    "舞台",
+    "肩颈线条"
+   ],
+   "message_id": 3220,
+   "sent_at": "2026-12-21T05:09:07.575349+00:00",
+   "sha256": "2b36f3e9480589baed689ac184f09b39cacc44dec6867de604b689f6e7686075"
+  },
+  "3225": {
+   "person": "陈昊宇",
+   "styleTags": [
+    "白衬衣",
+    "坐姿",
+    "户外"
+   ],
+   "message_id": 3221,
+   "sent_at": "2026-12-21T05:09:07.575349+00:00",
+   "sha256": "a4061d1b5f68b82298ed91bf0449c316dbc57154bec04f72d062a5b3e65b3216"
+  },
+  "3226": {
+   "person": "陈昊宇",
+   "styleTags": [
+    "日常",
+    "近景",
+    "长发"
+   ],
+   "message_id": 3222,
+   "sent_at": "2026-12-21T05:09:07.575349+00:00",
+   "sha256": "dc1e7f0d1cbb938be37567d1f0068efa1211e0c3f01405190dbffe456a01fb4b"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-21T04:46:32.468676+00:00"
+   "at": "2026-12-21T05:05:00.217601+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -36002,15 +36211,19 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-21T04:46:36.574523+00:00"
+   "at": "2026-12-21T05:05:04.386435+00:00"
   },
   "1369": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-21T04:46:40.626536+00:00"
+   "at": "2026-12-21T05:05:08.434949+00:00"
   },
   "2769": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-21T04:46:32.519358+00:00"
+   "at": "2026-12-21T05:05:00.283224+00:00"
+  },
+  "3208": {
+   "error": "TimeoutError: timed out",
+   "at": "2026-12-21T05:07:22.718142+00:00"
   }
  }
 }
