@@ -34887,12 +34887,215 @@
    "message_id": 3103,
    "sent_at": "2026-12-21T03:28:21.318939+00:00",
    "sha256": "20a6af0f29121855e26c82ccb9512c45c8b89aa4ab3909252766e9d7349dfbdc"
+  },
+  "3107": {
+   "person": "文佳煐",
+   "styleTags": [
+    "吊带",
+    "缎面",
+    "短裙",
+    "肩颈线条"
+   ],
+   "message_id": 3104,
+   "sent_at": "2026-12-21T03:46:20.477785+00:00",
+   "sha256": "b7ab7aa64c5e54a2e53bdef9de5e0fcac2c5e91445cffc9f6aa7ab9e9977151f"
+  },
+  "3108": {
+   "person": "文佳煐",
+   "styleTags": [
+    "一字肩",
+    "缎面",
+    "高开衩",
+    "肩颈线条"
+   ],
+   "message_id": 3105,
+   "sent_at": "2026-12-21T03:46:20.477785+00:00",
+   "sha256": "4a533ec2254d05f8068d98f3a60ffe611ce827ec821fe04b16d35d28f9c256c7"
+  },
+  "3109": {
+   "person": "文佳煐",
+   "styleTags": [
+    "腿部线条",
+    "短裙",
+    "杂志大片"
+   ],
+   "message_id": 3106,
+   "sent_at": "2026-12-21T03:46:20.477785+00:00",
+   "sha256": "321f16aed436c19f15eedb5a5da39c77563f7ff932c734c8e1121ec5ae5e9137"
+  },
+  "3110": {
+   "person": "文佳煐",
+   "styleTags": [
+    "CK内衣",
+    "内衣广告",
+    "露腰",
+    "牛仔裤"
+   ],
+   "message_id": 3107,
+   "sent_at": "2026-12-21T03:46:20.477785+00:00",
+   "sha256": "8d34f00f4d382cf72d4eeca4e4a9a867cb86dce7cd4a935e6f234dac0460b674"
+  },
+  "3111": {
+   "person": "文佳煐",
+   "styleTags": [
+    "CK内衣",
+    "内衣广告",
+    "露背",
+    "牛仔裤"
+   ],
+   "message_id": 3108,
+   "sent_at": "2026-12-21T03:46:20.477785+00:00",
+   "sha256": "1bba264aa476299ce35acbb81689bb76697eea1fae8238476490c2cbf3469d28"
+  },
+  "3112": {
+   "person": "文佳煐",
+   "styleTags": [
+    "近景",
+    "长发",
+    "杂志大片"
+   ],
+   "message_id": 3109,
+   "sent_at": "2026-12-21T03:46:20.477785+00:00",
+   "sha256": "b03ec5725823af47d0bd9f41c2915a279db9b9d8d604b46f48dbfc1e4cb01ab8"
+  },
+  "3113": {
+   "person": "文佳煐",
+   "styleTags": [
+    "缎面",
+    "修身连衣裙",
+    "高开衩"
+   ],
+   "message_id": 3110,
+   "sent_at": "2026-12-21T03:46:20.477785+00:00",
+   "sha256": "18fc78eb66d504b63e95435e3b65cd7a27d88941bb657d2d1e50aa6e9c6a1616"
+  },
+  "3114": {
+   "person": "Jennie",
+   "styleTags": [
+    "抹胸",
+    "长裙",
+    "肩颈线条"
+   ],
+   "message_id": 3111,
+   "sent_at": "2026-12-21T03:46:31.416067+00:00",
+   "sha256": "f82dcca19a831cd6eeca77ca493dcd2fe6b704cabfe91552f971be457c2aadde"
+  },
+  "3116": {
+   "person": "Jennie",
+   "styleTags": [
+    "迷你裙",
+    "腿部线条",
+    "CK内衣"
+   ],
+   "message_id": 3112,
+   "sent_at": "2026-12-21T03:46:31.416067+00:00",
+   "sha256": "d1ef43e58595df4a8f0d4b921c008c301d0fb70327885bee6d8b4d72fb58cd12"
+  },
+  "3117": {
+   "person": "Jennie",
+   "styleTags": [
+    "迷你裙",
+    "贴身",
+    "CK内衣"
+   ],
+   "message_id": 3113,
+   "sent_at": "2026-12-21T03:46:31.416067+00:00",
+   "sha256": "c6fa5bfecc0d50e78e3cabfd625b2a9ad1be499750ada609ce54c56a3d113046"
+  },
+  "3118": {
+   "person": "Jennie",
+   "styleTags": [
+    "白衬衣",
+    "躺姿",
+    "腿部线条"
+   ],
+   "message_id": 3114,
+   "sent_at": "2026-12-21T03:46:31.416067+00:00",
+   "sha256": "b0215ae0f1f34e9073ffc5ced1cb97a3b95b37738a3120d8a514c75249e2960c"
+  },
+  "3119": {
+   "person": "Jennie",
+   "styleTags": [
+    "抹胸",
+    "肩颈线条",
+    "近景"
+   ],
+   "message_id": 3115,
+   "sent_at": "2026-12-21T03:46:31.416067+00:00",
+   "sha256": "c420cba475f5bcb67d64f7abccb1e494efe8d249cf60c7bdd41c643f1f7e1fcf"
+  },
+  "3120": {
+   "person": "高允真",
+   "styleTags": [
+    "衬衫",
+    "牛仔裤",
+    "日常"
+   ],
+   "message_id": 3116,
+   "sent_at": "2026-12-21T03:46:40.920854+00:00",
+   "sha256": "4cdc9c2ed4094eb37f3c15d96dede4fca9caf59f520efc174edcfb0528fd6a62"
+  },
+  "3121": {
+   "person": "高允真",
+   "styleTags": [
+    "吊带",
+    "躺姿",
+    "长裙"
+   ],
+   "message_id": 3117,
+   "sent_at": "2026-12-21T03:46:40.920854+00:00",
+   "sha256": "9d5c027c86e176d32192a1bd1f99578a571353024568389bee423e714f304c87"
+  },
+  "3122": {
+   "person": "高允真",
+   "styleTags": [
+    "吊带",
+    "缎面",
+    "修身连衣裙"
+   ],
+   "message_id": 3118,
+   "sent_at": "2026-12-21T03:46:40.920854+00:00",
+   "sha256": "24b2a62a7b636fd55a6fc93ad865f3be25c37346c8d06328cf3cb0f3ebe0d5d5"
+  },
+  "3123": {
+   "person": "高允真",
+   "styleTags": [
+    "露背",
+    "一字肩",
+    "背影"
+   ],
+   "message_id": 3119,
+   "sent_at": "2026-12-21T03:46:40.920854+00:00",
+   "sha256": "4d109605a760294a67d7e89c1da5688ffbbae66eba91b47d151df5f3ea1e14fc"
+  },
+  "3124": {
+   "person": "高允真",
+   "styleTags": [
+    "吊带",
+    "缎面",
+    "肩颈线条"
+   ],
+   "message_id": 3120,
+   "sent_at": "2026-12-21T03:46:40.920854+00:00",
+   "sha256": "b7fdbfdd41d2898c87a536234945f43e52e9c7e719b5b5007c3bd54cdbaf196b"
+  },
+  "3125": {
+   "person": "韩素希",
+   "styleTags": [
+    "蕾丝",
+    "短裙",
+    "腿部线条",
+    "杂志大片"
+   ],
+   "message_id": 3121,
+   "sent_at": "2026-12-21T03:46:47.747444+00:00",
+   "sha256": "adb681722378759b200ce4f9fef6d1efd6b6f5e0ee9e46387679ab22438966de"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-21T03:27:19.550038+00:00"
+   "at": "2026-12-21T03:45:56.532518+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -34900,15 +35103,23 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-21T03:27:23.695360+00:00"
+   "at": "2026-12-21T03:46:00.753012+00:00"
   },
   "1369": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-21T03:27:39.704786+00:00"
+   "at": "2026-12-21T03:46:04.858822+00:00"
   },
   "2769": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-21T03:27:19.618720+00:00"
+   "at": "2026-12-21T03:45:56.663735+00:00"
+  },
+  "3115": {
+   "error": "UnidentifiedImageError: cannot identify image file <_io.BytesIO object at 0x7f8e62ddb7e0>",
+   "at": "2026-12-21T03:46:25.200481+00:00"
+  },
+  "3126": {
+   "error": "UnidentifiedImageError: cannot identify image file <_io.BytesIO object at 0x7f8e62dfee80>",
+   "at": "2026-12-21T03:46:45.663928+00:00"
   }
  }
 }
