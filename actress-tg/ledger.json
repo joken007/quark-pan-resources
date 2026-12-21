@@ -35090,12 +35090,244 @@
    "message_id": 3121,
    "sent_at": "2026-12-21T03:46:47.747444+00:00",
    "sha256": "adb681722378759b200ce4f9fef6d1efd6b6f5e0ee9e46387679ab22438966de"
+  },
+  "3115": {
+   "person": "Jennie",
+   "styleTags": [
+    "蕾丝",
+    "短裙",
+    "坐姿"
+   ],
+   "message_id": 3122,
+   "sent_at": "2026-12-21T03:59:37.224458+00:00",
+   "sha256": "c5447f25c0d7948d7ade0be9ce245a6242edf9b1a53dfea7266b4e418ab3ce4b"
+  },
+  "3126": {
+   "person": "韩素希",
+   "styleTags": [
+    "缎面",
+    "吊带",
+    "修身连衣裙"
+   ],
+   "message_id": 3123,
+   "sent_at": "2026-12-21T03:59:44.987584+00:00",
+   "sha256": "fc010d495fc8a527f8575ec7cda0328838d84330b83f69ae8e2d16c2103cac76"
+  },
+  "3127": {
+   "person": "周也",
+   "styleTags": [
+    "抹胸",
+    "露腰",
+    "牛仔短裤",
+    "肩颈线条"
+   ],
+   "message_id": 3124,
+   "sent_at": "2026-12-21T04:01:06.733978+00:00",
+   "sha256": "40d097e3f0321a434bdb8a37fe57bc01aa2300b36a4dbc924e56caa42bd6b697"
+  },
+  "3128": {
+   "person": "周也",
+   "styleTags": [
+    "薄纱",
+    "吊带",
+    "肩颈线条"
+   ],
+   "message_id": 3125,
+   "sent_at": "2026-12-21T04:01:06.733978+00:00",
+   "sha256": "330d2e69c7996a7f8e98930b3e60b886129ab946cc4655ed21ff390735b017ab"
+  },
+  "3129": {
+   "person": "周也",
+   "styleTags": [
+    "露肩",
+    "坐姿",
+    "肩颈线条"
+   ],
+   "message_id": 3126,
+   "sent_at": "2026-12-21T04:01:06.733978+00:00",
+   "sha256": "30abcb5bb7daef14716df65c9b8646e2b0718bbec5202b938fe52499dd4803b4"
+  },
+  "3130": {
+   "person": "周也",
+   "styleTags": [
+    "露腰",
+    "短裙",
+    "眼镜"
+   ],
+   "message_id": 3127,
+   "sent_at": "2026-12-21T04:01:06.733978+00:00",
+   "sha256": "ffc360214d0d80a1c65012efc1a83c6550ad68494e73dd91507e119b2494ae87"
+  },
+  "3132": {
+   "person": "鞠婧祎",
+   "styleTags": [
+    "抹胸",
+    "肩颈线条",
+    "近景"
+   ],
+   "message_id": 3128,
+   "sent_at": "2026-12-21T04:01:35.746940+00:00",
+   "sha256": "74107189dd03181ea2b4c0578104d73bc8bfd08a3719aefaa0be8a14fe1a04cf"
+  },
+  "3133": {
+   "person": "鞠婧祎",
+   "styleTags": [
+    "露背",
+    "吊带",
+    "回眸"
+   ],
+   "message_id": 3129,
+   "sent_at": "2026-12-21T04:01:35.746940+00:00",
+   "sha256": "9255c5251554ad21375c0e0d58e080e4bb1cc36dea19552a7fbe0b9215fc69da"
+  },
+  "3134": {
+   "person": "鞠婧祎",
+   "styleTags": [
+    "无袖",
+    "长裙",
+    "肩颈线条"
+   ],
+   "message_id": 3130,
+   "sent_at": "2026-12-21T04:01:35.746940+00:00",
+   "sha256": "67bda38aa50fd3bcd45a0b12af107d546bc4f9866f6012e7d17e947d422d8971"
+  },
+  "3135": {
+   "person": "鞠婧祎",
+   "styleTags": [
+    "针织",
+    "近景",
+    "肩颈线条"
+   ],
+   "message_id": 3131,
+   "sent_at": "2026-12-21T04:01:35.746940+00:00",
+   "sha256": "07ca3eef699a23cb7e8afeb0601c51b5b09fd9663a51c9231eec59f04219e1ee"
+  },
+  "3136": {
+   "person": "鞠婧祎",
+   "styleTags": [
+    "近景",
+    "自然笑",
+    "日常"
+   ],
+   "message_id": 3132,
+   "sent_at": "2026-12-21T04:01:35.746940+00:00",
+   "sha256": "fb96dfe41b6f60196bc2c87d4250d1e96222ec8a1dfa425cff425d6a673c2e69"
+  },
+  "3137": {
+   "person": "宋雨琦",
+   "styleTags": [
+    "抹胸",
+    "蕾丝",
+    "肩颈线条"
+   ],
+   "message_id": 3133,
+   "sent_at": "2026-12-21T04:01:57.116718+00:00",
+   "sha256": "5dd3e0e7c6d23c56b5f639fe04e950180a030bd6ffcfcfd0130931cc3479abcd"
+  },
+  "3138": {
+   "person": "宋雨琦",
+   "styleTags": [
+    "露腰",
+    "短款上衣",
+    "舞台"
+   ],
+   "message_id": 3134,
+   "sent_at": "2026-12-21T04:01:57.116718+00:00",
+   "sha256": "41cb676b41731e97b07993aac5dcdeddd1cb4ab7edb4f4738ac1f9cbe54c1a71"
+  },
+  "3139": {
+   "person": "宋雨琦",
+   "styleTags": [
+    "抹胸",
+    "露腰",
+    "牛仔裤"
+   ],
+   "message_id": 3135,
+   "sent_at": "2026-12-21T04:01:57.116718+00:00",
+   "sha256": "c241536c4f28012fb20bfeca89f592c41c1fe3c505953d70d0f308e2c6a9f01b"
+  },
+  "3140": {
+   "person": "宋雨琦",
+   "styleTags": [
+    "短裙",
+    "舞台",
+    "长发"
+   ],
+   "message_id": 3136,
+   "sent_at": "2026-12-21T04:01:57.116718+00:00",
+   "sha256": "9003a8d9b7f3d99bee668a1ddc93d1c06a3d19232301c75a43793562b5f8e850"
+  },
+  "3141": {
+   "person": "宋雨琦",
+   "styleTags": [
+    "短裙",
+    "近景",
+    "肩颈线条"
+   ],
+   "message_id": 3137,
+   "sent_at": "2026-12-21T04:01:57.116718+00:00",
+   "sha256": "f9d2da1f107a4b6d788e90f14b0b944fb0ddfbfd083e08da5c242f839be4bd77"
+  },
+  "3142": {
+   "person": "关晓彤",
+   "styleTags": [
+    "吊带",
+    "肩颈线条",
+    "暗调"
+   ],
+   "message_id": 3138,
+   "sent_at": "2026-12-21T04:02:10.033824+00:00",
+   "sha256": "911e663b145facb55600bcfb19e0823c5732ecc3c31ee7b7eb780e77b16f78d7"
+  },
+  "3143": {
+   "person": "关晓彤",
+   "styleTags": [
+    "吊带",
+    "迷你裙",
+    "腿部线条"
+   ],
+   "message_id": 3139,
+   "sent_at": "2026-12-21T04:02:10.033824+00:00",
+   "sha256": "4484592e0455c4e6e4a8b1f546a361259cd556096774d85b62fdc8e31a4dc3a6"
+  },
+  "3144": {
+   "person": "关晓彤",
+   "styleTags": [
+    "挂脖",
+    "肩颈线条",
+    "近景"
+   ],
+   "message_id": 3140,
+   "sent_at": "2026-12-21T04:02:10.033824+00:00",
+   "sha256": "f8a563fff3802fbff0f58e4928c48eba484594b0726844e3c85b4f0648b858c8"
+  },
+  "3145": {
+   "person": "关晓彤",
+   "styleTags": [
+    "高开衩",
+    "长裙",
+    "腿部线条"
+   ],
+   "message_id": 3141,
+   "sent_at": "2026-12-21T04:02:10.033824+00:00",
+   "sha256": "7e63a76086fabdaebd307b9cfafd46be3bc2020bf061c059c55cd176cad75fdb"
+  },
+  "3146": {
+   "person": "关晓彤",
+   "styleTags": [
+    "白衬衣",
+    "腿部线条",
+    "日常"
+   ],
+   "message_id": 3142,
+   "sent_at": "2026-12-21T04:02:10.033824+00:00",
+   "sha256": "a14ffc8b8cb86af0f706c32d41e06d230e784c19c09eeaadeac997af351f4f15"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-21T03:45:56.532518+00:00"
+   "at": "2026-12-21T03:59:21.908846+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -35103,23 +35335,19 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-21T03:46:00.753012+00:00"
+   "at": "2026-12-21T03:59:26.099054+00:00"
   },
   "1369": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-21T03:46:04.858822+00:00"
+   "at": "2026-12-21T03:59:30.166877+00:00"
   },
   "2769": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-21T03:45:56.663735+00:00"
+   "at": "2026-12-21T03:59:21.996450+00:00"
   },
-  "3115": {
-   "error": "UnidentifiedImageError: cannot identify image file <_io.BytesIO object at 0x7f8e62ddb7e0>",
-   "at": "2026-12-21T03:46:25.200481+00:00"
-  },
-  "3126": {
-   "error": "UnidentifiedImageError: cannot identify image file <_io.BytesIO object at 0x7f8e62dfee80>",
-   "at": "2026-12-21T03:46:45.663928+00:00"
+  "3131": {
+   "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
+   "at": "2026-12-21T04:01:03.681813+00:00"
   }
  }
 }
