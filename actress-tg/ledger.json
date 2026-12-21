@@ -47253,12 +47253,245 @@
    "message_id": 4212,
    "sent_at": "2026-12-21T19:10:25.971447+00:00",
    "sha256": "d2403d2fa903c5d123d8f0febbe03bfbe1b9ec3f5e95ea11eca84293581276da"
+  },
+  "4220": {
+   "person": "陈瑶",
+   "styleTags": [
+    "蕾丝",
+    "近景",
+    "肩颈线条"
+   ],
+   "message_id": 4213,
+   "sent_at": "2026-12-21T19:16:34.137083+00:00",
+   "sha256": "581c0bc499928876279971def33d664c08f7f965c846b46d7946fdfb6f5bbff4"
+  },
+  "4224": {
+   "person": "Jennie",
+   "styleTags": [
+    "束身",
+    "抹胸",
+    "肩颈线条",
+    "杂志大片"
+   ],
+   "message_id": 4214,
+   "sent_at": "2026-12-21T19:16:43.729096+00:00",
+   "sha256": "e59169032be78d8163aa4ac9abd98fe1069ebd54dff1a88c7c41dd33ac346ee1"
+  },
+  "4225": {
+   "person": "Jennie",
+   "styleTags": [
+    "抹胸",
+    "肩颈线条",
+    "长裙"
+   ],
+   "message_id": 4215,
+   "sent_at": "2026-12-21T19:16:43.729096+00:00",
+   "sha256": "61d26442b528d6e8b88569edb62324ba014e9e6a3dc8b907be78a79d27fee63f"
+  },
+  "4226": {
+   "person": "Jennie",
+   "styleTags": [
+    "露背",
+    "背影",
+    "肩颈线条"
+   ],
+   "message_id": 4216,
+   "sent_at": "2026-12-21T19:16:43.729096+00:00",
+   "sha256": "f595e86f7792e6ab6805cca4f27fba8f400ad2ec1c3373deaec351d512181dc9"
+  },
+  "4227": {
+   "person": "Jennie",
+   "styleTags": [
+    "CK内衣",
+    "内衣广告",
+    "露腰",
+    "坐姿"
+   ],
+   "message_id": 4217,
+   "sent_at": "2026-12-21T19:16:43.729096+00:00",
+   "sha256": "4f975579080e5aa70384d6fcd2f979486a1b7cc5fed9c5e920ae391b5b1ee53d"
+  },
+  "4228": {
+   "person": "Jennie",
+   "styleTags": [
+    "露肩",
+    "短裙",
+    "舞台"
+   ],
+   "message_id": 4218,
+   "sent_at": "2026-12-21T19:16:43.729096+00:00",
+   "sha256": "223630649913825acaa2a32980d7e79c0f3a30469c6e047e1afb1c75d75672d6"
+  },
+  "4229": {
+   "person": "权恩妃",
+   "styleTags": [
+    "抹胸",
+    "肩颈线条",
+    "近景"
+   ],
+   "message_id": 4219,
+   "sent_at": "2026-12-21T19:16:54.247222+00:00",
+   "sha256": "339e687657c02376112d4940f5bb5f1b39f43aa7ed573acd8dad7cb8f8994503"
+  },
+  "4230": {
+   "person": "权恩妃",
+   "styleTags": [
+    "吊带",
+    "短裙",
+    "坐姿"
+   ],
+   "message_id": 4220,
+   "sent_at": "2026-12-21T19:16:54.247222+00:00",
+   "sha256": "c663e77734bf954830d3a781c8c4d950a3fe38a9fa43a589219218c7a3b95bad"
+  },
+  "4231": {
+   "person": "权恩妃",
+   "styleTags": [
+    "过膝靴",
+    "蹲姿",
+    "贴身"
+   ],
+   "message_id": 4221,
+   "sent_at": "2026-12-21T19:16:54.247222+00:00",
+   "sha256": "2479b8d25f94b612b36e1280d42124e6e8f1a3693689f30d64095a941558b7fc"
+  },
+  "4232": {
+   "person": "权恩妃",
+   "styleTags": [
+    "过膝靴",
+    "迷你裙",
+    "全身"
+   ],
+   "message_id": 4222,
+   "sent_at": "2026-12-21T19:16:54.247222+00:00",
+   "sha256": "42dea37a78e2dc19302ae1c95b16f1a9cc80650f17bddc70f457fb38fa556a91"
+  },
+  "4233": {
+   "person": "权恩妃",
+   "styleTags": [
+    "抹胸",
+    "肩颈线条",
+    "近景"
+   ],
+   "message_id": 4223,
+   "sent_at": "2026-12-21T19:16:54.247222+00:00",
+   "sha256": "ba9af95a81f904f125e8fb265387867e086bf2ec400049604f54493d047a39c6"
+  },
+  "4234": {
+   "person": "柳智敏",
+   "styleTags": [
+    "挂脖",
+    "贴身",
+    "肩颈线条"
+   ],
+   "message_id": 4224,
+   "sent_at": "2026-12-21T19:17:04.144851+00:00",
+   "sha256": "e3a82f38241bcf89ccc54a2914aba3864944be15868feb20553f71f4e106efac"
+  },
+  "4235": {
+   "person": "柳智敏",
+   "styleTags": [
+    "束身",
+    "露腰",
+    "坐姿"
+   ],
+   "message_id": 4225,
+   "sent_at": "2026-12-21T19:17:04.144851+00:00",
+   "sha256": "4c9c241c6ded91275fa0e2a24d11c97d4cec9354f735dbed375d5800067c9715"
+  },
+  "4236": {
+   "person": "柳智敏",
+   "styleTags": [
+    "吊带",
+    "缎面",
+    "肩颈线条"
+   ],
+   "message_id": 4226,
+   "sent_at": "2026-12-21T19:17:04.144851+00:00",
+   "sha256": "df7e8a6a87b88b89ac9101ee93d828b7b10b4eefdb872e371d2034d49ef65f49"
+  },
+  "4237": {
+   "person": "柳智敏",
+   "styleTags": [
+    "露肩",
+    "露腰",
+    "牛仔裤"
+   ],
+   "message_id": 4227,
+   "sent_at": "2026-12-21T19:17:04.144851+00:00",
+   "sha256": "ab1bd2b488f8ab426f8a15ccad7a96514f3f7622ae172c60e759b651e3da6290"
+  },
+  "4238": {
+   "person": "柳智敏",
+   "styleTags": [
+    "吊带",
+    "缎面",
+    "坐姿"
+   ],
+   "message_id": 4228,
+   "sent_at": "2026-12-21T19:17:04.144851+00:00",
+   "sha256": "1a3e02bab69fbfe9ad3212037a170ad75c7512db74cc9868cfdba0bf8f1a3233"
+  },
+  "4239": {
+   "person": "金雪炫",
+   "styleTags": [
+    "无袖",
+    "收腰",
+    "高开衩"
+   ],
+   "message_id": 4229,
+   "sent_at": "2026-12-21T19:17:16.462031+00:00",
+   "sha256": "ad2ae474aa7acd45e6d9cfcdfb5aac7d5cf85861742937b4de1f2a34b680bc0d"
+  },
+  "4240": {
+   "person": "金雪炫",
+   "styleTags": [
+    "回眸",
+    "迷你裙",
+    "长发"
+   ],
+   "message_id": 4230,
+   "sent_at": "2026-12-21T19:17:16.462031+00:00",
+   "sha256": "60f2cf2be871995e65352c0d61d27cbcc08e7a1d6c2f79cba5edc58e99772575"
+  },
+  "4241": {
+   "person": "金雪炫",
+   "styleTags": [
+    "无袖",
+    "修身连衣裙",
+    "近景"
+   ],
+   "message_id": 4231,
+   "sent_at": "2026-12-21T19:17:16.462031+00:00",
+   "sha256": "f060c180e022141a646089ea9df804ac7fb883959c4ef4998b4394b42532c6ec"
+  },
+  "4242": {
+   "person": "金雪炫",
+   "styleTags": [
+    "吊带",
+    "坐姿",
+    "腿部线条"
+   ],
+   "message_id": 4232,
+   "sent_at": "2026-12-21T19:17:16.462031+00:00",
+   "sha256": "e870f220f0eb4d7d0085e4c42f6bc5582acbadfcdf289ec3b9ed72e8821adadb"
+  },
+  "4243": {
+   "person": "金雪炫",
+   "styleTags": [
+    "无袖",
+    "坐姿",
+    "长发"
+   ],
+   "message_id": 4233,
+   "sent_at": "2026-12-21T19:17:16.462031+00:00",
+   "sha256": "81bb09f38d0765b461530880a7b1b7ff7ae3a2d2c66b48c65777b834f92b2c02"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-21T19:00:45.939693+00:00"
+   "at": "2026-12-21T19:16:12.013963+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -47266,23 +47499,19 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-21T19:00:50.267683+00:00"
+   "at": "2026-12-21T19:16:16.846452+00:00"
   },
   "1369": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-21T19:00:54.348944+00:00"
+   "at": "2026-12-21T19:16:21.159307+00:00"
   },
   "2769": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-21T19:00:46.019484+00:00"
+   "at": "2026-12-21T19:16:12.394018+00:00"
   },
   "4014": {
    "error": "HTTPError: HTTP Error 404: Not Found",
-   "at": "2026-12-21T19:00:58.443005+00:00"
-  },
-  "4220": {
-   "error": "URLError: <urlopen error timed out>",
-   "at": "2026-12-21T19:10:17.464207+00:00"
+   "at": "2026-12-21T19:16:25.238576+00:00"
   }
  }
 }
