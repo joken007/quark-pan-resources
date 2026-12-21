@@ -45083,12 +45083,232 @@
    "message_id": 4015,
    "sent_at": "2026-12-21T16:08:34.538069+00:00",
    "sha256": "643f842210c9575ea3891dde20a86d46daf3ec8ad8efb7e336a80c561d7913a8"
+  },
+  "4015": {
+   "person": "田曦薇",
+   "styleTags": [
+    "蕾丝",
+    "吊带",
+    "肩颈线条"
+   ],
+   "message_id": 4016,
+   "sent_at": "2026-12-21T16:23:54.246267+00:00",
+   "sha256": "cbf1772ededd75949955c52f423f01a91dd2564804cefb84c6884bb292bdf06a"
+  },
+  "4029": {
+   "person": "Jennie",
+   "styleTags": [
+    "短裤",
+    "腿部线条",
+    "全身"
+   ],
+   "message_id": 4017,
+   "sent_at": "2026-12-21T16:25:17.771739+00:00",
+   "sha256": "2eecc5540c95d27fc33f353b731c3a4dd1ff1968f8c8454773cd5ed28a06cbc0"
+  },
+  "4030": {
+   "person": "Jennie",
+   "styleTags": [
+    "CK内衣",
+    "躺姿",
+    "露腰"
+   ],
+   "message_id": 4018,
+   "sent_at": "2026-12-21T16:25:17.771739+00:00",
+   "sha256": "52f4c0a4831944b68285f8cdecfac5cfd4a9e69b485f2cd78ff0feb76a82b106"
+  },
+  "4031": {
+   "person": "Jennie",
+   "styleTags": [
+    "CK内衣",
+    "躺姿",
+    "肩颈线条"
+   ],
+   "message_id": 4019,
+   "sent_at": "2026-12-21T16:25:17.771739+00:00",
+   "sha256": "314a6b29e582d27b1566bf2a1a281b52f8fe50a0da6fe230c44b700e88b03cc2"
+  },
+  "4032": {
+   "person": "Jennie",
+   "styleTags": [
+    "CK内衣",
+    "露腰",
+    "坐姿"
+   ],
+   "message_id": 4020,
+   "sent_at": "2026-12-21T16:25:17.771739+00:00",
+   "sha256": "acc805ebb5243ce5c75fad5640cbd3ef2f269d5e541921acb596bc3d5a2959d6"
+  },
+  "4033": {
+   "person": "Jennie",
+   "styleTags": [
+    "短款上衣",
+    "露腰",
+    "肩颈线条"
+   ],
+   "message_id": 4021,
+   "sent_at": "2026-12-21T16:25:17.771739+00:00",
+   "sha256": "1a8d649784533488ee7ad797952aa8d200e3b2f8207b02348616e40b0c782ba4"
+  },
+  "4034": {
+   "person": "姜涩琪",
+   "styleTags": [
+    "挂脖",
+    "肩颈线条",
+    "近景"
+   ],
+   "message_id": 4022,
+   "sent_at": "2026-12-21T16:26:24.860845+00:00",
+   "sha256": "0871103e4e2f8b329cea647b82cbeda494f43fd4f41e9f39b1657524014eb009"
+  },
+  "4035": {
+   "person": "姜涩琪",
+   "styleTags": [
+    "短款上衣",
+    "露腰",
+    "长发"
+   ],
+   "message_id": 4023,
+   "sent_at": "2026-12-21T16:26:24.860845+00:00",
+   "sha256": "24bcdc0a3c22b84d80acd5a726ec8dce445ab4f9ae44e2a1cd1c85d3ebd1bae9"
+  },
+  "4036": {
+   "person": "姜涩琪",
+   "styleTags": [
+    "贴身",
+    "腿部线条",
+    "全身"
+   ],
+   "message_id": 4024,
+   "sent_at": "2026-12-21T16:26:24.860845+00:00",
+   "sha256": "cc9f49972bffb4fc6b30234774fcfcf229bee750e2c465e6e2880d9148ece8d7"
+  },
+  "4037": {
+   "person": "姜涩琪",
+   "styleTags": [
+    "吊带",
+    "海边",
+    "近景"
+   ],
+   "message_id": 4025,
+   "sent_at": "2026-12-21T16:26:24.860845+00:00",
+   "sha256": "b030793c4ef66cb3f4c44bd2f772aefb3800c29993f86040c1c95e8c082ccba9"
+  },
+  "4039": {
+   "person": "许允真",
+   "styleTags": [
+    "吊带",
+    "短裤",
+    "坐姿"
+   ],
+   "message_id": 4026,
+   "sent_at": "2026-12-21T16:26:32.229060+00:00",
+   "sha256": "71a8e9455caa9eccc3fb5020db85f96b801aa00cbccc65c7047a93d8e336b000"
+  },
+  "4040": {
+   "person": "许允真",
+   "styleTags": [
+    "吊带",
+    "缎面",
+    "牛仔裤"
+   ],
+   "message_id": 4027,
+   "sent_at": "2026-12-21T16:26:32.229060+00:00",
+   "sha256": "67ab9bea20b772e3a311ebf8774abfd9755ced940f6b1d2b18ed8e8288778ace"
+  },
+  "4041": {
+   "person": "许允真",
+   "styleTags": [
+    "短款上衣",
+    "露腰",
+    "舞台"
+   ],
+   "message_id": 4028,
+   "sent_at": "2026-12-21T16:26:32.229060+00:00",
+   "sha256": "b9c5063abf05466b941dfde2e39c6afc1499c12d4cc368c5a97b3f4c066acc85"
+  },
+  "4042": {
+   "person": "许允真",
+   "styleTags": [
+    "吊带",
+    "坐姿",
+    "肩颈线条"
+   ],
+   "message_id": 4029,
+   "sent_at": "2026-12-21T16:26:32.229060+00:00",
+   "sha256": "e2e650cfa34482013e27b14308330f3d515d86c07e33ab81f31b5a03ba497dac"
+  },
+  "4043": {
+   "person": "许允真",
+   "styleTags": [
+    "挂脖",
+    "修身连衣裙",
+    "黑白"
+   ],
+   "message_id": 4030,
+   "sent_at": "2026-12-21T16:26:32.229060+00:00",
+   "sha256": "7e83d3fa4ae85ceb02b75adecab000bf9cb174cd918ea0845252cbb71086995b"
+  },
+  "4044": {
+   "person": "申留真",
+   "styleTags": [
+    "无袖",
+    "短裙",
+    "腿部线条"
+   ],
+   "message_id": 4031,
+   "sent_at": "2026-12-21T16:26:53.885767+00:00",
+   "sha256": "b70e2505b26bc94a67d09be6e1e64ffa46ef2af823e9e10dc3b81d79f29f9181"
+  },
+  "4045": {
+   "person": "申留真",
+   "styleTags": [
+    "束身",
+    "露腰",
+    "贴身"
+   ],
+   "message_id": 4032,
+   "sent_at": "2026-12-21T16:26:53.885767+00:00",
+   "sha256": "6fc7895f190bdb797f28bdb0c15c2894951073baafd3786d8c14c0f66cc4fe6b"
+  },
+  "4046": {
+   "person": "申留真",
+   "styleTags": [
+    "吊带",
+    "迷你裙",
+    "贴身"
+   ],
+   "message_id": 4033,
+   "sent_at": "2026-12-21T16:26:53.885767+00:00",
+   "sha256": "7e4d7bad18a2de26869ee676f7e007a0cd1fcb6b42e6063e3789fd8b49144fdc"
+  },
+  "4047": {
+   "person": "申留真",
+   "styleTags": [
+    "吊带",
+    "缎面",
+    "肩颈线条"
+   ],
+   "message_id": 4034,
+   "sent_at": "2026-12-21T16:26:53.885767+00:00",
+   "sha256": "e746139dba1f342cb881e8de45a18d2eaaf64ba978e4e915c2574710a82ad053"
+  },
+  "4048": {
+   "person": "申留真",
+   "styleTags": [
+    "短款上衣",
+    "露腰",
+    "迷你裙"
+   ],
+   "message_id": 4035,
+   "sent_at": "2026-12-21T16:26:53.885767+00:00",
+   "sha256": "9f9bab8ca7aa822705568b2b173af6135135c60ca7456b99cc999257d2d7a0ad"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-21T16:04:31.034825+00:00"
+   "at": "2026-12-21T16:23:34.420557+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -45096,31 +45316,31 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-21T16:04:35.247375+00:00"
+   "at": "2026-12-21T16:23:38.603869+00:00"
   },
   "1369": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-21T16:06:52.361235+00:00"
+   "at": "2026-12-21T16:23:58.347771+00:00"
   },
   "2769": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-21T16:04:31.131899+00:00"
-  },
-  "4015": {
-   "error": "TimeoutError: The read operation timed out",
-   "at": "2026-12-21T16:05:40.711368+00:00"
+   "at": "2026-12-21T16:23:34.512555+00:00"
   },
   "4016": {
-   "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
-   "at": "2026-12-21T16:06:40.930402+00:00"
+   "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
+   "at": "2026-12-21T16:23:52.427303+00:00"
   },
   "4014": {
    "error": "HTTPError: HTTP Error 404: Not Found",
-   "at": "2026-12-21T16:07:05.246214+00:00"
+   "at": "2026-12-21T16:24:02.386126+00:00"
   },
   "4025": {
-   "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
-   "at": "2026-12-21T16:08:27.073276+00:00"
+   "error": "URLError: <urlopen error timed out>",
+   "at": "2026-12-21T16:25:07.388394+00:00"
+  },
+  "4038": {
+   "error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+   "at": "2026-12-21T16:26:22.823781+00:00"
   }
  }
 }
