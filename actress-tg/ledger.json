@@ -34022,12 +34022,217 @@
    "message_id": 3023,
    "sent_at": "2026-12-21T02:30:02.304228+00:00",
    "sha256": "4ff0ab50b8f113b26bbf2cf8351e054ebf068840d3f5feec41057a62244b2bd3"
+  },
+  "3027": {
+   "person": "IU",
+   "styleTags": [
+    "镂空",
+    "露肩",
+    "肩颈线条"
+   ],
+   "message_id": 3024,
+   "sent_at": "2026-12-21T02:48:19.073437+00:00",
+   "sha256": "230757ff7919f9810e0d4ed55f837d8384a0727fe7cc1c85b4c09fdcbf6eb811"
+  },
+  "3028": {
+   "person": "IU",
+   "styleTags": [
+    "吊带",
+    "长裙",
+    "肩颈线条"
+   ],
+   "message_id": 3025,
+   "sent_at": "2026-12-21T02:48:19.073437+00:00",
+   "sha256": "4edf152848505c261869230f05304c004d6eebfe25489878e4c2d332c90629fd"
+  },
+  "3029": {
+   "person": "IU",
+   "styleTags": [
+    "吊带",
+    "短裙",
+    "肩颈线条"
+   ],
+   "message_id": 3026,
+   "sent_at": "2026-12-21T02:48:19.073437+00:00",
+   "sha256": "eff3379dc8d03330933ed43327069602e39a981a8edb661d5e4a8215c64239d1"
+  },
+  "3030": {
+   "person": "IU",
+   "styleTags": [
+    "吊带",
+    "露腰",
+    "牛仔裤"
+   ],
+   "message_id": 3027,
+   "sent_at": "2026-12-21T02:48:19.073437+00:00",
+   "sha256": "56ad2c13a45478a2403bc958a00acc47eba35695ceb68433c46aa142cf321162"
+  },
+  "3032": {
+   "person": "IU",
+   "styleTags": [
+    "蕾丝",
+    "迷你裙",
+    "露肩"
+   ],
+   "message_id": 3028,
+   "sent_at": "2026-12-21T02:48:19.073437+00:00",
+   "sha256": "8660d9dc508ae76b7562a6a5166a5fd6ea8f22e0d3d4af612ccea9cd6301b592"
+  },
+  "3033": {
+   "person": "裴珠泫",
+   "styleTags": [
+    "抹胸",
+    "肩颈线条",
+    "近景"
+   ],
+   "message_id": 3029,
+   "sent_at": "2026-12-21T02:49:16.640716+00:00",
+   "sha256": "19089b65b57ce5e535193622df32325629245531289a09f99ebc8ac1e5a01e6f"
+  },
+  "3034": {
+   "person": "裴珠泫",
+   "styleTags": [
+    "蕾丝",
+    "露腰",
+    "牛仔短裤",
+    "海边"
+   ],
+   "message_id": 3030,
+   "sent_at": "2026-12-21T02:49:16.640716+00:00",
+   "sha256": "891f49c2d2cbd9207eaf230171cdc7d57f006d9dec84a5285730020e3cc6a526"
+  },
+  "3035": {
+   "person": "裴珠泫",
+   "styleTags": [
+    "抹胸",
+    "肩颈线条"
+   ],
+   "message_id": 3031,
+   "sent_at": "2026-12-21T02:49:16.640716+00:00",
+   "sha256": "7ab31cb560cbfb84dc30014b56b78ef6e7d1830cc925b22f4a73980c6215f09e"
+  },
+  "3036": {
+   "person": "裴珠泫",
+   "styleTags": [
+    "吊带",
+    "长裙",
+    "肩颈线条"
+   ],
+   "message_id": 3032,
+   "sent_at": "2026-12-21T02:49:16.640716+00:00",
+   "sha256": "acdbbff8e9033a320195d0a633fd9b5907b97c56fe87808ba62e6ca681ee0af7"
+  },
+  "3037": {
+   "person": "裴珠泫",
+   "styleTags": [
+    "露腰",
+    "镂空",
+    "长裙"
+   ],
+   "message_id": 3033,
+   "sent_at": "2026-12-21T02:49:16.640716+00:00",
+   "sha256": "c7ab79be644473e52d11c47548470bbe234ce549f95f83b89248dd865911c6f1"
+  },
+  "3038": {
+   "person": "裴珠泫",
+   "styleTags": [
+    "薄纱",
+    "躺姿",
+    "腿部线条"
+   ],
+   "message_id": 3034,
+   "sent_at": "2026-12-21T02:49:16.640716+00:00",
+   "sha256": "9a0852a394e6fdcdb410d20e045dd62e0b266f420b67e6a1a1650cfb71921861"
+  },
+  "3039": {
+   "person": "朴敏英",
+   "styleTags": [
+    "蕾丝",
+    "吊带",
+    "坐姿"
+   ],
+   "message_id": 3035,
+   "sent_at": "2026-12-21T02:49:26.286942+00:00",
+   "sha256": "1a87dd4439bf1e329129a8ba5d4c21e44fc9fd8992831c9e0940d62ac6d9ec5c"
+  },
+  "3040": {
+   "person": "朴敏英",
+   "styleTags": [
+    "修身连衣裙",
+    "贴身",
+    "收腰"
+   ],
+   "message_id": 3036,
+   "sent_at": "2026-12-21T02:49:26.286942+00:00",
+   "sha256": "fc1fc399dfafd5679bd4307a51d20320d2879c3aa788a2beba2a58e285ef35cf"
+  },
+  "3041": {
+   "person": "朴敏英",
+   "styleTags": [
+    "迷你裙",
+    "露肩",
+    "腿部线条"
+   ],
+   "message_id": 3037,
+   "sent_at": "2026-12-21T02:49:26.286942+00:00",
+   "sha256": "25ead7f9fe66463dacfa75002a89ed78f2c8da41875087a5e40380d3b7d31fd8"
+  },
+  "3042": {
+   "person": "朴敏英",
+   "styleTags": [
+    "蕾丝",
+    "肩颈线条"
+   ],
+   "message_id": 3038,
+   "sent_at": "2026-12-21T02:49:26.286942+00:00",
+   "sha256": "f543aa4f5eae8c881a2c73c288bae279645ee222e0accba3c283998b3130dbdb"
+  },
+  "3043": {
+   "person": "李圣经",
+   "styleTags": [
+    "抹胸",
+    "露背",
+    "回眸"
+   ],
+   "message_id": 3039,
+   "sent_at": "2026-12-21T02:49:36.786409+00:00",
+   "sha256": "5a9e3393a752dcf62ba58f714f755d358959c93dba01535c21808a4021906c20"
+  },
+  "3044": {
+   "person": "李圣经",
+   "styleTags": [
+    "白衬衣",
+    "肩颈线条"
+   ],
+   "message_id": 3040,
+   "sent_at": "2026-12-21T02:49:36.786409+00:00",
+   "sha256": "6cfa226b8f0ea02bb1187692570efe71a49cf326daabdd8a01b019f6027ad779"
+  },
+  "3045": {
+   "person": "李圣经",
+   "styleTags": [
+    "日常",
+    "近景"
+   ],
+   "message_id": 3041,
+   "sent_at": "2026-12-21T02:49:36.786409+00:00",
+   "sha256": "11a87c9d2e93b00e612fc94d6a6cbcf0099e0add2b1d677afd239532ec9e9643"
+  },
+  "3046": {
+   "person": "李圣经",
+   "styleTags": [
+    "日常",
+    "全身"
+   ],
+   "message_id": 3042,
+   "sent_at": "2026-12-21T02:49:36.786409+00:00",
+   "sha256": "464999f250a133ad47ed4ad1d806ba15c3559f30d60a0d2d5b6c0340b6dd9a1e"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-21T02:27:30.842808+00:00"
+   "at": "2026-12-21T02:46:43.809751+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -34035,15 +34240,19 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-21T02:27:35.059825+00:00"
+   "at": "2026-12-21T02:48:23.194550+00:00"
   },
   "1369": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-21T02:27:39.132982+00:00"
+   "at": "2026-12-21T02:48:27.242851+00:00"
   },
   "2769": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-21T02:27:30.949566+00:00"
+   "at": "2026-12-21T02:46:43.882259+00:00"
+  },
+  "3031": {
+   "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
+   "at": "2026-12-21T02:48:03.607062+00:00"
   }
  }
 }
