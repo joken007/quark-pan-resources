@@ -35322,12 +35322,241 @@
    "message_id": 3142,
    "sent_at": "2026-12-21T04:02:10.033824+00:00",
    "sha256": "a14ffc8b8cb86af0f706c32d41e06d230e784c19c09eeaadeac997af351f4f15"
+  },
+  "3157": {
+   "person": "金智媛",
+   "styleTags": [
+    "抹胸",
+    "肩颈线条"
+   ],
+   "message_id": 3143,
+   "sent_at": "2026-12-21T04:19:03.957810+00:00",
+   "sha256": "cc72378fa81a289aec723edf4a7287a019164a0efc93ec35ed04378d3ff8b62f"
+  },
+  "3158": {
+   "person": "金智媛",
+   "styleTags": [
+    "缎面",
+    "吊带",
+    "修身连衣裙"
+   ],
+   "message_id": 3144,
+   "sent_at": "2026-12-21T04:19:03.957810+00:00",
+   "sha256": "d7bd98ea03c9e90b63846e4172d0705c4813e4f1d4d5257dd7f3999cae153607"
+  },
+  "3159": {
+   "person": "金智媛",
+   "styleTags": [
+    "露肩",
+    "吊带",
+    "沙发"
+   ],
+   "message_id": 3145,
+   "sent_at": "2026-12-21T04:19:03.957810+00:00",
+   "sha256": "b689694055b7de1b0cf5f2c49a081c61dc768a45a4dffce600080f5aa449fe0e"
+  },
+  "3160": {
+   "person": "金智媛",
+   "styleTags": [
+    "吊带",
+    "短裙",
+    "坐姿"
+   ],
+   "message_id": 3146,
+   "sent_at": "2026-12-21T04:19:03.957810+00:00",
+   "sha256": "78fd51e1ca6ea0cb95aaccf6f6fbc38088c7cb43222a9dfbf3635ee8d08b15b5"
+  },
+  "3161": {
+   "person": "金智媛",
+   "styleTags": [
+    "露肩",
+    "针织",
+    "肩颈线条"
+   ],
+   "message_id": 3147,
+   "sent_at": "2026-12-21T04:19:03.957810+00:00",
+   "sha256": "77802acf96dbe5e2d9cd0d4c1f08547b8200b7a653b3d1277d42262baaaf8518"
+  },
+  "3131": {
+   "person": "周也",
+   "styleTags": [
+    "吊带",
+    "长裙",
+    "肩颈线条"
+   ],
+   "message_id": 3148,
+   "sent_at": "2026-12-21T04:19:12.051209+00:00",
+   "sha256": "10d8079c36ea023e46ec69764d1a04199125a02f070bb723a1e5203d97fb1789"
+  },
+  "3147": {
+   "person": "金智秀",
+   "styleTags": [
+    "束身",
+    "抹胸",
+    "肩颈线条"
+   ],
+   "message_id": 3149,
+   "sent_at": "2026-12-21T04:19:21.805526+00:00",
+   "sha256": "2f65de2955368b3fac94ff6d41fad62a42081fd988087d2f96e91a8c93e3c776"
+  },
+  "3148": {
+   "person": "金智秀",
+   "styleTags": [
+    "抹胸",
+    "肩颈线条"
+   ],
+   "message_id": 3150,
+   "sent_at": "2026-12-21T04:19:21.805526+00:00",
+   "sha256": "b6a029047605f68b32818397f87d32157427089a34d9c359a875d5e856a30541"
+  },
+  "3149": {
+   "person": "金智秀",
+   "styleTags": [
+    "蕾丝",
+    "吊带",
+    "肩颈线条"
+   ],
+   "message_id": 3151,
+   "sent_at": "2026-12-21T04:19:21.805526+00:00",
+   "sha256": "29228b05bdb8fc17d1ac7ae57f959951149d79cea5235b2494c1f1a996ef51ad"
+  },
+  "3150": {
+   "person": "金智秀",
+   "styleTags": [
+    "吊带",
+    "缎面",
+    "躺姿"
+   ],
+   "message_id": 3152,
+   "sent_at": "2026-12-21T04:19:21.805526+00:00",
+   "sha256": "68d118e8f811150d35c9ec1552d26e970c8aba0cc3f0026157497aa0416f3614"
+  },
+  "3151": {
+   "person": "金智秀",
+   "styleTags": [
+    "白衬衣",
+    "牛仔裤",
+    "日常"
+   ],
+   "message_id": 3153,
+   "sent_at": "2026-12-21T04:19:21.805526+00:00",
+   "sha256": "f41fa816b3afc0271d63199f02f0413bdb8a4097452c99789cc2aaf4387c47c7"
+  },
+  "3152": {
+   "person": "Rosé",
+   "styleTags": [
+    "抹胸",
+    "长裙",
+    "肩颈线条"
+   ],
+   "message_id": 3154,
+   "sent_at": "2026-12-21T04:19:34.373185+00:00",
+   "sha256": "03fda281a0c86b26c5b1a82bf8d52f0efe8bc4c974c2b35cbf57e913aa897ab6"
+  },
+  "3153": {
+   "person": "Rosé",
+   "styleTags": [
+    "蕾丝",
+    "吊带",
+    "肩颈线条"
+   ],
+   "message_id": 3155,
+   "sent_at": "2026-12-21T04:19:34.373185+00:00",
+   "sha256": "d7c50853bed1eb77366ac07564c41fc34f90d0f4d9d3b8cca3f6dbdda54d08b1"
+  },
+  "3154": {
+   "person": "Rosé",
+   "styleTags": [
+    "吊带",
+    "蕾丝",
+    "缎面"
+   ],
+   "message_id": 3156,
+   "sent_at": "2026-12-21T04:19:34.373185+00:00",
+   "sha256": "fe77d31b8a364408d4b9daf6988c1c0fa6eeeaffb1da7b90bf5f98b22f14dfc8"
+  },
+  "3155": {
+   "person": "Rosé",
+   "styleTags": [
+    "迷你裙",
+    "短裙",
+    "腿部线条"
+   ],
+   "message_id": 3157,
+   "sent_at": "2026-12-21T04:19:34.373185+00:00",
+   "sha256": "77a59937cfe1501677b4f01aee412ad0679a3fa35ad0fcc26cd5b22d845c35e3"
+  },
+  "3156": {
+   "person": "Rosé",
+   "styleTags": [
+    "挂脖",
+    "近景",
+    "肩颈线条"
+   ],
+   "message_id": 3158,
+   "sent_at": "2026-12-21T04:19:34.373185+00:00",
+   "sha256": "d9fe8252d0b4308aeb037fcabc6749f93927bfedcd5e029fc5f6959cf1f3aff2"
+  },
+  "3162": {
+   "person": "金裕贞",
+   "styleTags": [
+    "吊带",
+    "缎面",
+    "躺姿"
+   ],
+   "message_id": 3159,
+   "sent_at": "2026-12-21T04:19:43.609292+00:00",
+   "sha256": "bbd5cbdecffb50b22c415f5905a4f9555054d94460edb8689a03b229967ef096"
+  },
+  "3163": {
+   "person": "金裕贞",
+   "styleTags": [
+    "吊带",
+    "迷你裙",
+    "腿部线条"
+   ],
+   "message_id": 3160,
+   "sent_at": "2026-12-21T04:19:43.609292+00:00",
+   "sha256": "3fb9109a08e5893a5ec669afebb066bdf3e235e50a8203d72c46ea84b7832a1e"
+  },
+  "3164": {
+   "person": "金裕贞",
+   "styleTags": [
+    "吊带",
+    "缎面",
+    "坐姿"
+   ],
+   "message_id": 3161,
+   "sent_at": "2026-12-21T04:19:43.609292+00:00",
+   "sha256": "ceaeb9688dc90e7b14a9f85fbe7cdcd4355d7e10d28675eb0d2faea2bfc389da"
+  },
+  "3165": {
+   "person": "金裕贞",
+   "styleTags": [
+    "露肩",
+    "长裙",
+    "肩颈线条"
+   ],
+   "message_id": 3162,
+   "sent_at": "2026-12-21T04:19:43.609292+00:00",
+   "sha256": "d1bcbc89f2c8c571c3efab76bcbe82228aed901072097da2594e450582b3dd25"
+  },
+  "3166": {
+   "person": "金裕贞",
+   "styleTags": [
+    "露肩",
+    "针织",
+    "日常"
+   ],
+   "message_id": 3163,
+   "sent_at": "2026-12-21T04:19:43.609292+00:00",
+   "sha256": "297a5361f7d2175c3d27a343de437916ecf2b3ce169d08f1dcc50eba75cabe1d"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-21T03:59:21.908846+00:00"
+   "at": "2026-12-21T04:18:06.574552+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -35335,19 +35564,15 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-21T03:59:26.099054+00:00"
+   "at": "2026-12-21T04:18:10.680787+00:00"
   },
   "1369": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-21T03:59:30.166877+00:00"
+   "at": "2026-12-21T04:18:14.727062+00:00"
   },
   "2769": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-21T03:59:21.996450+00:00"
-  },
-  "3131": {
-   "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
-   "at": "2026-12-21T04:01:03.681813+00:00"
+   "at": "2026-12-21T04:18:06.603993+00:00"
   }
  }
 }
