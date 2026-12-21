@@ -39870,12 +39870,210 @@
    "message_id": 3548,
    "sent_at": "2026-12-21T09:36:04.148324+00:00",
    "sha256": "91c53a15a159c1a7a7bcbe2ad9c90d852f03cb3cf53014df562acaffcfbab172"
+  },
+  "3549": {
+   "person": "Lisa",
+   "styleTags": [
+    "短裤",
+    "床边",
+    "腿部线条"
+   ],
+   "message_id": 3549,
+   "sent_at": "2026-12-21T10:11:39.851820+00:00",
+   "sha256": "a45cc2e26b23f28646881e6dde0ac9feb9daeb8811643bfad958641fe0129dcb"
+  },
+  "3562": {
+   "person": "Jennie",
+   "styleTags": [
+    "吊带",
+    "短裙",
+    "肩颈线条"
+   ],
+   "message_id": 3550,
+   "sent_at": "2026-12-21T10:11:48.945716+00:00",
+   "sha256": "fa22a1ae4f79280b7418d127baa1beb7d034ccf597b4e94ed9a209374c886876"
+  },
+  "3563": {
+   "person": "Jennie",
+   "styleTags": [
+    "露背",
+    "躺姿",
+    "贴身"
+   ],
+   "message_id": 3551,
+   "sent_at": "2026-12-21T10:11:48.945716+00:00",
+   "sha256": "048c6026092038b670354b4519f916b0ce90b260f1b5272c7fd24f7ed3958dfd"
+  },
+  "3564": {
+   "person": "Jennie",
+   "styleTags": [
+    "一字肩",
+    "迷你裙",
+    "肩颈线条"
+   ],
+   "message_id": 3552,
+   "sent_at": "2026-12-21T10:11:48.945716+00:00",
+   "sha256": "66ad22d089235c443047604025b93f7723b45df5c81a6c8d03c69a39bb88773d"
+  },
+  "3565": {
+   "person": "Jennie",
+   "styleTags": [
+    "露肩",
+    "短裙",
+    "肩颈线条"
+   ],
+   "message_id": 3553,
+   "sent_at": "2026-12-21T10:11:48.945716+00:00",
+   "sha256": "5f4983bae0c1e8f6bf24d91c8c38a33b5222be479becf5a4bb36e72dc774ba73"
+  },
+  "3566": {
+   "person": "金智秀",
+   "styleTags": [
+    "露肩",
+    "肩颈线条",
+    "杂志大片"
+   ],
+   "message_id": 3554,
+   "sent_at": "2026-12-21T10:11:57.353072+00:00",
+   "sha256": "5c949b79383853df055e15738abe1a1d5984aedd6348b87e1e018039c88aa873"
+  },
+  "3567": {
+   "person": "金智秀",
+   "styleTags": [
+    "迷你裙",
+    "过膝靴",
+    "贴身"
+   ],
+   "message_id": 3555,
+   "sent_at": "2026-12-21T10:11:57.353072+00:00",
+   "sha256": "7d1a86338ccc239fe33764fd638350178ab7a9cee0da0edf2c5ecb6e86bc83f8"
+  },
+  "3568": {
+   "person": "金智秀",
+   "styleTags": [
+    "泳装",
+    "湿发",
+    "自然笑"
+   ],
+   "message_id": 3556,
+   "sent_at": "2026-12-21T10:11:57.353072+00:00",
+   "sha256": "45ef52aa19fe3157f23b9b112c63f05ebcf59a450eecbe60c084bfd633eb5d61"
+  },
+  "3569": {
+   "person": "金智秀",
+   "styleTags": [
+    "针织",
+    "杂志大片",
+    "近景"
+   ],
+   "message_id": 3557,
+   "sent_at": "2026-12-21T10:11:57.353072+00:00",
+   "sha256": "d00e0812580556e52e9e43eed1f9362301592faf42be0080b2a61052fe71712e"
+  },
+  "3570": {
+   "person": "金智秀",
+   "styleTags": [
+    "长裙",
+    "贴身",
+    "暗调"
+   ],
+   "message_id": 3558,
+   "sent_at": "2026-12-21T10:11:57.353072+00:00",
+   "sha256": "4c22fbc8aea573a005046f1059c082700f39e211d896ee82db71e65a7e73396d"
+  },
+  "3571": {
+   "person": "金智秀",
+   "styleTags": [
+    "短裙",
+    "坐姿",
+    "花"
+   ],
+   "message_id": 3559,
+   "sent_at": "2026-12-21T10:11:57.353072+00:00",
+   "sha256": "b61f2936b050559daa63957613b5e79c4e508bc7987b7396f5dbf3dab88379b4"
+  },
+  "3572": {
+   "person": "裴珠泫",
+   "styleTags": [
+    "短裙",
+    "坐姿",
+    "眼镜"
+   ],
+   "message_id": 3560,
+   "sent_at": "2026-12-21T10:12:06.110087+00:00",
+   "sha256": "e8b78a0699abfc787d7db1182f2704e73c3ad63b19da35bc3ed5a1c3d14970c1"
+  },
+  "3573": {
+   "person": "裴珠泫",
+   "styleTags": [
+    "吊带",
+    "迷你裙",
+    "户外"
+   ],
+   "message_id": 3561,
+   "sent_at": "2026-12-21T10:12:06.110087+00:00",
+   "sha256": "7a67a67f5cb5eae12bdf796caf1dae77c1ad10f60ce6075cdd19de694a9c6030"
+  },
+  "3574": {
+   "person": "裴珠泫",
+   "styleTags": [
+    "贴身",
+    "近景",
+    "长发"
+   ],
+   "message_id": 3562,
+   "sent_at": "2026-12-21T10:12:06.110087+00:00",
+   "sha256": "24b8ab6aa56be3630b63534a602ab33981c821efe5f8d6ebdf444466a80a7a0c"
+  },
+  "3575": {
+   "person": "裴珠泫",
+   "styleTags": [
+    "近景",
+    "长发",
+    "清透淡妆"
+   ],
+   "message_id": 3563,
+   "sent_at": "2026-12-21T10:12:06.110087+00:00",
+   "sha256": "2e1d7b061726265f3bff6097ec94ab026e47501dba7c4ce10df8e187b3565397"
+  },
+  "3576": {
+   "person": "安宥真",
+   "styleTags": [
+    "白衬衣",
+    "短发",
+    "近景"
+   ],
+   "message_id": 3564,
+   "sent_at": "2026-12-21T10:12:14.666659+00:00",
+   "sha256": "8977f8442c538498ba6bc378af7db2f7d77bb15b73cc7b8cc555ef306d58bd95"
+  },
+  "3577": {
+   "person": "安宥真",
+   "styleTags": [
+    "短款上衣",
+    "露腰",
+    "牛仔裤"
+   ],
+   "message_id": 3565,
+   "sent_at": "2026-12-21T10:12:14.666659+00:00",
+   "sha256": "952714d68bc10156fbeb69772b341d2d3dc930fc91de77ac925a5427e3a4e68c"
+  },
+  "3578": {
+   "person": "安宥真",
+   "styleTags": [
+    "吊带",
+    "湿发",
+    "近景"
+   ],
+   "message_id": 3566,
+   "sent_at": "2026-12-21T10:12:14.666659+00:00",
+   "sha256": "ea2e2624dc3563b416e3f293e826a7b34dfece553ee5dc291f4c194a2e9be039"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-21T09:35:16.357282+00:00"
+   "at": "2026-12-21T10:11:24.073253+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -39883,19 +40081,15 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-21T09:35:20.587667+00:00"
+   "at": "2026-12-21T10:11:28.209205+00:00"
   },
   "1369": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-21T09:35:24.680218+00:00"
+   "at": "2026-12-21T10:11:32.277506+00:00"
   },
   "2769": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-21T09:35:16.466601+00:00"
-  },
-  "3549": {
-   "error": "UnidentifiedImageError: cannot identify image file <_io.BytesIO object at 0x7f018fbdcef0>",
-   "at": "2026-12-21T09:35:34.262150+00:00"
+   "at": "2026-12-21T10:11:24.118780+00:00"
   }
  }
 }
