@@ -68147,12 +68147,227 @@
    "message_id": 6197,
    "sent_at": "2026-12-22T23:21:16.789580+00:00",
    "sha256": "e758164bbd769322c6709fe715bd812d3c379a99361003ed4439751d075e9429"
+  },
+  "6122": {
+   "person": "田曦薇",
+   "styleTags": [
+    "露背",
+    "回眸",
+    "肩颈线条"
+   ],
+   "message_id": 6198,
+   "sent_at": "2026-12-22T23:39:00.779463+00:00",
+   "sha256": "9650df649c7a0a99cde0463821149b12c5e861bf6ccd3ba41913adae6c9379c5"
+  },
+  "6124": {
+   "person": "田曦薇",
+   "styleTags": [
+    "抹胸",
+    "近景",
+    "肩颈线条"
+   ],
+   "message_id": 6199,
+   "sent_at": "2026-12-22T23:39:00.779463+00:00",
+   "sha256": "597ba32e9c2893d54bf6d3de2255061fe696342c986c8b7d1950c78afb1d510e"
+  },
+  "6125": {
+   "person": "田曦薇",
+   "styleTags": [
+    "长裙",
+    "薄纱",
+    "户外",
+    "花"
+   ],
+   "message_id": 6200,
+   "sent_at": "2026-12-22T23:39:00.779463+00:00",
+   "sha256": "348c9cb6dfa893ab57a3fd83721c10c51bbc9eb507f0c931205b14a3a02899b8"
+  },
+  "6126": {
+   "person": "田曦薇",
+   "styleTags": [
+    "吊带",
+    "近景",
+    "肩颈线条"
+   ],
+   "message_id": 6201,
+   "sent_at": "2026-12-22T23:39:00.779463+00:00",
+   "sha256": "356196763aafe5485aa67c805b9c47d93252508a3391cc41d1803c12e44c0e8c"
+  },
+  "6113": {
+   "person": "孟子义",
+   "styleTags": [
+    "抹胸",
+    "露背",
+    "回眸",
+    "肩颈线条"
+   ],
+   "message_id": 6202,
+   "sent_at": "2026-12-22T23:40:36.875709+00:00",
+   "sha256": "59871aeaddd4f34f79ba1cce8fa842223b1153a71656f28f950a426797283f7e"
+  },
+  "6114": {
+   "person": "孟子义",
+   "styleTags": [
+    "吊带",
+    "近景",
+    "肩颈线条"
+   ],
+   "message_id": 6203,
+   "sent_at": "2026-12-22T23:40:36.875709+00:00",
+   "sha256": "1fdee83d643afe638087a46f34fadfe7292a60a222b83a9c8bc95bedb04edebc"
+  },
+  "6115": {
+   "person": "孟子义",
+   "styleTags": [
+    "迷你裙",
+    "挂脖",
+    "腿部线条",
+    "舞台"
+   ],
+   "message_id": 6204,
+   "sent_at": "2026-12-22T23:40:36.875709+00:00",
+   "sha256": "ba6b4d2f9e79a157694361e0eb71f79637e49f692d83411ab7062bdd854402f9"
+  },
+  "6116": {
+   "person": "孟子义",
+   "styleTags": [
+    "近景",
+    "长发",
+    "古装"
+   ],
+   "message_id": 6205,
+   "sent_at": "2026-12-22T23:40:36.875709+00:00",
+   "sha256": "8a0663eb26153bfbd8ec9568770038d9fb7567ed116b3449be381c89843d4df8"
+  },
+  "6117": {
+   "person": "孟子义",
+   "styleTags": [
+    "抹胸",
+    "近景",
+    "肩颈线条"
+   ],
+   "message_id": 6206,
+   "sent_at": "2026-12-22T23:40:36.875709+00:00",
+   "sha256": "5f663151e22876626f1db4498917e1137b5fce5e577ca976eefb42de0cc5b661"
+  },
+  "6118": {
+   "person": "王楚然",
+   "styleTags": [
+    "抹胸",
+    "长裙",
+    "全身",
+    "留白"
+   ],
+   "message_id": 6207,
+   "sent_at": "2026-12-22T23:40:47.893397+00:00",
+   "sha256": "d9e6362c84665ed6e24ce47ac1bd0d111f0e866670a33d3b83bcff1111ef543d"
+  },
+  "6119": {
+   "person": "王楚然",
+   "styleTags": [
+    "吊带",
+    "近景",
+    "肩颈线条"
+   ],
+   "message_id": 6208,
+   "sent_at": "2026-12-22T23:40:47.893397+00:00",
+   "sha256": "1776b8cfa0cda9c15ec2dc8f9c581fbe860ec742e8b09a45e5011375b9a9a4e8"
+  },
+  "6120": {
+   "person": "王楚然",
+   "styleTags": [
+    "吊带",
+    "短裙",
+    "沙发",
+    "腿部线条"
+   ],
+   "message_id": 6209,
+   "sent_at": "2026-12-22T23:40:47.893397+00:00",
+   "sha256": "5e47899b17f61e7e08b644b292de56283ceeda0da4dc5dbaf9a69d42303bfc48"
+  },
+  "6121": {
+   "person": "王楚然",
+   "styleTags": [
+    "抹胸",
+    "近景",
+    "肩颈线条"
+   ],
+   "message_id": 6210,
+   "sent_at": "2026-12-22T23:40:47.893397+00:00",
+   "sha256": "c7cda69e8171831378735ecaf99fc8a79db4b3e8618468a40888bc63905749ef"
+  },
+  "6132": {
+   "person": "王楚然",
+   "styleTags": [
+    "蕾丝",
+    "坐姿",
+    "肩颈线条",
+    "夜晚"
+   ],
+   "message_id": 6211,
+   "sent_at": "2026-12-22T23:40:47.893397+00:00",
+   "sha256": "c8e7d51ec58ada46973a36b0da1fed886af6551a663baf66860e5bfed4c540aa"
+  },
+  "6127": {
+   "person": "赵今麦",
+   "styleTags": [
+    "短发",
+    "日常",
+    "近景"
+   ],
+   "message_id": 6212,
+   "sent_at": "2026-12-22T23:41:05.596997+00:00",
+   "sha256": "60b09e9ee9c8ace5e79e06eda4cd74ce41f2eb004b9006383743d9973d32d6b2"
+  },
+  "6128": {
+   "person": "赵今麦",
+   "styleTags": [
+    "无袖",
+    "侧脸",
+    "杂志大片"
+   ],
+   "message_id": 6213,
+   "sent_at": "2026-12-22T23:41:05.596997+00:00",
+   "sha256": "23bea56d71c7ab041b5ce5e30f46f5fd92c8d155f8b4331d4f6b6b9dc72d7238"
+  },
+  "6129": {
+   "person": "赵今麦",
+   "styleTags": [
+    "白衬衣",
+    "全身",
+    "留白"
+   ],
+   "message_id": 6214,
+   "sent_at": "2026-12-22T23:41:05.596997+00:00",
+   "sha256": "bd0fc65dcb129641a5bf3259c66f9817fc83fab8305c3810da6900dea22dbab7"
+  },
+  "6130": {
+   "person": "赵今麦",
+   "styleTags": [
+    "白衬衣",
+    "坐姿",
+    "腿部线条"
+   ],
+   "message_id": 6215,
+   "sent_at": "2026-12-22T23:41:05.596997+00:00",
+   "sha256": "e9118017c7a15f7110ba126a9a6eb09369c198ea24af75f9ab31474c6e2cccbe"
+  },
+  "6131": {
+   "person": "赵今麦",
+   "styleTags": [
+    "无袖",
+    "坐姿",
+    "近景"
+   ],
+   "message_id": 6216,
+   "sent_at": "2026-12-22T23:41:05.596997+00:00",
+   "sha256": "7febe853c2d2fa52fbe6554667f71f01341c391cfca7fb7cfd1f5af4cf5fadf0"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-22T23:19:11.531139+00:00"
+   "at": "2026-12-22T23:37:44.508741+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -68160,31 +68375,35 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-22T23:19:15.720063+00:00"
+   "at": "2026-12-22T23:37:48.710957+00:00"
   },
   "1369": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-22T23:19:19.802364+00:00"
+   "at": "2026-12-22T23:39:04.860254+00:00"
   },
   "2769": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-22T23:19:11.617452+00:00"
+   "at": "2026-12-22T23:37:44.581723+00:00"
   },
   "4014": {
    "error": "HTTPError: HTTP Error 404: Not Found",
-   "at": "2026-12-22T23:19:23.965527+00:00"
+   "at": "2026-12-22T23:39:08.952465+00:00"
   },
   "5514": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-22T23:19:28.087001+00:00"
+   "at": "2026-12-22T23:39:13.112627+00:00"
   },
   "6029": {
    "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 32-37: ordinal not in range(128)",
-   "at": "2026-12-22T23:19:32.123041+00:00"
+   "at": "2026-12-22T23:39:17.155316+00:00"
   },
   "6046": {
    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>",
-   "at": "2026-12-22T23:19:37.158509+00:00"
+   "at": "2026-12-22T23:39:22.192672+00:00"
+  },
+  "6123": {
+   "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
+   "at": "2026-12-22T23:38:52.020329+00:00"
   }
  }
 }
