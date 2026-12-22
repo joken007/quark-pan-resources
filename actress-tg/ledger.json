@@ -60226,12 +60226,143 @@
    "message_id": 5473,
    "sent_at": "2026-12-22T12:53:37.543856+00:00",
    "sha256": "110269d0ef768306f59538c81d5101df4ce56d5365a89ee99a94422a9f88ceaa"
+  },
+  "5386": {
+   "person": "关晓彤",
+   "styleTags": [
+    "镂空",
+    "露肩",
+    "肩颈线条"
+   ],
+   "message_id": 5474,
+   "sent_at": "2026-12-22T13:06:45.474847+00:00",
+   "sha256": "fcc84ee1f6827f3db953b185f7bdf88353264e0a366bf0930c10794ace25e733"
+  },
+  "5387": {
+   "person": "关晓彤",
+   "styleTags": [
+    "抹胸",
+    "短裙",
+    "肩颈线条"
+   ],
+   "message_id": 5475,
+   "sent_at": "2026-12-22T13:06:45.474847+00:00",
+   "sha256": "bf5f5584c853b0f2dc7fde08a09f1923b3c81e554dbae7087879dd14c7765e16"
+  },
+  "5388": {
+   "person": "关晓彤",
+   "styleTags": [
+    "吊带",
+    "肩颈线条"
+   ],
+   "message_id": 5476,
+   "sent_at": "2026-12-22T13:06:45.474847+00:00",
+   "sha256": "ee3b8fc776be4c4ff36a2214f60bbfcf4b646255fa7d9963e056ab8d16a52d98"
+  },
+  "5389": {
+   "person": "关晓彤",
+   "styleTags": [
+    "单肩",
+    "短裙",
+    "肩颈线条"
+   ],
+   "message_id": 5477,
+   "sent_at": "2026-12-22T13:06:45.474847+00:00",
+   "sha256": "49d3c50d3b6ca25ce7168d339d46ad19481b000d2adccf5406167008795332cd"
+  },
+  "5390": {
+   "person": "关晓彤",
+   "styleTags": [
+    "薄纱",
+    "肩颈线条",
+    "近景"
+   ],
+   "message_id": 5478,
+   "sent_at": "2026-12-22T13:06:45.474847+00:00",
+   "sha256": "2ad778c2cbcec4bdcefd58ccfbaf84e3b55eb5740cdf82a31c10b9024b40ac2c"
+  },
+  "5391": {
+   "person": "祝绪丹",
+   "styleTags": [
+    "迷你裙",
+    "腿部线条",
+    "长发"
+   ],
+   "message_id": 5479,
+   "sent_at": "2026-12-22T13:06:58.548237+00:00",
+   "sha256": "746ff8601a00a7be0bfa3a7132afd1c8538b17eb5ce9b8981a0731b218f142b4"
+  },
+  "5392": {
+   "person": "祝绪丹",
+   "styleTags": [
+    "露肩",
+    "长裙",
+    "户外"
+   ],
+   "message_id": 5480,
+   "sent_at": "2026-12-22T13:06:58.548237+00:00",
+   "sha256": "e249e966e018517573e63f882bc5934c4cde1de6b0fd699a4cb68016ba755a27"
+  },
+  "5393": {
+   "person": "祝绪丹",
+   "styleTags": [
+    "日常",
+    "户外",
+    "全身"
+   ],
+   "message_id": 5481,
+   "sent_at": "2026-12-22T13:06:58.548237+00:00",
+   "sha256": "76a7dff18d193d57d778125d3c15e466353ab85606c31bae2f30866db4fa8dbc"
+  },
+  "5394": {
+   "person": "欧阳娜娜",
+   "styleTags": [
+    "针织",
+    "户外",
+    "回眸"
+   ],
+   "message_id": 5482,
+   "sent_at": "2026-12-22T13:07:06.810966+00:00",
+   "sha256": "7aa016d873cd95a56a781b8b23f0bf239db0a5692482525db12921aed495aeb2"
+  },
+  "5395": {
+   "person": "张子枫",
+   "styleTags": [
+    "短发",
+    "迷你裙",
+    "腿部线条"
+   ],
+   "message_id": 5483,
+   "sent_at": "2026-12-22T13:07:19.991321+00:00",
+   "sha256": "7781f45fe4e20172598a2b033edecabe2f481b84442884d557bd9dba7474fe9b"
+  },
+  "5396": {
+   "person": "张子枫",
+   "styleTags": [
+    "露肩",
+    "长裙",
+    "海边"
+   ],
+   "message_id": 5484,
+   "sent_at": "2026-12-22T13:07:19.991321+00:00",
+   "sha256": "64e1965986c46dfef47bce438e2984727d03db79201998bdcc8befca27dbdf40"
+  },
+  "5397": {
+   "person": "张子枫",
+   "styleTags": [
+    "蕾丝",
+    "坐姿",
+    "肩颈线条"
+   ],
+   "message_id": 5485,
+   "sent_at": "2026-12-22T13:07:19.991321+00:00",
+   "sha256": "c202e2da4a85abc0e7a382bc4e941b71df9d2c8dbdcf7574dee0e52ad5192999"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-22T12:52:43.622862+00:00"
+   "at": "2026-12-22T13:06:08.904790+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -60239,19 +60370,19 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-22T12:52:47.775237+00:00"
+   "at": "2026-12-22T13:06:13.100672+00:00"
   },
   "1369": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-22T12:52:51.865988+00:00"
+   "at": "2026-12-22T13:06:17.175208+00:00"
   },
   "2769": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-22T12:52:43.665212+00:00"
+   "at": "2026-12-22T13:06:08.981684+00:00"
   },
   "4014": {
    "error": "HTTPError: HTTP Error 404: Not Found",
-   "at": "2026-12-22T12:52:56.016550+00:00"
+   "at": "2026-12-22T13:06:21.291387+00:00"
   }
  }
 }
