@@ -59218,12 +59218,234 @@
    "message_id": 5383,
    "sent_at": "2026-12-22T11:34:17.966537+00:00",
    "sha256": "0321f7dfe5d7551a3c92b5397f3be20fb8ecc6ef57d5d3badcf9af1c41a2daf3"
+  },
+  "5296": {
+   "person": "Jennie",
+   "styleTags": [
+    "近景",
+    "肩颈线条",
+    "长发"
+   ],
+   "message_id": 5384,
+   "sent_at": "2026-12-22T11:47:33.166921+00:00",
+   "sha256": "4021799e8018c4bec8d6b7b0c524eefa179a3f523d5f0c7a744acf189f8b7f32"
+  },
+  "5297": {
+   "person": "Jennie",
+   "styleTags": [
+    "露肩",
+    "回眸",
+    "肩颈线条"
+   ],
+   "message_id": 5385,
+   "sent_at": "2026-12-22T11:47:33.166921+00:00",
+   "sha256": "3452fdbaa1225bc52a09877db551af7bf6288e39fa42e9aebeece6a8c07c260c"
+  },
+  "5298": {
+   "person": "Jennie",
+   "styleTags": [
+    "吊带",
+    "肩颈线条",
+    "近景"
+   ],
+   "message_id": 5386,
+   "sent_at": "2026-12-22T11:47:33.166921+00:00",
+   "sha256": "2a50249a195322a4ab2bd3d1ba7d251130533ce2aa3ef8db68d161f756baa554"
+  },
+  "5299": {
+   "person": "Jennie",
+   "styleTags": [
+    "CK内衣",
+    "内衣广告",
+    "吊带",
+    "躺姿",
+    "肩颈线条"
+   ],
+   "message_id": 5387,
+   "sent_at": "2026-12-22T11:47:33.166921+00:00",
+   "sha256": "9a0fa8378bfddc2ff51abc97e30f78d433befaa745dc034d2c6a6ca030b38420"
+  },
+  "5300": {
+   "person": "Jennie",
+   "styleTags": [
+    "抹胸",
+    "肩颈线条",
+    "坐姿"
+   ],
+   "message_id": 5388,
+   "sent_at": "2026-12-22T11:47:33.166921+00:00",
+   "sha256": "0bbcf14ec11adffc7560bfb31ee27c0fea1712efb88193c8864f90b0f2cf9eea"
+  },
+  "5301": {
+   "person": "Jennie",
+   "styleTags": [
+    "近景",
+    "肩颈线条",
+    "躺姿"
+   ],
+   "message_id": 5389,
+   "sent_at": "2026-12-22T11:47:33.166921+00:00",
+   "sha256": "864edf267f0953ab47526b5b5e39d7ae345d1c947916aabf78af376b95af2fd1"
+  },
+  "5302": {
+   "person": "权恩妃",
+   "styleTags": [
+    "针织",
+    "回眸",
+    "长发"
+   ],
+   "message_id": 5390,
+   "sent_at": "2026-12-22T11:47:41.938203+00:00",
+   "sha256": "4ad881abce2df378fd3ffd12603db90eac15f26dcf75ad72bff54c7587e3525e"
+  },
+  "5303": {
+   "person": "权恩妃",
+   "styleTags": [
+    "近景",
+    "肩颈线条"
+   ],
+   "message_id": 5391,
+   "sent_at": "2026-12-22T11:47:41.938203+00:00",
+   "sha256": "ea36712e47326518fd77a7c0d0a6cfcfe2568656cc2aab846e271062ceb6b8f8"
+  },
+  "5304": {
+   "person": "权恩妃",
+   "styleTags": [
+    "近景",
+    "贴身",
+    "肩颈线条"
+   ],
+   "message_id": 5392,
+   "sent_at": "2026-12-22T11:47:41.938203+00:00",
+   "sha256": "e5298c9c6000557ef0ccac9ae7755cc51a7a65840e14ca56369c4d504f083b30"
+  },
+  "5305": {
+   "person": "权恩妃",
+   "styleTags": [
+    "舞台",
+    "缎面"
+   ],
+   "message_id": 5393,
+   "sent_at": "2026-12-22T11:47:41.938203+00:00",
+   "sha256": "76fc6f1b602259ce546132750cc61a64cc2279f09af902b35e4693d92fa802f5"
+  },
+  "5306": {
+   "person": "权恩妃",
+   "styleTags": [
+    "亮片",
+    "贴身",
+    "长裙"
+   ],
+   "message_id": 5394,
+   "sent_at": "2026-12-22T11:47:41.938203+00:00",
+   "sha256": "a52939567dc93e7e53f834a8614a757d44345f6af03cc7a8d2b94cdbcaed1f62"
+  },
+  "5307": {
+   "person": "金雪炫",
+   "styleTags": [
+    "露腰",
+    "短款上衣",
+    "牛仔裤"
+   ],
+   "message_id": 5395,
+   "sent_at": "2026-12-22T11:47:48.672138+00:00",
+   "sha256": "e1bf3fa782c373dbd9bba27958b3526926d70b758c6979ddaf87e608b4a5464b"
+  },
+  "5308": {
+   "person": "金雪炫",
+   "styleTags": [
+    "衬衫",
+    "回眸",
+    "留白"
+   ],
+   "message_id": 5396,
+   "sent_at": "2026-12-22T11:47:48.672138+00:00",
+   "sha256": "23d611e5fa58fbcfc697781478de9488ad5e43bc97fb3514d8763cc869fe502c"
+  },
+  "5309": {
+   "person": "金雪炫",
+   "styleTags": [
+    "泳装",
+    "露腰",
+    "海边",
+    "湿发"
+   ],
+   "message_id": 5397,
+   "sent_at": "2026-12-22T11:47:48.672138+00:00",
+   "sha256": "cc421c28d8188f9c2e294f561e62c7af1f6f3701fef4daaecf40481cdbda01c7"
+  },
+  "5310": {
+   "person": "金雪炫",
+   "styleTags": [
+    "挂脖",
+    "露肩",
+    "肩颈线条",
+    "自然笑"
+   ],
+   "message_id": 5398,
+   "sent_at": "2026-12-22T11:47:48.672138+00:00",
+   "sha256": "8da854bee3d8e9b07bca7bd8d983368fd74a9224084d7e15c4701d11f0c058d6"
+  },
+  "5311": {
+   "person": "金雪炫",
+   "styleTags": [
+    "格纹",
+    "长裙",
+    "户外",
+    "自然笑"
+   ],
+   "message_id": 5399,
+   "sent_at": "2026-12-22T11:47:48.672138+00:00",
+   "sha256": "04fdbb0f4937ec70fc0909fec6faecdbc261d7d0adc270f55fc55fe2b3ec1de1"
+  },
+  "5312": {
+   "person": "韩素希",
+   "styleTags": [
+    "牛仔外套",
+    "户外",
+    "回眸"
+   ],
+   "message_id": 5400,
+   "sent_at": "2026-12-22T11:47:57.449100+00:00",
+   "sha256": "75bc0e846d0370c40816410a3f847b3f1044eb95d976f1e2760858aae330befb"
+  },
+  "5313": {
+   "person": "韩素希",
+   "styleTags": [
+    "近景",
+    "回眸",
+    "夜晚"
+   ],
+   "message_id": 5401,
+   "sent_at": "2026-12-22T11:47:57.449100+00:00",
+   "sha256": "cfc67d57cc44756b88fb8b3f8e2c44ed4166dadd2f0121d0f1bd17b13aa452a3"
+  },
+  "5314": {
+   "person": "韩素希",
+   "styleTags": [
+    "近景",
+    "肩颈线条"
+   ],
+   "message_id": 5402,
+   "sent_at": "2026-12-22T11:47:57.449100+00:00",
+   "sha256": "47a19c5dbbdc1442442a42b58691b17d83eef93712573533eca7c41be2dd30d7"
+  },
+  "5315": {
+   "person": "韩素希",
+   "styleTags": [
+    "吊带",
+    "肩颈线条",
+    "近景"
+   ],
+   "message_id": 5403,
+   "sent_at": "2026-12-22T11:47:57.449100+00:00",
+   "sha256": "b9d6be89bbd41bdc8a266289ac1d180dd042b497907b2d75c1dbc9d75186897e"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-22T11:33:22.487503+00:00"
+   "at": "2026-12-22T11:47:11.540529+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -59231,19 +59453,19 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-22T11:33:26.699936+00:00"
+   "at": "2026-12-22T11:47:15.696055+00:00"
   },
   "1369": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-22T11:33:30.790108+00:00"
+   "at": "2026-12-22T11:47:19.767345+00:00"
   },
   "2769": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-22T11:33:22.564936+00:00"
+   "at": "2026-12-22T11:47:11.602782+00:00"
   },
   "4014": {
    "error": "HTTPError: HTTP Error 404: Not Found",
-   "at": "2026-12-22T11:33:34.915846+00:00"
+   "at": "2026-12-22T11:47:23.914417+00:00"
   }
  }
 }
