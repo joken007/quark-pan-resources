@@ -67278,12 +67278,221 @@
    "message_id": 6118,
    "sent_at": "2026-12-22T22:18:47.861517+00:00",
    "sha256": "4c1780fc4905ab071fcbf03199772b102d9354b02e35c96536d248cf95eec298"
+  },
+  "6033": {
+   "person": "杨超越",
+   "styleTags": [
+    "抹胸",
+    "露肩",
+    "肩颈线条"
+   ],
+   "message_id": 6119,
+   "sent_at": "2026-12-22T22:32:25.855359+00:00",
+   "sha256": "bb94b83746648ddfee072c05bd9a9d6eb76cb6ef9a29a433088442e220597822"
+  },
+  "6034": {
+   "person": "杨超越",
+   "styleTags": [
+    "针织",
+    "车内",
+    "近景"
+   ],
+   "message_id": 6120,
+   "sent_at": "2026-12-22T22:32:25.855359+00:00",
+   "sha256": "b4f3abb7a3ac579f38b881dfd5dc4083dc393d2bec71839937a49abcbc6c672f"
+  },
+  "6035": {
+   "person": "杨超越",
+   "styleTags": [
+    "露肩",
+    "肩颈线条",
+    "近景"
+   ],
+   "message_id": 6121,
+   "sent_at": "2026-12-22T22:32:25.855359+00:00",
+   "sha256": "d9dab135475ee7352186aca80fefc9b17ecfdc11758e819f2e2978c8f2f7affa"
+  },
+  "6036": {
+   "person": "杨超越",
+   "styleTags": [
+    "短裙",
+    "腿部线条",
+    "户外"
+   ],
+   "message_id": 6122,
+   "sent_at": "2026-12-22T22:32:25.855359+00:00",
+   "sha256": "ca416ad6c04cc2fbb31fe86d3b36edf6d395e052d697d843a5d3d55ee87f94c9"
+  },
+  "6037": {
+   "person": "杨超越",
+   "styleTags": [
+    "近景",
+    "长发",
+    "室内"
+   ],
+   "message_id": 6123,
+   "sent_at": "2026-12-22T22:32:25.855359+00:00",
+   "sha256": "962962b3cdcabc7d07c0ccc758a63689f5ba800117261396600fad48fb15bb53"
+  },
+  "6038": {
+   "person": "杨超越",
+   "styleTags": [
+    "短裙",
+    "腿部线条",
+    "坐姿"
+   ],
+   "message_id": 6124,
+   "sent_at": "2026-12-22T22:32:25.855359+00:00",
+   "sha256": "f2843501ab6f0b9c6b25906a4936d0edff4b7dbb711ffc0387fea5b4cdb80926"
+  },
+  "6039": {
+   "person": "宋雨琦",
+   "styleTags": [
+    "抹胸",
+    "露肩",
+    "肩颈线条"
+   ],
+   "message_id": 6125,
+   "sent_at": "2026-12-22T22:32:49.149487+00:00",
+   "sha256": "f815e72ce03da20c75173e357c5c1f3befca0d56af1707d2af6e2ed9f311e2ef"
+  },
+  "6040": {
+   "person": "宋雨琦",
+   "styleTags": [
+    "露肩",
+    "露腰",
+    "短款上衣"
+   ],
+   "message_id": 6126,
+   "sent_at": "2026-12-22T22:32:49.149487+00:00",
+   "sha256": "408d667d8645f34ad9eef9edcad03511d43d549956a28b2cd02bcf409da08853"
+  },
+  "6041": {
+   "person": "宋雨琦",
+   "styleTags": [
+    "吊带",
+    "床边",
+    "躺姿"
+   ],
+   "message_id": 6127,
+   "sent_at": "2026-12-22T22:32:49.149487+00:00",
+   "sha256": "c897d92d67ae9afea5c56d222f8e818338b79bee2e99eafed4345bd88f1bea80"
+  },
+  "6042": {
+   "person": "宋雨琦",
+   "styleTags": [
+    "白T恤",
+    "日常",
+    "近景"
+   ],
+   "message_id": 6128,
+   "sent_at": "2026-12-22T22:32:49.149487+00:00",
+   "sha256": "626bd50b5a74d0386551176df2b2e3cf7aa45f67ce4fb2b9c2e557b5c4546dfb"
+  },
+  "6043": {
+   "person": "鞠婧祎",
+   "styleTags": [
+    "吊带",
+    "肩颈线条",
+    "夜晚"
+   ],
+   "message_id": 6129,
+   "sent_at": "2026-12-22T22:33:03.659605+00:00",
+   "sha256": "7fee16b736fff4e45103232620a36bf8312f692f04a098dfd41e3846ab515c77"
+  },
+  "6044": {
+   "person": "鞠婧祎",
+   "styleTags": [
+    "露肩",
+    "吊带",
+    "肩颈线条"
+   ],
+   "message_id": 6130,
+   "sent_at": "2026-12-22T22:33:03.659605+00:00",
+   "sha256": "a5a8c9908677d4857c39b67c8b8ff9dcdaa7a4a76f79cab17921ff846e1249ec"
+  },
+  "6045": {
+   "person": "鞠婧祎",
+   "styleTags": [
+    "迷你裙",
+    "肩颈线条",
+    "夜晚"
+   ],
+   "message_id": 6131,
+   "sent_at": "2026-12-22T22:33:03.659605+00:00",
+   "sha256": "9974726684168978ac0defb86e99ab658992be89a809c71af4f9a9a9f1c9d3ff"
+  },
+  "6047": {
+   "person": "鞠婧祎",
+   "styleTags": [
+    "吊带",
+    "迷你裙",
+    "肩颈线条"
+   ],
+   "message_id": 6132,
+   "sent_at": "2026-12-22T22:33:03.659605+00:00",
+   "sha256": "07c80ba0861c09637c9ff7d60035e10b9143596d2315e23a9d9615320bfeded2"
+  },
+  "6048": {
+   "person": "刘亦菲",
+   "styleTags": [
+    "衬衫",
+    "户外",
+    "近景"
+   ],
+   "message_id": 6133,
+   "sent_at": "2026-12-22T22:33:16.460313+00:00",
+   "sha256": "1c9ab95dd6e1644486759d4468465d1056203eb45fffc970bfa96049c5f62d18"
+  },
+  "6049": {
+   "person": "刘亦菲",
+   "styleTags": [
+    "露肩",
+    "肩颈线条",
+    "束身"
+   ],
+   "message_id": 6134,
+   "sent_at": "2026-12-22T22:33:16.460313+00:00",
+   "sha256": "0eebc4904af9f0771a5efc288669dfb5d9138afe91f0b2e35336700832f4e783"
+  },
+  "6050": {
+   "person": "刘亦菲",
+   "styleTags": [
+    "吊带",
+    "海边",
+    "露背"
+   ],
+   "message_id": 6135,
+   "sent_at": "2026-12-22T22:33:16.460313+00:00",
+   "sha256": "032b562e0d49d963480c6b154f30813163189eef5db83dbcd0e0481ae522ae05"
+  },
+  "6051": {
+   "person": "刘亦菲",
+   "styleTags": [
+    "无袖",
+    "肩颈线条",
+    "近景"
+   ],
+   "message_id": 6136,
+   "sent_at": "2026-12-22T22:33:16.460313+00:00",
+   "sha256": "66f1ebd833b7d9a7f04c3e76d32e6e9f5e1997bfedbac92af7b7060f7d0f555d"
+  },
+  "6052": {
+   "person": "刘亦菲",
+   "styleTags": [
+    "露背",
+    "肩颈线条",
+    "回眸"
+   ],
+   "message_id": 6137,
+   "sent_at": "2026-12-22T22:33:16.460313+00:00",
+   "sha256": "75097c4c6ab198a5dd006fadca07452474f86edbb0df4bb7e566d9c62f0ecb30"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-22T22:18:00.841010+00:00"
+   "at": "2026-12-22T22:31:51.560090+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -67291,27 +67500,31 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-22T22:18:04.994855+00:00"
+   "at": "2026-12-22T22:31:55.864909+00:00"
   },
   "1369": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-22T22:18:09.062426+00:00"
+   "at": "2026-12-22T22:31:59.968343+00:00"
   },
   "2769": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-22T22:18:00.894767+00:00"
+   "at": "2026-12-22T22:31:51.686294+00:00"
   },
   "4014": {
    "error": "HTTPError: HTTP Error 404: Not Found",
-   "at": "2026-12-22T22:18:13.215190+00:00"
+   "at": "2026-12-22T22:32:04.129546+00:00"
   },
   "5514": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-22T22:18:17.290338+00:00"
+   "at": "2026-12-22T22:32:08.302584+00:00"
   },
   "6029": {
    "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 32-37: ordinal not in range(128)",
-   "at": "2026-12-22T22:18:42.562886+00:00"
+   "at": "2026-12-22T22:32:12.330716+00:00"
+  },
+  "6046": {
+   "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>",
+   "at": "2026-12-22T22:32:59.740375+00:00"
   }
  }
 }
