@@ -59104,12 +59104,126 @@
    "message_id": 5373,
    "sent_at": "2026-12-22T11:20:43.447575+00:00",
    "sha256": "a89450ffaa59cd118d0eb86e66266196a4cf9c25872686f90c34d98f43aa0e29"
+  },
+  "5286": {
+   "person": "任敏",
+   "styleTags": [
+    "贴身",
+    "针织",
+    "肩颈线条"
+   ],
+   "message_id": 5374,
+   "sent_at": "2026-12-22T11:33:47.136586+00:00",
+   "sha256": "0d7adf2befc80d14afc19e765032ed01cf52d9dea749002c19aab2512602b0a1"
+  },
+  "5287": {
+   "person": "任敏",
+   "styleTags": [
+    "吊带",
+    "躺姿",
+    "肩颈线条",
+    "眼镜"
+   ],
+   "message_id": 5375,
+   "sent_at": "2026-12-22T11:33:47.136586+00:00",
+   "sha256": "e51cea3832fac5c6ab132055fd08db0a9ac5bd8b975fe4109045369ee9ae7200"
+  },
+  "5288": {
+   "person": "任敏",
+   "styleTags": [
+    "吊带",
+    "迷你裙",
+    "腿部线条",
+    "户外"
+   ],
+   "message_id": 5376,
+   "sent_at": "2026-12-22T11:33:47.136586+00:00",
+   "sha256": "8966aa44704771572259586bc492dc7dbafc900ff806fc6b87bcde868f5af02a"
+  },
+  "5289": {
+   "person": "陈昊宇",
+   "styleTags": [
+    "挂脖",
+    "露肩",
+    "肩颈线条",
+    "修身连衣裙"
+   ],
+   "message_id": 5377,
+   "sent_at": "2026-12-22T11:34:00.696979+00:00",
+   "sha256": "58f8e369bba009b899f85bc83b439a9af6288614cc0bdbd8ad44359fd10a05ed"
+  },
+  "5290": {
+   "person": "陈昊宇",
+   "styleTags": [
+    "近景",
+    "皮革",
+    "肩颈线条"
+   ],
+   "message_id": 5378,
+   "sent_at": "2026-12-22T11:34:00.696979+00:00",
+   "sha256": "22d2bf70cf419e6928df41c14500ef9ac245a2ec5f1335532b2b8fc526fd4348"
+  },
+  "5291": {
+   "person": "张婧仪",
+   "styleTags": [
+    "抹胸",
+    "迷你裙",
+    "缎面",
+    "腿部线条"
+   ],
+   "message_id": 5379,
+   "sent_at": "2026-12-22T11:34:17.966537+00:00",
+   "sha256": "b0db503d0b4a7abef6ca13105496e07d10c43fb6218620e7d948c1cf6cab4ff0"
+  },
+  "5292": {
+   "person": "张婧仪",
+   "styleTags": [
+    "白衬衣",
+    "牛仔裤",
+    "坐姿"
+   ],
+   "message_id": 5380,
+   "sent_at": "2026-12-22T11:34:17.966537+00:00",
+   "sha256": "5feee4d413e2a2f91dfcb823644a94b58d050f75a877673e002788d7835d4acc"
+  },
+  "5293": {
+   "person": "张婧仪",
+   "styleTags": [
+    "抹胸",
+    "肩颈线条",
+    "缎面"
+   ],
+   "message_id": 5381,
+   "sent_at": "2026-12-22T11:34:17.966537+00:00",
+   "sha256": "2dee1fc4796c7552f9aad910e06dc98920de151d6a42c734a0e5efed84c286bb"
+  },
+  "5294": {
+   "person": "张婧仪",
+   "styleTags": [
+    "坐姿",
+    "腿部线条",
+    "日常"
+   ],
+   "message_id": 5382,
+   "sent_at": "2026-12-22T11:34:17.966537+00:00",
+   "sha256": "91cb44e31cc31c187460c61400f66deaba7ff28177473ea37f6dfa2cc401bc8b"
+  },
+  "5295": {
+   "person": "张婧仪",
+   "styleTags": [
+    "抹胸",
+    "肩颈线条",
+    "户外"
+   ],
+   "message_id": 5383,
+   "sent_at": "2026-12-22T11:34:17.966537+00:00",
+   "sha256": "0321f7dfe5d7551a3c92b5397f3be20fb8ecc6ef57d5d3badcf9af1c41a2daf3"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-22T11:20:00.730480+00:00"
+   "at": "2026-12-22T11:33:22.487503+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -59117,19 +59231,19 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-22T11:20:04.962887+00:00"
+   "at": "2026-12-22T11:33:26.699936+00:00"
   },
   "1369": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-22T11:20:09.030353+00:00"
+   "at": "2026-12-22T11:33:30.790108+00:00"
   },
   "2769": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-22T11:20:00.803080+00:00"
+   "at": "2026-12-22T11:33:22.564936+00:00"
   },
   "4014": {
    "error": "HTTPError: HTTP Error 404: Not Found",
-   "at": "2026-12-22T11:20:13.105410+00:00"
+   "at": "2026-12-22T11:33:34.915846+00:00"
   }
  }
 }
