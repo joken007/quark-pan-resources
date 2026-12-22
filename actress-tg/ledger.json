@@ -60357,12 +60357,223 @@
    "message_id": 5485,
    "sent_at": "2026-12-22T13:07:19.991321+00:00",
    "sha256": "c202e2da4a85abc0e7a382bc4e941b71df9d2c8dbdcf7574dee0e52ad5192999"
+  },
+  "5398": {
+   "person": "金智媛",
+   "styleTags": [
+    "日常",
+    "长发",
+    "肩颈线条"
+   ],
+   "message_id": 5486,
+   "sent_at": "2026-12-22T13:28:17.137404+00:00",
+   "sha256": "f97cd901f2fea341ea2d9b3953afb45116e2b7f59d154d7c47a7e7970a13d19e"
+  },
+  "5399": {
+   "person": "金智媛",
+   "styleTags": [
+    "单肩",
+    "肩颈线条",
+    "长发"
+   ],
+   "message_id": 5487,
+   "sent_at": "2026-12-22T13:28:17.137404+00:00",
+   "sha256": "4080419531642cfdd671e4efde34291a161578faf8c76f3b0ab21c316da2ca2b"
+  },
+  "5400": {
+   "person": "金智媛",
+   "styleTags": [
+    "无袖",
+    "肩颈线条",
+    "品牌广告大片"
+   ],
+   "message_id": 5488,
+   "sent_at": "2026-12-22T13:28:17.137404+00:00",
+   "sha256": "586847b8c2fb2a9f68bd5d7114828cc9ad160f313333e290919094629320df77"
+  },
+  "5401": {
+   "person": "金智媛",
+   "styleTags": [
+    "近景",
+    "长发"
+   ],
+   "message_id": 5489,
+   "sent_at": "2026-12-22T13:28:17.137404+00:00",
+   "sha256": "635cbdf53dd947787d0d11fdbcabea67173dda0173fefe7e8a397ddbe7cd50a7"
+  },
+  "5402": {
+   "person": "金智媛",
+   "styleTags": [
+    "露肩",
+    "碎花裙",
+    "肩颈线条"
+   ],
+   "message_id": 5490,
+   "sent_at": "2026-12-22T13:28:17.137404+00:00",
+   "sha256": "4760b9e882809dded81dbd7c166e5f7d8e204b9829deeb0745c6383323e6ec86"
+  },
+  "5403": {
+   "person": "赵美延",
+   "styleTags": [
+    "近景",
+    "吊带",
+    "肩颈线条"
+   ],
+   "message_id": 5491,
+   "sent_at": "2026-12-22T13:28:31.799428+00:00",
+   "sha256": "09ff225d963d72cf29987b179de9d34b4c67dc5701c618c0bcfa27a2e3c1a6e1"
+  },
+  "5404": {
+   "person": "赵美延",
+   "styleTags": [
+    "迷你裙",
+    "收腰",
+    "长发"
+   ],
+   "message_id": 5492,
+   "sent_at": "2026-12-22T13:28:31.799428+00:00",
+   "sha256": "deef08881b98cdd11cfe427a3505e9f2b33708273cd3d19985842007903d575d"
+  },
+  "5405": {
+   "person": "赵美延",
+   "styleTags": [
+    "露腰",
+    "短款上衣",
+    "贴身"
+   ],
+   "message_id": 5493,
+   "sent_at": "2026-12-22T13:28:31.799428+00:00",
+   "sha256": "836609b88e0712eef6659187850f0473cad2b1259bb31621f9ce884c98b7bbe1"
+  },
+  "5406": {
+   "person": "赵美延",
+   "styleTags": [
+    "露肩",
+    "露腰",
+    "牛仔"
+   ],
+   "message_id": 5494,
+   "sent_at": "2026-12-22T13:28:31.799428+00:00",
+   "sha256": "ec892c6ba2d2cdb42a95cfd2ff9f45832fc6ddf5eecf75ab165427e559d5905a"
+  },
+  "5407": {
+   "person": "赵美延",
+   "styleTags": [
+    "单肩",
+    "肩颈线条",
+    "长发"
+   ],
+   "message_id": 5495,
+   "sent_at": "2026-12-22T13:28:31.799428+00:00",
+   "sha256": "32337a0f180927f7847ce650cf1de4255ac0dc80d3e1e0e9b1a9c7579ead4d4b"
+  },
+  "5408": {
+   "person": "申有娜",
+   "styleTags": [
+    "露腰",
+    "短款上衣",
+    "长发"
+   ],
+   "message_id": 5496,
+   "sent_at": "2026-12-22T13:28:38.734112+00:00",
+   "sha256": "cf5bfc14d7bd3628ec9aeee1d0eeac64975170be091f3288028f45de66184c31"
+  },
+  "5409": {
+   "person": "申有娜",
+   "styleTags": [
+    "露腰",
+    "短款上衣"
+   ],
+   "message_id": 5497,
+   "sent_at": "2026-12-22T13:28:38.734112+00:00",
+   "sha256": "21da7ca17d8f09f1ed8e7bb10eccb714de0a3095cd0ce356047005c2cce5498c"
+  },
+  "5410": {
+   "person": "申有娜",
+   "styleTags": [
+    "露腰",
+    "吊带"
+   ],
+   "message_id": 5498,
+   "sent_at": "2026-12-22T13:28:38.734112+00:00",
+   "sha256": "8871d9242060c188dd9d3a93073c118a8e95d34e2e5fc11505bbc4db26b38f24"
+  },
+  "5411": {
+   "person": "申有娜",
+   "styleTags": [
+    "日常",
+    "短裙"
+   ],
+   "message_id": 5499,
+   "sent_at": "2026-12-22T13:28:38.734112+00:00",
+   "sha256": "3f0a1e1a1b2410bba415b71adad1dc531a5a298342796908c961b5140df87ac3"
+  },
+  "5412": {
+   "person": "申有娜",
+   "styleTags": [
+    "无袖",
+    "肩颈线条"
+   ],
+   "message_id": 5500,
+   "sent_at": "2026-12-22T13:28:38.734112+00:00",
+   "sha256": "96c795c8841d91f164336b2e8c9d9f35994b024e31937f7384ce27bf66bdeb37"
+  },
+  "5413": {
+   "person": "黄礼志",
+   "styleTags": [
+    "抹胸",
+    "肩颈线条"
+   ],
+   "message_id": 5501,
+   "sent_at": "2026-12-22T13:28:49.054779+00:00",
+   "sha256": "9c7cd7ec59aba5c2ee11d6d779cf7fce7eb061e02adb6ba2476b723070da6ba9"
+  },
+  "5414": {
+   "person": "黄礼志",
+   "styleTags": [
+    "露腰",
+    "短款上衣"
+   ],
+   "message_id": 5502,
+   "sent_at": "2026-12-22T13:28:49.054779+00:00",
+   "sha256": "48fb5d2f320e59a3f878ddc717771bc8d92c9f067a0f88ff8d9a1ccdf73abdc6"
+  },
+  "5415": {
+   "person": "黄礼志",
+   "styleTags": [
+    "吊带",
+    "肩颈线条"
+   ],
+   "message_id": 5503,
+   "sent_at": "2026-12-22T13:28:49.054779+00:00",
+   "sha256": "fc23750faa5998bb934dc914b32746ab07a1093c5ab3fd529dbbcb2a8d8ead16"
+  },
+  "5416": {
+   "person": "黄礼志",
+   "styleTags": [
+    "露肩",
+    "近景",
+    "肩颈线条"
+   ],
+   "message_id": 5504,
+   "sent_at": "2026-12-22T13:28:49.054779+00:00",
+   "sha256": "e6aa6146bdedd136249256a36702e4261bb77f08dc5b984ea9fcc71cde1c906e"
+  },
+  "5417": {
+   "person": "黄礼志",
+   "styleTags": [
+    "躺姿",
+    "长发"
+   ],
+   "message_id": 5505,
+   "sent_at": "2026-12-22T13:28:49.054779+00:00",
+   "sha256": "c09bc3b92481604bf866480dd75fda5a2c17cb4e59effd7761c257b6c4512d51"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-22T13:06:08.904790+00:00"
+   "at": "2026-12-22T13:27:56.919570+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -60370,19 +60581,19 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-22T13:06:13.100672+00:00"
+   "at": "2026-12-22T13:28:01.025447+00:00"
   },
   "1369": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-22T13:06:17.175208+00:00"
+   "at": "2026-12-22T13:28:05.073098+00:00"
   },
   "2769": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-22T13:06:08.981684+00:00"
+   "at": "2026-12-22T13:27:56.937515+00:00"
   },
   "4014": {
    "error": "HTTPError: HTTP Error 404: Not Found",
-   "at": "2026-12-22T13:06:21.291387+00:00"
+   "at": "2026-12-22T13:28:21.285400+00:00"
   }
  }
 }
