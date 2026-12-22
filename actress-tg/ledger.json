@@ -65323,12 +65323,215 @@
    "message_id": 5939,
    "sent_at": "2026-12-22T20:05:20.044094+00:00",
    "sha256": "d045dcb5e0e9db87c3da15377ac6bc74b68a8ce5fbe6601b139eb71e1626f127"
+  },
+  "5853": {
+   "person": "郑秀晶",
+   "styleTags": [
+    "吊带",
+    "长裙",
+    "肩颈线条"
+   ],
+   "message_id": 5940,
+   "sent_at": "2026-12-22T20:29:25.977013+00:00",
+   "sha256": "bdecefeda58327f63bdb2324656777ae91ec6aa5719e661d9f3118936fd4f20a"
+  },
+  "5855": {
+   "person": "郑秀晶",
+   "styleTags": [
+    "西装",
+    "肩颈线条",
+    "近景"
+   ],
+   "message_id": 5941,
+   "sent_at": "2026-12-22T20:29:25.977013+00:00",
+   "sha256": "ae91243aa002fbc752e8e4c4cffc1af3fa1957e04b0c7f173e05884c324ea763"
+  },
+  "5856": {
+   "person": "郑秀晶",
+   "styleTags": [
+    "杂志大片",
+    "长发"
+   ],
+   "message_id": 5942,
+   "sent_at": "2026-12-22T20:29:25.977013+00:00",
+   "sha256": "b7f0070e19ba8e2b66da85f8b2a46db7e18b4ea1acedb4e925ccaa6d1021c121"
+  },
+  "5857": {
+   "person": "郑秀晶",
+   "styleTags": [
+    "全身",
+    "品牌广告大片"
+   ],
+   "message_id": 5943,
+   "sent_at": "2026-12-22T20:29:25.977013+00:00",
+   "sha256": "bcdaeef6ffba55bb381a81c28ea6d483b0642dbd4b88910466fa8a1e64b4f4a3"
+  },
+  "5858": {
+   "person": "孙娜恩",
+   "styleTags": [
+    "泳装",
+    "露腰",
+    "短裤"
+   ],
+   "message_id": 5944,
+   "sent_at": "2026-12-22T20:29:37.622044+00:00",
+   "sha256": "63960569addc0e8625c3cde74e5d6201943fcce11018bd0445b73bc94a7316a8"
+  },
+  "5859": {
+   "person": "孙娜恩",
+   "styleTags": [
+    "吊带",
+    "露腰",
+    "贴身"
+   ],
+   "message_id": 5945,
+   "sent_at": "2026-12-22T20:29:37.622044+00:00",
+   "sha256": "5b77f5d349123a37fd8bdea95dcad003f6041bb061b28b255f5ae5c5586a9a13"
+  },
+  "5860": {
+   "person": "孙娜恩",
+   "styleTags": [
+    "抹胸",
+    "露腰",
+    "舞台"
+   ],
+   "message_id": 5946,
+   "sent_at": "2026-12-22T20:29:37.622044+00:00",
+   "sha256": "831d0c01ea6b0080bcd7483887aaa74383806f64ca58e5bbbf02f8b19812aff3"
+  },
+  "5861": {
+   "person": "孙娜恩",
+   "styleTags": [
+    "露肩",
+    "肩颈线条",
+    "近景"
+   ],
+   "message_id": 5947,
+   "sent_at": "2026-12-22T20:29:37.622044+00:00",
+   "sha256": "7604eb139bc5c43e2006fcfc00a1dad843d0a041a289b8e6e0568ad7abe110ee"
+  },
+  "5862": {
+   "person": "孙娜恩",
+   "styleTags": [
+    "肩颈线条",
+    "坐姿",
+    "牛仔裤"
+   ],
+   "message_id": 5948,
+   "sent_at": "2026-12-22T20:29:37.622044+00:00",
+   "sha256": "5a1f9ecfa87612e7faa47bccb3f61e0030de4553ff7dd61bbdbdd53256e4e0c4"
+  },
+  "5863": {
+   "person": "朴敏英",
+   "styleTags": [
+    "露背",
+    "露腰",
+    "杂志大片"
+   ],
+   "message_id": 5949,
+   "sent_at": "2026-12-22T20:29:49.286728+00:00",
+   "sha256": "e9bd9a46c2c0c8f725f24a3ab1b6c4e61e588342b87a3bdd38574710b25803e8"
+  },
+  "5864": {
+   "person": "朴敏英",
+   "styleTags": [
+    "杂志大片",
+    "近景"
+   ],
+   "message_id": 5950,
+   "sent_at": "2026-12-22T20:29:49.286728+00:00",
+   "sha256": "49b0d6163bb2504187646071a32dd4ea48ee915b4c49a772b23043a458d103c7"
+  },
+  "5865": {
+   "person": "朴敏英",
+   "styleTags": [
+    "蕾丝",
+    "杂志大片"
+   ],
+   "message_id": 5951,
+   "sent_at": "2026-12-22T20:29:49.286728+00:00",
+   "sha256": "f2d6a5605c5e5bf27c7da9a245e89714d61987255f7fe13ba0b751b23e8a340f"
+  },
+  "5866": {
+   "person": "朴敏英",
+   "styleTags": [
+    "无袖",
+    "近景",
+    "肩颈线条"
+   ],
+   "message_id": 5952,
+   "sent_at": "2026-12-22T20:29:49.286728+00:00",
+   "sha256": "283b3fd7c4eae62fd9fa08bbaf420af3b0602564b1aafee2160955e73d7de6b1"
+  },
+  "5867": {
+   "person": "朴敏英",
+   "styleTags": [
+    "长发",
+    "近景"
+   ],
+   "message_id": 5953,
+   "sent_at": "2026-12-22T20:29:49.286728+00:00",
+   "sha256": "bcfee1dc99fa810bb7184a73f9d4c8e48e2a38de8056c1faca13dc29b1f203f8"
+  },
+  "5868": {
+   "person": "姜涩琪",
+   "styleTags": [
+    "吊带",
+    "海边",
+    "露腰"
+   ],
+   "message_id": 5954,
+   "sent_at": "2026-12-22T20:30:01.250388+00:00",
+   "sha256": "64aaa6fafcb835689d07df613fad515db17a1d9246ff8fa7d8737f1128ff0eef"
+  },
+  "5869": {
+   "person": "姜涩琪",
+   "styleTags": [
+    "露背",
+    "背影",
+    "坐姿"
+   ],
+   "message_id": 5955,
+   "sent_at": "2026-12-22T20:30:01.250388+00:00",
+   "sha256": "66a10005153c8b357cf04e3a01afa3628f8a67b209661312e9c2167365ec973e"
+  },
+  "5870": {
+   "person": "姜涩琪",
+   "styleTags": [
+    "吊带",
+    "蕾丝",
+    "露腰"
+   ],
+   "message_id": 5956,
+   "sent_at": "2026-12-22T20:30:01.250388+00:00",
+   "sha256": "d01d25624d37bff291ad375275438a6c663c41adfd62a48bf9795488fe26c5ca"
+  },
+  "5871": {
+   "person": "姜涩琪",
+   "styleTags": [
+    "无袖",
+    "坐姿"
+   ],
+   "message_id": 5957,
+   "sent_at": "2026-12-22T20:30:01.250388+00:00",
+   "sha256": "8fdcf9b5239776dcbfcf226d2433103ad024038c653b56acd38bcab56d62c456"
+  },
+  "5872": {
+   "person": "姜涩琪",
+   "styleTags": [
+    "蕾丝",
+    "舞台",
+    "长裙"
+   ],
+   "message_id": 5958,
+   "sent_at": "2026-12-22T20:30:01.250388+00:00",
+   "sha256": "d7b3a7dd928ad3ddb0a4db3742fac9f998ab99025142f5e4e1fadb998766bc65"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-22T20:03:53.711004+00:00"
+   "at": "2026-12-22T20:20:46.322725+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -65336,23 +65539,27 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-22T20:03:57.921694+00:00"
+   "at": "2026-12-22T20:20:50.668543+00:00"
   },
   "1369": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-22T20:04:02.016001+00:00"
+   "at": "2026-12-22T20:20:54.771582+00:00"
   },
   "2769": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-22T20:03:53.784493+00:00"
+   "at": "2026-12-22T20:20:46.457071+00:00"
   },
   "4014": {
    "error": "HTTPError: HTTP Error 404: Not Found",
-   "at": "2026-12-22T20:04:06.147932+00:00"
+   "at": "2026-12-22T20:20:58.926870+00:00"
   },
   "5514": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-22T20:04:10.223908+00:00"
+   "at": "2026-12-22T20:21:03.086191+00:00"
+  },
+  "5854": {
+   "error": "URLError: <urlopen error timed out>",
+   "at": "2026-12-22T20:29:18.017444+00:00"
   }
  }
 }
