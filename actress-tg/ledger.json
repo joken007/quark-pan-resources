@@ -67487,12 +67487,222 @@
    "message_id": 6137,
    "sent_at": "2026-12-22T22:33:16.460313+00:00",
    "sha256": "75097c4c6ab198a5dd006fadca07452474f86edbb0df4bb7e566d9c62f0ecb30"
+  },
+  "6053": {
+   "person": "Jennie",
+   "styleTags": [
+    "吊带",
+    "肩颈线条",
+    "近景"
+   ],
+   "message_id": 6138,
+   "sent_at": "2026-12-22T22:48:38.063499+00:00",
+   "sha256": "c8fab870dd6579dae1faeca939ab26e0463cade4795296c9426eaa131be1c376"
+  },
+  "6054": {
+   "person": "Jennie",
+   "styleTags": [
+    "无袖",
+    "躺姿",
+    "牛仔裤"
+   ],
+   "message_id": 6139,
+   "sent_at": "2026-12-22T22:48:38.063499+00:00",
+   "sha256": "c6f5b265429a03efe8ec2464a1837b8b00698f7466cf5ae1f738fef7d668b890"
+  },
+  "6055": {
+   "person": "Jennie",
+   "styleTags": [
+    "近景",
+    "肩颈线条",
+    "撩发"
+   ],
+   "message_id": 6140,
+   "sent_at": "2026-12-22T22:48:38.063499+00:00",
+   "sha256": "a7d8a8fe856968c8271d984e3687507e079cdc425e5a8ebe1bf72dc0b5776fa8"
+  },
+  "6056": {
+   "person": "Jennie",
+   "styleTags": [
+    "无袖",
+    "牛仔",
+    "肩颈线条"
+   ],
+   "message_id": 6141,
+   "sent_at": "2026-12-22T22:48:38.063499+00:00",
+   "sha256": "d8f1f73cd1db9c71d03866e92f5e7e50534cf080624633b9aa693e4a4865a0e9"
+  },
+  "6057": {
+   "person": "Jennie",
+   "styleTags": [
+    "皮革",
+    "近景",
+    "长发"
+   ],
+   "message_id": 6142,
+   "sent_at": "2026-12-22T22:48:38.063499+00:00",
+   "sha256": "ea86c952a5afd6907b50e11d631437b63537e263479d22537dd0a5ef01158bb6"
+  },
+  "6058": {
+   "person": "林允儿",
+   "styleTags": [
+    "吊带",
+    "露背",
+    "长裙",
+    "背影"
+   ],
+   "message_id": 6143,
+   "sent_at": "2026-12-22T22:49:50.310159+00:00",
+   "sha256": "172bbb20a55da18bb60f49f010f987cde455a773e4d0f7acbe37fc6fc4f967e2"
+  },
+  "6059": {
+   "person": "林允儿",
+   "styleTags": [
+    "近景",
+    "长发",
+    "清透淡妆"
+   ],
+   "message_id": 6144,
+   "sent_at": "2026-12-22T22:49:50.310159+00:00",
+   "sha256": "f87787f2e5af623d2d50fcd5eef37ecd176e5adea0a4c011bb13337e3033e112"
+  },
+  "6061": {
+   "person": "林允儿",
+   "styleTags": [
+    "户外",
+    "自然光",
+    "短裙"
+   ],
+   "message_id": 6145,
+   "sent_at": "2026-12-22T22:49:50.310159+00:00",
+   "sha256": "b3fb9d3607aa8d8804ee8506371dd86fbb2c79368d21b3474c84483574d2ebd4"
+  },
+  "6062": {
+   "person": "林允儿",
+   "styleTags": [
+    "户外",
+    "全身",
+    "日常"
+   ],
+   "message_id": 6146,
+   "sent_at": "2026-12-22T22:49:50.310159+00:00",
+   "sha256": "6732c3bd40150d1448311a3dc5c4867b85bb658fabc35c5d25d009e634d2f538"
+  },
+  "6063": {
+   "person": "朴珍",
+   "styleTags": [
+    "无袖",
+    "舞台",
+    "肩颈线条"
+   ],
+   "message_id": 6147,
+   "sent_at": "2026-12-22T22:49:57.432678+00:00",
+   "sha256": "f685495f90f56d8587fe46e6c2382ca256257be2b2113e5a70f5f309367bbda0"
+  },
+  "6064": {
+   "person": "朴珍",
+   "styleTags": [
+    "短款上衣",
+    "露腰",
+    "牛仔裤"
+   ],
+   "message_id": 6148,
+   "sent_at": "2026-12-22T22:49:57.432678+00:00",
+   "sha256": "5bb95128bdc76125b3c062abd4c4c5a85b0dd777db27c79a4f82138931737ff9"
+  },
+  "6065": {
+   "person": "朴珍",
+   "styleTags": [
+    "短款上衣",
+    "露腰",
+    "短裤",
+    "舞台"
+   ],
+   "message_id": 6149,
+   "sent_at": "2026-12-22T22:49:57.432678+00:00",
+   "sha256": "e239054d840ffc5a9f36f9d165415ee3307ec4d17937abce82e6fdee23dfa7c5"
+  },
+  "6066": {
+   "person": "朴珍",
+   "styleTags": [
+    "束身",
+    "无袖",
+    "肩颈线条"
+   ],
+   "message_id": 6150,
+   "sent_at": "2026-12-22T22:49:57.432678+00:00",
+   "sha256": "79a1983c8924d84fa989572feccafad194af1ed7691e4fabdd651085f631ab2b"
+  },
+  "6067": {
+   "person": "朴珍",
+   "styleTags": [
+    "短款上衣",
+    "露腰",
+    "无袖"
+   ],
+   "message_id": 6151,
+   "sent_at": "2026-12-22T22:49:57.432678+00:00",
+   "sha256": "0375a44cc46750c5b76622dc39c54fa795b9567b7b88f1fc59c3279d59926616"
+  },
+  "6068": {
+   "person": "金世正",
+   "styleTags": [
+    "一字肩",
+    "露肩",
+    "肩颈线条"
+   ],
+   "message_id": 6152,
+   "sent_at": "2026-12-22T22:50:04.258897+00:00",
+   "sha256": "58d9ec50581f28d873a3edcbc224163e0bba0e530d8c3799aac2c8b83dc3f611"
+  },
+  "6069": {
+   "person": "金世正",
+   "styleTags": [
+    "吊带",
+    "长裙",
+    "肩颈线条"
+   ],
+   "message_id": 6153,
+   "sent_at": "2026-12-22T22:50:04.258897+00:00",
+   "sha256": "7d976ca6b8ad7b7806faf6029a1228defe3b3f59aaef49ec09ed75b21166b8cf"
+  },
+  "6070": {
+   "person": "金世正",
+   "styleTags": [
+    "日常",
+    "自然笑",
+    "长发"
+   ],
+   "message_id": 6154,
+   "sent_at": "2026-12-22T22:50:04.258897+00:00",
+   "sha256": "03030be0e44690a2eefd727b0849f3e3a17cfb0f48df03b0ca642d2c06653c82"
+  },
+  "6071": {
+   "person": "金世正",
+   "styleTags": [
+    "近景",
+    "长发"
+   ],
+   "message_id": 6155,
+   "sent_at": "2026-12-22T22:50:04.258897+00:00",
+   "sha256": "f2971319a5dafe4683db97cc736df12940fd102c5a8b86144b9aeb298b595921"
+  },
+  "6072": {
+   "person": "金世正",
+   "styleTags": [
+    "白衬衣",
+    "居家",
+    "近景"
+   ],
+   "message_id": 6156,
+   "sent_at": "2026-12-22T22:50:04.258897+00:00",
+   "sha256": "53a046484ae9bc420943b1ec47b75aca3b3d439a6cc78cd529241670316e476a"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-22T22:31:51.560090+00:00"
+   "at": "2026-12-22T22:48:03.061945+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -67500,31 +67710,35 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-22T22:31:55.864909+00:00"
+   "at": "2026-12-22T22:48:07.255548+00:00"
   },
   "1369": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-22T22:31:59.968343+00:00"
+   "at": "2026-12-22T22:48:11.333805+00:00"
   },
   "2769": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-22T22:31:51.686294+00:00"
+   "at": "2026-12-22T22:48:03.135864+00:00"
   },
   "4014": {
    "error": "HTTPError: HTTP Error 404: Not Found",
-   "at": "2026-12-22T22:32:04.129546+00:00"
+   "at": "2026-12-22T22:48:15.488979+00:00"
   },
   "5514": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-22T22:32:08.302584+00:00"
+   "at": "2026-12-22T22:48:19.595997+00:00"
   },
   "6029": {
    "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 32-37: ordinal not in range(128)",
-   "at": "2026-12-22T22:32:12.330716+00:00"
+   "at": "2026-12-22T22:48:23.636831+00:00"
   },
   "6046": {
    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>",
-   "at": "2026-12-22T22:32:59.740375+00:00"
+   "at": "2026-12-22T22:48:28.649443+00:00"
+  },
+  "6060": {
+   "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
+   "at": "2026-12-22T22:49:44.127152+00:00"
   }
  }
 }
