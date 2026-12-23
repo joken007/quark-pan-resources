@@ -79929,8 +79929,305 @@
    "image_url": "https://10251025.xyz/weibo/wx4.sinaimg.cn/large/008j4b3qly1hz1hfet41sj32rd1u97wi.jpg",
    "file": null,
    "sha256": "5c7f184425fe8c46801e2ab32b60a204840090b78679da9d061572c5d56a9459"
+  },
+  {
+   "photo_id": 6273,
+   "person": "金雪炫",
+   "styleTags": [
+    "贴身",
+    "坐姿",
+    "长发"
+   ],
+   "note": "09:31韩国批",
+   "width": 1997,
+   "height": 3000,
+   "image_url": "https://legacy.kpopping.com/8b/4/Seolhyun1335.webp",
+   "file": null,
+   "sha256": "56d7cacbae4bbd8b12e689c8580b8787a8fbc8795af12aa08eb11e0e82bb0a6e"
+  },
+  {
+   "photo_id": 6274,
+   "person": "金雪炫",
+   "styleTags": [
+    "西装",
+    "坐姿",
+    "肩颈线条"
+   ],
+   "note": "09:31韩国批",
+   "width": 1333,
+   "height": 2000,
+   "image_url": "https://kpopping.com/api/kpics-image?url=https%3A%2F%2Flegacy.kpopping.com%2F06%2F4%2F210302-FNC-Naver-Post-Seolhyun-Vogue-Photoshoot-Behind-documents-2.webp&size=display&v=3",
+   "file": null,
+   "sha256": "d704287f0fa9c06497464002c29a9ef5500f778e145f85e108a2795d2597c711"
+  },
+  {
+   "photo_id": 6275,
+   "person": "金雪炫",
+   "styleTags": [
+    "近景",
+    "清透淡妆"
+   ],
+   "note": "09:31韩国批",
+   "width": 1333,
+   "height": 2000,
+   "image_url": "https://kpopping.com/api/kpics-image?url=https%3A%2F%2Flegacy.kpopping.com%2F37%2F3%2F220629-FNC-Naver-Post-AOA-Seolhyun-W-Korea-x-Chloe-Photoshoot-Behind-documents-1.jpeg&size=display&v=3",
+   "file": null,
+   "sha256": "4d2c13327a943e2361934622a883238b4287c3c99bda13d5e99ba4a2d39cd160"
+  },
+  {
+   "photo_id": 6276,
+   "person": "林娜琏",
+   "styleTags": [
+    "露背",
+    "抹胸",
+    "背影"
+   ],
+   "note": "09:31韩国批",
+   "width": 2406,
+   "height": 3571,
+   "image_url": "https://legacy.kpopping.com/14/1/Nayeon-Yes-I-am-Nayeon-Photobook-documents-1(8).jpeg",
+   "file": null,
+   "sha256": "db2d256aeb8cdc8de04853c23803f069c74f7b7b3f0a384cb05e3df6dd146279"
+  },
+  {
+   "photo_id": 6277,
+   "person": "林娜琏",
+   "styleTags": [
+    "近景",
+    "肩颈线条"
+   ],
+   "note": "09:31韩国批",
+   "width": 2308,
+   "height": 3152,
+   "image_url": "https://legacy.kpopping.com/6d/4/Nayeon-Yes-I-am-Nayeon-Photobook-documents-25(1).jpeg",
+   "file": null,
+   "sha256": "e47b134cdfc57fea2fa47d92760eab1534311da96d4439511a53bc7b260db44b"
+  },
+  {
+   "photo_id": 6278,
+   "person": "林娜琏",
+   "styleTags": [
+    "吊带",
+    "躺姿",
+    "肩颈线条"
+   ],
+   "note": "09:31韩国批",
+   "width": 1181,
+   "height": 2560,
+   "image_url": "https://parisdaily.fr/wp-content/uploads/2026/11/lee-rayeon-nayeon-lookbook-verified-4-scaled.webp",
+   "file": null,
+   "sha256": "a746a5de217a438b472f2a7cbf81f967460f3e53f577404f2805c0a73ce25e70"
+  },
+  {
+   "photo_id": 6279,
+   "person": "林娜琏",
+   "styleTags": [
+    "蕾丝",
+    "躺姿",
+    "杂志大片"
+   ],
+   "note": "09:31韩国批",
+   "width": 2643,
+   "height": 1890,
+   "image_url": "https://legacy.kpopping.com/8e/1/TWICE-Nayeon-1st-Mini-Album-IM-NAYEON-Photobook-Scans-documents-7(7).jpeg",
+   "file": null,
+   "sha256": "8f70fb3382a5921c31759cbfa706691fbb445fc43ac1da9a55f974db765160be"
+  },
+  {
+   "photo_id": 6280,
+   "person": "林娜琏",
+   "styleTags": [
+    "近景",
+    "长发"
+   ],
+   "note": "09:31韩国批",
+   "width": 3840,
+   "height": 2160,
+   "image_url": "https://wallpaperaccess.com/full/1423980.jpg",
+   "file": null,
+   "sha256": "dc95d299a96d223f4bb1442c360aba616d2d5f2cbc48db8545cc03911a125494"
+  },
+  {
+   "photo_id": 6281,
+   "person": "林娜琏",
+   "styleTags": [
+    "躺姿",
+    "长发",
+    "户外"
+   ],
+   "note": "09:31韩国批",
+   "width": 2000,
+   "height": 2800,
+   "image_url": "https://api.kpopworld.com/storage/QROsUxczbDS3VMVvcYEOaG8P9eDuiS0Dp0OlhM1s.jpg",
+   "file": null,
+   "sha256": "05b540d4858d827624de82ad67376096a8c8847c4e4d070a374d29efc3ff0a6a"
+  },
+  {
+   "photo_id": 6282,
+   "person": "姜涩琪",
+   "styleTags": [
+    "泳装",
+    "湿发",
+    "近景"
+   ],
+   "note": "09:31韩国批",
+   "width": 2000,
+   "height": 2995,
+   "image_url": "https://cdn.wallpapersafari.com/54/43/94QRpX.jpg",
+   "file": null,
+   "sha256": "b33f350433cb2bc87f4459579a272edd5fc0bf008f9966e9cb1ae480ec568e6d"
+  },
+  {
+   "photo_id": 6283,
+   "person": "姜涩琪",
+   "styleTags": [
+    "短款上衣",
+    "露腰",
+    "躺姿"
+   ],
+   "note": "09:31韩国批",
+   "width": 2400,
+   "height": 1200,
+   "image_url": "https://images.squarespace-cdn.com/content/v1/56eb012f27d4bd29de975fae/8a9056ea-c6cb-44cf-a90e-f18693fc1d13/REV_SEULGI_HEADER.jpg?format=2500w",
+   "file": null,
+   "sha256": "b7281aac6f9e39f97e1fe74921ce2168d6a2ba2f909c067970041277f6533e70"
+  },
+  {
+   "photo_id": 6284,
+   "person": "姜涩琪",
+   "styleTags": [
+    "蕾丝",
+    "侧脸",
+    "黑白"
+   ],
+   "note": "09:31韩国批",
+   "width": 2250,
+   "height": 1454,
+   "image_url": "https://wallpapercave.com/wp/wp8715235.jpg",
+   "file": null,
+   "sha256": "b9bfc3a28b1d2d34f2bf2f8bc114112e0db180d92a9ad26f81e7de03bbbd9527"
+  },
+  {
+   "photo_id": 6285,
+   "person": "姜涩琪",
+   "styleTags": [
+    "抹胸",
+    "舞台",
+    "肩颈线条"
+   ],
+   "note": "09:31韩国批",
+   "width": 1933,
+   "height": 2624,
+   "image_url": "https://legacy.kpopping.com/01/1/240628-Red-Velvet-Seulgi-Cosmic-at-Music-Bank-documents-1.jpeg",
+   "file": null,
+   "sha256": "88db833a6fed79ae622a20a429fc8feb5cc31e608e4c9f0df2b8075fcb2b1efc"
+  },
+  {
+   "photo_id": 6286,
+   "person": "姜涩琪",
+   "styleTags": [
+    "抹胸",
+    "露腰",
+    "舞台"
+   ],
+   "note": "09:31韩国批",
+   "width": 1365,
+   "height": 2048,
+   "image_url": "https://kpopping.com/api/kpics-image?url=https%3A%2F%2Flegacy.kpopping.com%2Ff9%2F2%2F240804-Red-Velvet-Seulgi-Fan-Con-Tour-Happiness-My-Dear-ReVe1uv-in-Seoul-Day-3-documents-1.jpeg&size=display&v=3",
+   "file": null,
+   "sha256": "6f60203e35643b7a07e4be2e4bd0362267aeedeceb20a30481a115b8ee02cc98"
+  },
+  {
+   "photo_id": 6287,
+   "person": "姜涩琪",
+   "styleTags": [
+    "吊带",
+    "舞台",
+    "长发"
+   ],
+   "note": "09:31韩国批",
+   "width": 1366,
+   "height": 2048,
+   "image_url": "https://legacy.kpopping.com/eb/4/250803-Seulgi-at-BALANCE-Tour-in-Taipei-documents-4.jpeg",
+   "file": null,
+   "sha256": "812295291706188bec8e9ae816b89840613469b5a76bf5d9749d6776af9b9726"
+  },
+  {
+   "photo_id": 6288,
+   "person": "吴海媛",
+   "styleTags": [
+    "抹胸",
+    "肩颈线条",
+    "近景"
+   ],
+   "note": "09:31韩国批",
+   "width": 2207,
+   "height": 3310,
+   "image_url": "https://cdn.kpopping.com/kpics/2026/05/1779538213477-1c07th-1.jpg",
+   "file": null,
+   "sha256": "39baf03e112de761bf4053a17c380b77c4d2e62c3a142c94aa08ce6f1c81b120"
+  },
+  {
+   "photo_id": 6289,
+   "person": "吴海媛",
+   "styleTags": [
+    "抹胸",
+    "肩颈线条",
+    "近景"
+   ],
+   "note": "09:31韩国批",
+   "width": 1800,
+   "height": 2400,
+   "image_url": "https://soridata.com/files/artist_images/image_1427_1.jpg",
+   "file": null,
+   "sha256": "b9d77db0b719a59049c2b8d0de65d128615872e650b3f3c352804c6dee546c9b"
+  },
+  {
+   "photo_id": 6290,
+   "person": "吴海媛",
+   "styleTags": [
+    "吊带",
+    "束身",
+    "坐姿"
+   ],
+   "note": "09:31韩国批",
+   "width": 1366,
+   "height": 2048,
+   "image_url": "https://kpopping.com/api/kpics-image?url=https%3A%2F%2Flegacy.kpopping.com%2F3a%2F4%2F251016-Haewon-at-MAKESTAR-Fansign-Event-documents-2.jpeg&size=display&v=3",
+   "file": null,
+   "sha256": "6ab4807e712c7ff9825321fecb871d3bde90ab641cc5a16c65f2e7124fb36b55"
+  },
+  {
+   "photo_id": 6291,
+   "person": "吴海媛",
+   "styleTags": [
+    "挂脖",
+    "露腰",
+    "舞台"
+   ],
+   "note": "09:31韩国批",
+   "width": 1428,
+   "height": 2048,
+   "image_url": "https://cdn.kpopping.com/kpics/2026/04/1777113044630-mgyp5y-1.jpg",
+   "file": null,
+   "sha256": "05b012c9962790ae4d7b8a1ca324dc28c883199dc2ea21e6b98eaae12c4a2269"
+  },
+  {
+   "photo_id": 6292,
+   "person": "吴海媛",
+   "styleTags": [
+    "挂脖",
+    "舞台",
+    "肩颈线条"
+   ],
+   "note": "09:31韩国批",
+   "width": 1365,
+   "height": 2048,
+   "image_url": "https://kpopping.com/api/kpics-image?url=https%3A%2F%2Flegacy.kpopping.com%2F29%2F5%2F250514-HAEWON-AT-HONGIK-UNIVERSITY-FESTIVAL-documents-1.jpeg&size=display&v=3",
+   "file": null,
+   "sha256": "22f8e5c5b979fa5f3086e987a7e83555f3e2475a8929dd7a452f0e6449e6a043"
   }
  ],
- "total": 5232,
- "generatedAt": "2026-12-23T01:37:21.139393+00:00"
+ "total": 5252,
+ "generatedAt": "2026-12-23T01:52:24.033951+00:00"
 }
