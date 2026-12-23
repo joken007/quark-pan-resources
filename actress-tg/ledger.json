@@ -79899,12 +79899,38 @@
    "message_id": 7206,
    "sent_at": "2026-12-23T14:26:18.802633+00:00",
    "sha256": "65a98e7a46106cc66a6c1bdb6431b4a4ae8850745415c8d8d9ade78d68c16c25"
+  },
+  "7124": {
+   "person": "李一桐",
+   "styleTags": [
+    "露腰",
+    "短裙",
+    "肩颈线条",
+    "性感",
+    "角落极小署名"
+   ],
+   "message_id": 7207,
+   "sent_at": "2026-12-23T14:59:43.869846+00:00",
+   "sha256": "abd5c14c176bdeec8da55d29ba101eefa2a3f098ae5170e640d80dbbc1b1bcf3"
+  },
+  "7123": {
+   "person": "宋雨琦",
+   "styleTags": [
+    "长裙",
+    "全身",
+    "户外",
+    "留白",
+    "日常"
+   ],
+   "message_id": 7208,
+   "sent_at": "2026-12-23T14:59:54.568947+00:00",
+   "sha256": "cfa355ebb7022c390cfb5cf2bd58c1d9dfef8a33ccb91bb36420d489b45fef4b"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-23T14:25:10.944435+00:00"
+   "at": "2026-12-23T14:59:15.723493+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -79912,35 +79938,35 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-23T14:25:15.218163+00:00"
+   "at": "2026-12-23T14:59:19.950628+00:00"
   },
   "1369": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-23T14:25:19.313675+00:00"
+   "at": "2026-12-23T14:59:24.033543+00:00"
   },
   "2769": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-23T14:25:11.038240+00:00"
+   "at": "2026-12-23T14:59:15.833247+00:00"
   },
   "4014": {
    "error": "HTTPError: HTTP Error 404: Not Found",
-   "at": "2026-12-23T14:25:23.527900+00:00"
+   "at": "2026-12-23T14:59:28.180023+00:00"
   },
   "5514": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-23T14:25:27.660165+00:00"
+   "at": "2026-12-23T14:59:32.323035+00:00"
   },
   "6029": {
    "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 32-37: ordinal not in range(128)",
-   "at": "2026-12-23T14:25:31.704238+00:00"
+   "at": "2026-12-23T14:59:36.364058+00:00"
   },
   "6471": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-23T14:25:35.852336+00:00"
+   "at": "2026-12-23T14:59:40.531047+00:00"
   },
   "6610": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-23T14:25:39.961752+00:00"
+   "at": "2026-12-23T14:59:48.072923+00:00"
   }
  }
 }
