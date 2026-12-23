@@ -78061,12 +78061,176 @@
    "message_id": 7055,
    "sent_at": "2026-12-23T11:43:37.926199+00:00",
    "sha256": "36a5fa9ba23357ba806bfe3a1c3ddd07686e4db69571704569a8191eac3bf9d9"
+  },
+  "6972": {
+   "person": "章若楠",
+   "styleTags": [
+    "沙发",
+    "坐姿",
+    "伸懒腰",
+    "日常"
+   ],
+   "message_id": 7056,
+   "sent_at": "2026-12-23T12:01:48.946538+00:00",
+   "sha256": "152bebe16ee902f60be26d8caf4d430bd418111e9cc27049c2746f2fd41f0f76"
+  },
+  "6973": {
+   "person": "章若楠",
+   "styleTags": [
+    "近景",
+    "长发",
+    "自然光"
+   ],
+   "message_id": 7057,
+   "sent_at": "2026-12-23T12:01:48.946538+00:00",
+   "sha256": "5f8459ec1ad8f2e4630ad69da0baa88e728c6bff0e2498bce36e37900a09b6c7"
+  },
+  "6974": {
+   "person": "孟子义",
+   "styleTags": [
+    "牛仔裤",
+    "坐姿",
+    "品牌广告大片"
+   ],
+   "message_id": 7058,
+   "sent_at": "2026-12-23T12:10:18.769182+00:00",
+   "sha256": "d2e03c59467277ab922939940dead1c1f3a31c1e36d2a6a8d99dd0e45c5f8819"
+  },
+  "6975": {
+   "person": "孟子义",
+   "styleTags": [
+    "吊带",
+    "亮片",
+    "肩颈线条",
+    "性感"
+   ],
+   "message_id": 7059,
+   "sent_at": "2026-12-23T12:10:18.769182+00:00",
+   "sha256": "05ffeb23e7ff6fab30c9b81ccebd04b9598ffc683b2df1ff1690ea3d4d8d0fda"
+  },
+  "6976": {
+   "person": "孟子义",
+   "styleTags": [
+    "吊带",
+    "蕾丝",
+    "肩颈线条",
+    "性感"
+   ],
+   "message_id": 7060,
+   "sent_at": "2026-12-23T12:10:18.769182+00:00",
+   "sha256": "22a277f7a9192fe386cbd8efc198d925f2766abd34f34184142de1bf942f0f0d"
+  },
+  "6978": {
+   "person": "孟子义",
+   "styleTags": [
+    "吊带",
+    "蕾丝",
+    "露腰",
+    "性感",
+    "内衣广告"
+   ],
+   "message_id": 7061,
+   "sent_at": "2026-12-23T12:10:18.769182+00:00",
+   "sha256": "c221a7cbeefc4e5acb81123b90b18874fb65ece7cb6f032fdf35569c765ceba9"
+  },
+  "6979": {
+   "person": "祝绪丹",
+   "styleTags": [
+    "坐姿",
+    "腿部线条",
+    "长发"
+   ],
+   "message_id": 7062,
+   "sent_at": "2026-12-23T12:10:30.443190+00:00",
+   "sha256": "732971de244fb99b9adee783232927ebc6cf4949b79d7369daba44f4b56d4ec5"
+  },
+  "6980": {
+   "person": "祝绪丹",
+   "styleTags": [
+    "坐姿",
+    "短裙",
+    "蕾丝"
+   ],
+   "message_id": 7063,
+   "sent_at": "2026-12-23T12:10:30.443190+00:00",
+   "sha256": "8ef529c34a38cdc4779bce6356b875e0ba797ab62eb8efcf0a07dfbd5f2cc152"
+  },
+  "6981": {
+   "person": "祝绪丹",
+   "styleTags": [
+    "抹胸",
+    "肩颈线条",
+    "性感"
+   ],
+   "message_id": 7064,
+   "sent_at": "2026-12-23T12:10:30.443190+00:00",
+   "sha256": "8e18c1d78709742623e9fe0597e513e2af44997e24fd2e3379e908646a7d66c5"
+  },
+  "6982": {
+   "person": "祝绪丹",
+   "styleTags": [
+    "吊带",
+    "户外",
+    "自然光",
+    "花"
+   ],
+   "message_id": 7065,
+   "sent_at": "2026-12-23T12:10:30.443190+00:00",
+   "sha256": "59c660d9e39cd5060304cb2063ac3f81784fdf73424c8003f9c55b0f9ee4c651"
+  },
+  "6983": {
+   "person": "欧阳娜娜",
+   "styleTags": [
+    "束身",
+    "牛仔裤",
+    "肩颈线条",
+    "性感"
+   ],
+   "message_id": 7066,
+   "sent_at": "2026-12-23T12:10:41.075650+00:00",
+   "sha256": "40645b0fe42c340c94f3ef7aad855a2bfc67c8d95b983b212a381f7cac5afaba"
+  },
+  "6984": {
+   "person": "欧阳娜娜",
+   "styleTags": [
+    "抹胸",
+    "肩颈线条",
+    "性感",
+    "角落极小署名"
+   ],
+   "message_id": 7067,
+   "sent_at": "2026-12-23T12:10:41.075650+00:00",
+   "sha256": "b7720311cf1a55b31d11dcb3f5e7720b8e584ddfa36a8a3149a9364ff3ae045c"
+  },
+  "6985": {
+   "person": "欧阳娜娜",
+   "styleTags": [
+    "一字肩",
+    "露肩",
+    "薄纱",
+    "性感"
+   ],
+   "message_id": 7068,
+   "sent_at": "2026-12-23T12:10:41.075650+00:00",
+   "sha256": "5aa45fcbdc9dbea01a9549129e61cfd524e425e209f9c4b901ede23f3eacf6ca"
+  },
+  "6986": {
+   "person": "欧阳娜娜",
+   "styleTags": [
+    "一字肩",
+    "露肩",
+    "肩颈线条",
+    "性感"
+   ],
+   "message_id": 7069,
+   "sent_at": "2026-12-23T12:10:41.075650+00:00",
+   "sha256": "331d10523f5fc0050511f3d37c6c8ea9176f897ff870788eec14f9831c7b248d"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-23T11:42:18.486084+00:00"
+   "at": "2026-12-23T12:01:31.633086+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -78074,35 +78238,39 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-23T11:42:22.748737+00:00"
+   "at": "2026-12-23T12:01:35.719315+00:00"
   },
   "1369": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-23T11:42:26.831309+00:00"
+   "at": "2026-12-23T12:01:39.820211+00:00"
   },
   "2769": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-23T11:42:18.599015+00:00"
+   "at": "2026-12-23T12:01:31.661299+00:00"
   },
   "4014": {
    "error": "HTTPError: HTTP Error 404: Not Found",
-   "at": "2026-12-23T11:42:35.682843+00:00"
+   "at": "2026-12-23T12:01:43.973387+00:00"
   },
   "5514": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-23T11:42:39.829240+00:00"
+   "at": "2026-12-23T12:01:53.008010+00:00"
   },
   "6029": {
    "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 32-37: ordinal not in range(128)",
-   "at": "2026-12-23T11:42:43.872571+00:00"
+   "at": "2026-12-23T12:01:57.041291+00:00"
   },
   "6471": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-23T11:42:47.989748+00:00"
+   "at": "2026-12-23T12:02:01.102070+00:00"
   },
   "6610": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-23T11:42:52.085304+00:00"
+   "at": "2026-12-23T12:02:05.187288+00:00"
+  },
+  "6977": {
+   "error": "URLError: <urlopen error timed out>",
+   "at": "2026-12-23T12:10:13.758154+00:00"
   }
  }
 }
