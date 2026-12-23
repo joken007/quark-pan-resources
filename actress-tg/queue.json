@@ -88080,8 +88080,333 @@
    "image_url": "https://p3.toutiaoimg.com/tos-cn-i-qvj2lq49k0/df8f488551384edab37d6bf32f22db05~noop.image?_iz=58558&from=article.pc_detail&lk3s=953192f4&x-expires=1718207767&x-signature=3xeJXsGc090l%2BSnT1k3imZdkggY%3D",
    "file": null,
    "sha256": "4195578ab095cbc13d377614854e7ef507cdf7ebd11516724421f0a01fbb85a7"
+  },
+  {
+   "photo_id": 6803,
+   "person": "朴珍",
+   "styleTags": [
+    "露肩",
+    "露腰",
+    "短款上衣",
+    "舞台",
+    "性感"
+   ],
+   "note": "17:31韩国批",
+   "width": 2339,
+   "height": 3510,
+   "image_url": "https://kpopping.com/documents/ee/1/800/240527-NMIXX-Bae-Shinhan-University-Festival-documents-12(1).jpeg?v=9b2ce",
+   "file": null,
+   "sha256": "39c09cc7c9af2568cfb74d7d4d57efc6f92b1fc881e319dcd29d99e9784498f0"
+  },
+  {
+   "photo_id": 6804,
+   "person": "朴珍",
+   "styleTags": [
+    "无袖",
+    "短发",
+    "舞台",
+    "肩颈线条"
+   ],
+   "note": "17:31韩国批",
+   "width": 2312,
+   "height": 3468,
+   "image_url": "https://legacy.kpopping.com/b3/5/240714-NMIXX-BAE-BST-Hyde-Park-documents-1.jpeg",
+   "file": null,
+   "sha256": "91970a4d0bcac7d29a586829ca3f6db1b4ebac71728caf73a79da2351c7b5e6c"
+  },
+  {
+   "photo_id": 6805,
+   "person": "朴珍",
+   "styleTags": [
+    "吊带",
+    "露腰",
+    "舞台",
+    "性感",
+    "肩颈线条"
+   ],
+   "note": "17:31韩国批",
+   "width": 1365,
+   "height": 2048,
+   "image_url": "https://legacy.kpopping.com/3a/5/240825-NMIXX-Bae-See-that-at-Inkigayo-documents-1.jpeg",
+   "file": null,
+   "sha256": "0a2c611b8a1c38f89bfd05e834399c1759b7011a90692109c7cb5a524baa5c80"
+  },
+  {
+   "photo_id": 6806,
+   "person": "朴珍",
+   "styleTags": [
+    "露腰",
+    "短裙",
+    "舞台",
+    "性感"
+   ],
+   "note": "17:31韩国批",
+   "width": 1800,
+   "height": 2700,
+   "image_url": "https://kpopping.com/documents/e1/5/800/230402-NMIXX-Bae-Love-Me-Like-This-at-Inkigayo-documents-15.jpeg?v=0e47f",
+   "file": null,
+   "sha256": "d8ac9128f76848d064e3d22c658546c8e93dae1b59e62ab4af12e5c225beca6a"
+  },
+  {
+   "photo_id": 6807,
+   "person": "朴珍",
+   "styleTags": [
+    "露肩",
+    "碎花裙",
+    "肩颈线条"
+   ],
+   "note": "17:31韩国批",
+   "width": 1382,
+   "height": 2048,
+   "image_url": "https://legacy.kpopping.com/5c/2/230711-NMIXX-Bae-A-Midsummer-NMIXX-s-Dream-Comeback-Showcase-documents-1.jpeg",
+   "file": null,
+   "sha256": "60be18abd0f732e50051038788d0c1dfb3478b5f3ac7ba4d823c0309c3c5ba91"
+  },
+  {
+   "photo_id": 6808,
+   "person": "吴海媛",
+   "styleTags": [
+    "露腰",
+    "薄纱",
+    "贴身",
+    "性感"
+   ],
+   "note": "17:31韩国批",
+   "width": 2490,
+   "height": 3742,
+   "image_url": "https://legacy.kpopping.com/93/4/250109-JYP-Entertainment-Naver-Post-with-NMIXX-Haewon-Sudden-Attack-Behind-the-Scenes-documents-1.jpeg",
+   "file": null,
+   "sha256": "7b61ee99877a3f8a45779917f9e29543c16199d3dbe3cfff02031a4284655466"
+  },
+  {
+   "photo_id": 6809,
+   "person": "吴海媛",
+   "styleTags": [
+    "短款上衣",
+    "露腰",
+    "迷你裙",
+    "舞台",
+    "性感"
+   ],
+   "note": "17:31韩国批",
+   "width": 1536,
+   "height": 2048,
+   "image_url": "https://cdn.kpopping.com/kpics/2026/04/1777062148332-gkk4u5-12.jpg",
+   "file": null,
+   "sha256": "ed76bdb8aaf67ce88b4b3d0eff2e850c1adf6dface1373305b268bdbf9adb12b"
+  },
+  {
+   "photo_id": 6810,
+   "person": "吴海媛",
+   "styleTags": [
+    "吊带",
+    "单肩",
+    "近景",
+    "肩颈线条",
+    "性感"
+   ],
+   "note": "17:31韩国批",
+   "width": 1536,
+   "height": 2048,
+   "image_url": "https://legacy.kpopping.com/8b/4/241126-NMIXX-X-Update-with-HAEWON-documents-1.jpeg",
+   "file": null,
+   "sha256": "4b33580340161d25c4297123f31aa109a7e75aec813c7890a24d389b5477ee1f"
+  },
+  {
+   "photo_id": 6811,
+   "person": "吴海媛",
+   "styleTags": [
+    "吊带",
+    "露腰",
+    "舞台",
+    "性感",
+    "肩颈线条"
+   ],
+   "note": "17:31韩国批",
+   "width": 1428,
+   "height": 2048,
+   "image_url": "https://cdn.kpopping.com/kpics/2026/03/1774172472815-f1qqrz-12.jpg",
+   "file": null,
+   "sha256": "187b42b25911d7d7bc1ca2522b82099295ad5b818d1df3e5a602c9f0ec816d58"
+  },
+  {
+   "photo_id": 6812,
+   "person": "吴海媛",
+   "styleTags": [
+    "近景",
+    "针织",
+    "舞台",
+    "肩颈线条"
+   ],
+   "note": "17:31韩国批",
+   "width": 1800,
+   "height": 2700,
+   "image_url": "https://legacy.kpopping.com/cd/2/250323-NMIXX-Haewon-KNOW-ABOUT-ME-at-Inkigayo-documents-1.jpeg",
+   "file": null,
+   "sha256": "7f1d0c93b4879a34d61819b0df809666b2870ca0aca8af361af48eec3ae18bbc"
+  },
+  {
+   "photo_id": 6813,
+   "person": "姜惠元",
+   "styleTags": [
+    "吊带",
+    "侧脸",
+    "近景",
+    "肩颈线条"
+   ],
+   "note": "17:31韩国批",
+   "width": 2217,
+   "height": 3067,
+   "image_url": "https://legacy.kpopping.com/4c/0/Kang-Hyewon-Winter-Special-Album-W-Scans-documents-2(2).jpeg",
+   "file": null,
+   "sha256": "2bab409a2fb74a15a1375f359317368bb4e889f259b9146dba409f1b6ef5b6bb"
+  },
+  {
+   "photo_id": 6814,
+   "person": "姜惠元",
+   "styleTags": [
+    "长裙",
+    "街道",
+    "日常",
+    "全身"
+   ],
+   "note": "17:31韩国批",
+   "width": 2936,
+   "height": 3875,
+   "image_url": "https://cdn.kpopping.com/kpics/2026/06/1780654835509-hzdxo1-5.jpg",
+   "file": null,
+   "sha256": "6593d953a9d4a2fa39b250293557690d43c88785b0eb22d1411f3433e93b84a5"
+  },
+  {
+   "photo_id": 6815,
+   "person": "姜惠元",
+   "styleTags": [
+    "近景",
+    "长发",
+    "肩颈线条"
+   ],
+   "note": "17:31韩国批",
+   "width": 1367,
+   "height": 2048,
+   "image_url": "https://legacy.kpopping.com/c5/1/220618-Kang-Hyewon-documents-10.jpeg",
+   "file": null,
+   "sha256": "30af9da90325484c1b146123b59438e0c4ab30f77f17b15a82e3ba51831ab167"
+  },
+  {
+   "photo_id": 6816,
+   "person": "姜惠元",
+   "styleTags": [
+    "近景",
+    "长发",
+    "肩颈线条"
+   ],
+   "note": "17:31韩国批",
+   "width": 1365,
+   "height": 2048,
+   "image_url": "https://legacy.kpopping.com/74/3/220618-Kang-Hyewon-documents-8.jpeg",
+   "file": null,
+   "sha256": "e3c171f9fbd222ceb963e95715f68c7140be9ac58bc80337a323572c979c7a30"
+  },
+  {
+   "photo_id": 6817,
+   "person": "金多贤",
+   "styleTags": [
+    "蕾丝",
+    "近景",
+    "杂志大片",
+    "性感"
+   ],
+   "note": "17:31韩国批",
+   "width": 2268,
+   "height": 3912,
+   "image_url": "https://legacy.kpopping.com/6c/5/Yes-I-am-Dahyun-Photobook-Scans-documents-21(7).jpeg",
+   "file": null,
+   "sha256": "da52b2cd0bea4759c0a26ec15147be065688d6639557a2cbda2e4453bc22ea8a"
+  },
+  {
+   "photo_id": 6818,
+   "person": "金多贤",
+   "styleTags": [
+    "迷你裙",
+    "蕾丝",
+    "舞台",
+    "性感",
+    "腿部线条"
+   ],
+   "note": "17:31韩国批",
+   "width": 2400,
+   "height": 3600,
+   "image_url": "https://legacy.kpopping.com/7c/4/240229-TWICE-Dahyun-I-GOT-YOU-and-ONE-SPARK-at-M-Countdown-documents-1.jpeg",
+   "file": null,
+   "sha256": "9ad94973a3d0b7b02bb5c67dde757709e043b63e5030be445fb210ab17912f01"
+  },
+  {
+   "photo_id": 6819,
+   "person": "金多贤",
+   "styleTags": [
+    "抹胸",
+    "束身",
+    "舞台",
+    "性感",
+    "肩颈线条"
+   ],
+   "note": "17:31韩国批",
+   "width": 1800,
+   "height": 2700,
+   "image_url": "https://legacy.kpopping.com/63/3/240303-TWICE-Dahyun-One-Spark-at-Inkigayo-documents-1.jpeg",
+   "file": null,
+   "sha256": "07d0caec566981dec845867397f33eb39048892ebaee52c1c32313a56b9d7c7f"
+  },
+  {
+   "photo_id": 6820,
+   "person": "金多贤",
+   "styleTags": [
+    "短款上衣",
+    "露腰",
+    "迷你裙",
+    "性感"
+   ],
+   "note": "17:31韩国批",
+   "width": 1536,
+   "height": 2048,
+   "image_url": "https://kpopping.com/documents/12/4/800/220903-TWICE-Dahyun-Mini-Fan-Meeting-documents-3.jpeg?v=95233",
+   "file": null,
+   "sha256": "1d8ae6f1e49e7ee0d5e883c70f26da33289558f75753eae274173ed477fc2578"
+  },
+  {
+   "photo_id": 6821,
+   "person": "金多贤",
+   "styleTags": [
+    "挂脖",
+    "近景",
+    "肩颈线条",
+    "杂志大片"
+   ],
+   "note": "17:31韩国批",
+   "width": 2997,
+   "height": 3920,
+   "image_url": "https://kpopping.com/documents/c3/3/800/Yes-I-am-Dahyun-Photobook-Scans-documents-1.jpeg?v=9be00",
+   "file": null,
+   "sha256": "33ac22308ff8f83b094f960e78721df2e75a1627b69772b893eb489e8f347bf8"
+  },
+  {
+   "photo_id": 6822,
+   "person": "金多贤",
+   "styleTags": [
+    "抹胸",
+    "吊带",
+    "舞台",
+    "性感",
+    "肩颈线条"
+   ],
+   "note": "17:31韩国批",
+   "width": 1365,
+   "height": 2048,
+   "image_url": "https://legacy.kpopping.com/19/3/230705-TWICE-Dahyun-Today-Show-documents-1.jpeg",
+   "file": null,
+   "sha256": "020a3e8c18f5e5e38fa35f21fe0820c4c02f4c95fe2ddf4e6404176a4569db0c"
   }
  ],
- "total": 5762,
- "generatedAt": "2026-12-23T09:36:00.120451+00:00"
+ "total": 5782,
+ "generatedAt": "2026-12-23T09:49:59.614414+00:00"
 }
