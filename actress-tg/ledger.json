@@ -74137,12 +74137,239 @@
    "message_id": 6732,
    "sent_at": "2026-12-23T07:46:54.289985+00:00",
    "sha256": "1dc8ca9191bae9634d470193ced9b281c175427117b26ad37be3e85d33baca19"
+  },
+  "6650": {
+   "person": "朴秀荣",
+   "styleTags": [
+    "海边",
+    "露背",
+    "吊带",
+    "肩颈线条"
+   ],
+   "message_id": 6733,
+   "sent_at": "2026-12-23T07:56:04.859662+00:00",
+   "sha256": "2070be9852c8146d6fa71733a237c22db61a077af5f2d5543adc77e8ded79b39"
+  },
+  "6651": {
+   "person": "朴秀荣",
+   "styleTags": [
+    "吊带",
+    "坐姿",
+    "肩颈线条",
+    "留白"
+   ],
+   "message_id": 6734,
+   "sent_at": "2026-12-23T07:56:04.859662+00:00",
+   "sha256": "ff004ff3d4e4967efbf6881447d0425a84b0e100c920175555d9ada7229f7e5d"
+  },
+  "6652": {
+   "person": "朴秀荣",
+   "styleTags": [
+    "近景",
+    "日常",
+    "长发"
+   ],
+   "message_id": 6735,
+   "sent_at": "2026-12-23T07:56:04.859662+00:00",
+   "sha256": "a43d2be6c9ae7267aa045bdbe435de94b9ef1eb776fc235c99b6fd77cb5f872e"
+  },
+  "6653": {
+   "person": "朴秀荣",
+   "styleTags": [
+    "短裙",
+    "舞台",
+    "束身"
+   ],
+   "message_id": 6736,
+   "sent_at": "2026-12-23T07:56:04.859662+00:00",
+   "sha256": "0ffd0af19dbd82c397d5e4ee654a34cbe7234f1ca9f15a86023472b2f7583746"
+  },
+  "6654": {
+   "person": "朴秀荣",
+   "styleTags": [
+    "白衬衣",
+    "牛仔裤",
+    "近景"
+   ],
+   "message_id": 6737,
+   "sent_at": "2026-12-23T07:56:04.859662+00:00",
+   "sha256": "339a0ac25ff6d68f3687391d46c7569d02f00c0b4b920ae8cab25d7883c1dbc7"
+  },
+  "6655": {
+   "person": "金艺琳",
+   "styleTags": [
+    "吊带",
+    "露肩",
+    "肩颈线条",
+    "回眸"
+   ],
+   "message_id": 6738,
+   "sent_at": "2026-12-23T07:56:12.046533+00:00",
+   "sha256": "dd0a3bc65e8c3055fc2e0263b0737861b9b90a847ae9f2f6a13f733f8e92fb89"
+  },
+  "6656": {
+   "person": "金艺琳",
+   "styleTags": [
+    "迷你裙",
+    "修身连衣裙",
+    "全身"
+   ],
+   "message_id": 6739,
+   "sent_at": "2026-12-23T07:56:12.046533+00:00",
+   "sha256": "52913178793a7c17cd4e8c162099a5b898057c73173582b5cc14a76797d73d48"
+  },
+  "6657": {
+   "person": "金艺琳",
+   "styleTags": [
+    "贴身",
+    "收腰",
+    "居家"
+   ],
+   "message_id": 6740,
+   "sent_at": "2026-12-23T07:56:12.046533+00:00",
+   "sha256": "e30e31b14063acebd5e4c6b408d2b54ed76e387b1e89cacc52774098196e8416"
+  },
+  "6658": {
+   "person": "金艺琳",
+   "styleTags": [
+    "近景",
+    "长发",
+    "肩颈线条"
+   ],
+   "message_id": 6741,
+   "sent_at": "2026-12-23T07:56:12.046533+00:00",
+   "sha256": "b6dde60b4bca8153f92c55ec9afc8780a5d49bd09d56398a618eeaf1849110d6"
+  },
+  "6659": {
+   "person": "金艺琳",
+   "styleTags": [
+    "无袖",
+    "薄纱",
+    "暗调"
+   ],
+   "message_id": 6742,
+   "sent_at": "2026-12-23T07:56:12.046533+00:00",
+   "sha256": "58383e39415ee78fc8dee7bdd9edc356fe11e94bfab53fa333f42f421a1be25e"
+  },
+  "6660": {
+   "person": "李彩领",
+   "styleTags": [
+    "镂空",
+    "束身",
+    "舞台",
+    "黑白"
+   ],
+   "message_id": 6743,
+   "sent_at": "2026-12-23T07:56:19.480053+00:00",
+   "sha256": "299e3cfbf175be8704ea3ad4ae23f7493d5e8e6355088d3a0d4b48053433d3ab"
+  },
+  "6661": {
+   "person": "李彩领",
+   "styleTags": [
+    "吊带",
+    "缎面",
+    "露腰",
+    "肩颈线条"
+   ],
+   "message_id": 6744,
+   "sent_at": "2026-12-23T07:56:19.480053+00:00",
+   "sha256": "42eaaffed593ff8c5a247c150f9f2c9cbe54ceb18de5cf693a54694b5f59b097"
+  },
+  "6662": {
+   "person": "李彩领",
+   "styleTags": [
+    "短款上衣",
+    "露腰",
+    "舞台"
+   ],
+   "message_id": 6745,
+   "sent_at": "2026-12-23T07:56:19.480053+00:00",
+   "sha256": "68f7f67a9517a15efd9a5e4932ad977f7a246e24ee4979134d70adefdc6928e0"
+  },
+  "6663": {
+   "person": "李彩领",
+   "styleTags": [
+    "吊带",
+    "坐姿",
+    "肩颈线条"
+   ],
+   "message_id": 6746,
+   "sent_at": "2026-12-23T07:56:19.480053+00:00",
+   "sha256": "d29e497e8fb0f68def8d35b6e805f078ce2a4aa111602c29ae0eb74741d609a1"
+  },
+  "6664": {
+   "person": "李彩领",
+   "styleTags": [
+    "一字肩",
+    "迷你裙",
+    "肩颈线条"
+   ],
+   "message_id": 6747,
+   "sent_at": "2026-12-23T07:56:19.480053+00:00",
+   "sha256": "16dd6c3cffb505f69b19c4d38997e3a9fea83d41acbcfd7ab78b18ff2adc2151"
+  },
+  "6665": {
+   "person": "孙彩瑛",
+   "styleTags": [
+    "镂空",
+    "绑带",
+    "迷你裙",
+    "舞台"
+   ],
+   "message_id": 6748,
+   "sent_at": "2026-12-23T07:56:26.767367+00:00",
+   "sha256": "aae52514ef5fc3285a8575dbfb58d713ba63205916d60f25aabbe987e919d46c"
+  },
+  "6666": {
+   "person": "孙彩瑛",
+   "styleTags": [
+    "短款上衣",
+    "露腰",
+    "牛仔裤",
+    "舞台"
+   ],
+   "message_id": 6749,
+   "sent_at": "2026-12-23T07:56:26.767367+00:00",
+   "sha256": "b0ee90d243da1d98a64bb33f164019a6704d000de0b4aa3935af8c48508b8f6d"
+  },
+  "6667": {
+   "person": "孙彩瑛",
+   "styleTags": [
+    "短款上衣",
+    "露腰",
+    "迷你裙"
+   ],
+   "message_id": 6750,
+   "sent_at": "2026-12-23T07:56:26.767367+00:00",
+   "sha256": "c526e0cc217c6fe9acadd187ecf9536dd714d0452e4fdaeb101653607a720ea9"
+  },
+  "6668": {
+   "person": "孙彩瑛",
+   "styleTags": [
+    "近景",
+    "长发",
+    "肩颈线条"
+   ],
+   "message_id": 6751,
+   "sent_at": "2026-12-23T07:56:26.767367+00:00",
+   "sha256": "13a36b8697fa7e38caa7f103909e49c7a5163372a9bf86eb74541c14b5df062c"
+  },
+  "6669": {
+   "person": "孙彩瑛",
+   "styleTags": [
+    "近景",
+    "长发",
+    "自然光"
+   ],
+   "message_id": 6752,
+   "sent_at": "2026-12-23T07:56:26.767367+00:00",
+   "sha256": "dabe28ae0f9aa0f50e0d814746c09380200ebfda57549d70e915e75b6ad33d93"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-23T07:45:15.809004+00:00"
+   "at": "2026-12-23T07:55:21.815866+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -74150,39 +74377,39 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-23T07:45:20.006181+00:00"
+   "at": "2026-12-23T07:55:25.985745+00:00"
   },
   "1369": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-23T07:45:24.065432+00:00"
+   "at": "2026-12-23T07:55:30.060994+00:00"
   },
   "2769": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-23T07:45:15.863090+00:00"
+   "at": "2026-12-23T07:55:21.868146+00:00"
   },
   "4014": {
    "error": "HTTPError: HTTP Error 404: Not Found",
-   "at": "2026-12-23T07:45:28.226688+00:00"
+   "at": "2026-12-23T07:55:34.267456+00:00"
   },
   "5514": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-23T07:45:32.335432+00:00"
+   "at": "2026-12-23T07:55:38.366095+00:00"
   },
   "6029": {
    "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 32-37: ordinal not in range(128)",
-   "at": "2026-12-23T07:45:36.360485+00:00"
+   "at": "2026-12-23T07:55:42.406096+00:00"
   },
   "6471": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-23T07:45:40.454940+00:00"
+   "at": "2026-12-23T07:55:46.491051+00:00"
   },
   "6558": {
    "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>",
-   "at": "2026-12-23T07:45:45.467641+00:00"
+   "at": "2026-12-23T07:55:51.501781+00:00"
   },
   "6610": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-23T07:45:49.546040+00:00"
+   "at": "2026-12-23T07:55:55.562080+00:00"
   }
  }
 }
