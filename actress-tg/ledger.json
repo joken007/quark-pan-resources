@@ -73065,12 +73065,220 @@
    "message_id": 6636,
    "sent_at": "2026-12-23T06:10:19.025711+00:00",
    "sha256": "ef4a58e025d74b1a1dc7c98f3efbd6f4d0f7faa1fedc4a96f2d3fb0de5954316"
+  },
+  "6553": {
+   "person": "姜惠元",
+   "styleTags": [
+    "吊带",
+    "肩颈线条",
+    "坐姿"
+   ],
+   "message_id": 6637,
+   "sent_at": "2026-12-23T06:31:08.644404+00:00",
+   "sha256": "eb3c437ff6ea4d5367eb75a74e45f3d5aabbaa2f406ac67f03ef3f24742c2cf7"
+  },
+  "6554": {
+   "person": "姜惠元",
+   "styleTags": [
+    "挂脖",
+    "肩颈线条",
+    "近景"
+   ],
+   "message_id": 6638,
+   "sent_at": "2026-12-23T06:31:08.644404+00:00",
+   "sha256": "675c07d228a3a7496ef6d74bc81d571527ca807264d9a8f534ca9e467b116070"
+  },
+  "6555": {
+   "person": "姜惠元",
+   "styleTags": [
+    "日常",
+    "近景",
+    "自然光"
+   ],
+   "message_id": 6639,
+   "sent_at": "2026-12-23T06:31:08.644404+00:00",
+   "sha256": "9591c39ef99a4ae6fee7f18cc02b1d44810cae3da75dfe948d0ba83b1d64e02e"
+  },
+  "6556": {
+   "person": "姜惠元",
+   "styleTags": [
+    "湿发",
+    "近景",
+    "户外"
+   ],
+   "message_id": 6640,
+   "sent_at": "2026-12-23T06:31:08.644404+00:00",
+   "sha256": "b0165871c72a4cfad17d9fc07015f8409f6130b14325473582f6c3843ad10700"
+  },
+  "6557": {
+   "person": "姜惠元",
+   "styleTags": [
+    "日常",
+    "近景",
+    "蓝天"
+   ],
+   "message_id": 6641,
+   "sent_at": "2026-12-23T06:31:08.644404+00:00",
+   "sha256": "5342adb70e0317a70bf71adedf500b2f2e39bf7837a6b0275c4a70eda439edf5"
+  },
+  "6559": {
+   "person": "李惠利",
+   "styleTags": [
+    "吊带",
+    "短裙",
+    "全身"
+   ],
+   "message_id": 6642,
+   "sent_at": "2026-12-23T06:31:17.206681+00:00",
+   "sha256": "1c3a86902b32adf244a4159d54dd7c0a75e91e0f750dfe4e450eabd53d809407"
+  },
+  "6560": {
+   "person": "李惠利",
+   "styleTags": [
+    "吊带",
+    "短裙",
+    "全身"
+   ],
+   "message_id": 6643,
+   "sent_at": "2026-12-23T06:31:17.206681+00:00",
+   "sha256": "0a9d3845bf91c86ce64664a449e327ab51a9fc6fcfaba27e03370c7d5ada2259"
+  },
+  "6561": {
+   "person": "李惠利",
+   "styleTags": [
+    "无袖",
+    "肩颈线条",
+    "全身"
+   ],
+   "message_id": 6644,
+   "sent_at": "2026-12-23T06:31:17.206681+00:00",
+   "sha256": "904035136e5fa779946abecaf1c242eef7a5b8b73806871381c7478f8cc9ac18"
+  },
+  "6562": {
+   "person": "李惠利",
+   "styleTags": [
+    "日常",
+    "近景"
+   ],
+   "message_id": 6645,
+   "sent_at": "2026-12-23T06:31:17.206681+00:00",
+   "sha256": "c0cbff509f81c5b08ecda91e74316421ecaf50d647dec39ed41d7f6f8d0e49c7"
+  },
+  "6563": {
+   "person": "Lisa",
+   "styleTags": [
+    "露肩",
+    "坐姿",
+    "杂志大片"
+   ],
+   "message_id": 6646,
+   "sent_at": "2026-12-23T06:31:26.366156+00:00",
+   "sha256": "447b4d4d124cfec4aa7f67d7a4f2dac63f55349d48cd38bfea4475d3da7f1895"
+  },
+  "6564": {
+   "person": "Lisa",
+   "styleTags": [
+    "无袖",
+    "短发",
+    "近景"
+   ],
+   "message_id": 6647,
+   "sent_at": "2026-12-23T06:31:26.366156+00:00",
+   "sha256": "36338de6f8be708ee8b675f7d7fb38ae597afb140c42abfc66ddb52c9303ccd4"
+  },
+  "6565": {
+   "person": "Lisa",
+   "styleTags": [
+    "单肩",
+    "肩颈线条",
+    "自然笑"
+   ],
+   "message_id": 6648,
+   "sent_at": "2026-12-23T06:31:26.366156+00:00",
+   "sha256": "0abacb657be9ab23cec48ceb25a74d493f1fd1e480292c4451ab3e207f16b5c2"
+  },
+  "6566": {
+   "person": "Lisa",
+   "styleTags": [
+    "露肩",
+    "露腰",
+    "牛仔短裤"
+   ],
+   "message_id": 6649,
+   "sent_at": "2026-12-23T06:31:26.366156+00:00",
+   "sha256": "d7ee5b290b8a7380be8fd57405ed6cb09779f9356e9f3934338935b2085e31f4"
+  },
+  "6567": {
+   "person": "Lisa",
+   "styleTags": [
+    "露腰",
+    "贴身",
+    "全身"
+   ],
+   "message_id": 6650,
+   "sent_at": "2026-12-23T06:31:26.366156+00:00",
+   "sha256": "cca9775b71d1c706ce7f74a9d0061320a11e6dfbe95567526637308948dd256d"
+  },
+  "6568": {
+   "person": "张元英",
+   "styleTags": [
+    "吊带",
+    "肩颈线条",
+    "夜晚"
+   ],
+   "message_id": 6651,
+   "sent_at": "2026-12-23T06:31:34.952865+00:00",
+   "sha256": "0fa1926fedc5d6c61fd92f2331a72d7dc2b60dfe43e19571b0fb4acc4c5017fd"
+  },
+  "6569": {
+   "person": "张元英",
+   "styleTags": [
+    "吊带",
+    "肩颈线条",
+    "近景"
+   ],
+   "message_id": 6652,
+   "sent_at": "2026-12-23T06:31:34.952865+00:00",
+   "sha256": "d733e0559721e2f359a59297de79ae1ea3343106875142485fc7c94a216a2a30"
+  },
+  "6570": {
+   "person": "张元英",
+   "styleTags": [
+    "蕾丝",
+    "近景",
+    "自然光"
+   ],
+   "message_id": 6653,
+   "sent_at": "2026-12-23T06:31:34.952865+00:00",
+   "sha256": "7c851151045f80712ecc0bc201476aded7a6b0fcebd921e9fd1a608692497c51"
+  },
+  "6571": {
+   "person": "张元英",
+   "styleTags": [
+    "吊带",
+    "肩颈线条",
+    "近景"
+   ],
+   "message_id": 6654,
+   "sent_at": "2026-12-23T06:31:34.952865+00:00",
+   "sha256": "cc13b4cb00d2c63cec5882fee19e6aaca7a197b12220a55c1747191e48e4aeae"
+  },
+  "6572": {
+   "person": "张元英",
+   "styleTags": [
+    "短款上衣",
+    "露腰",
+    "牛仔裤"
+   ],
+   "message_id": 6655,
+   "sent_at": "2026-12-23T06:31:34.952865+00:00",
+   "sha256": "125123c79ab67367c26535b6ef500d7c45e402ed00435aff8dcec0369c42fe4d"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-23T06:07:27.404319+00:00"
+   "at": "2026-12-23T06:30:27.380155+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -73078,35 +73286,39 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-23T06:07:31.764287+00:00"
+   "at": "2026-12-23T06:30:31.635010+00:00"
   },
   "1369": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-23T06:07:35.825755+00:00"
+   "at": "2026-12-23T06:30:35.707675+00:00"
   },
   "2769": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-23T06:07:27.518248+00:00"
+   "at": "2026-12-23T06:30:27.479465+00:00"
   },
   "4014": {
    "error": "HTTPError: HTTP Error 404: Not Found",
-   "at": "2026-12-23T06:07:39.897718+00:00"
+   "at": "2026-12-23T06:30:39.854015+00:00"
   },
   "5514": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-23T06:07:44.084977+00:00"
+   "at": "2026-12-23T06:30:44.009075+00:00"
   },
   "6029": {
    "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 32-37: ordinal not in range(128)",
-   "at": "2026-12-23T06:07:48.116528+00:00"
+   "at": "2026-12-23T06:30:48.034695+00:00"
   },
   "6471": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-23T06:07:52.285543+00:00"
+   "at": "2026-12-23T06:30:52.175794+00:00"
   },
   "6542": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-23T06:08:11.676580+00:00"
+   "at": "2026-12-23T06:30:58.139855+00:00"
+  },
+  "6558": {
+   "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>",
+   "at": "2026-12-23T06:31:13.477131+00:00"
   }
  }
 }
