@@ -94034,12 +94034,52 @@
    "message_id": 8353,
    "sent_at": "2026-12-24T13:56:23.725685+00:00",
    "sha256": "17b0431d3d9f4144e3f1c4da6a87f085acf73812f9bb06fe28b055555ee4e4a4"
+  },
+  "8269": {
+   "person": "姜贞羽",
+   "styleTags": [
+    "吊带",
+    "肩颈线条",
+    "性感",
+    "夜晚",
+    "湿发"
+   ],
+   "message_id": 8354,
+   "sent_at": "2026-12-24T14:22:26.669674+00:00",
+   "sha256": "05b3eb7ea2e6fac5134a50f9a641d11461c79c662421aa82136d6a48bf26e4d3"
+  },
+  "8275": {
+   "person": "王子璇",
+   "styleTags": [
+    "吊带",
+    "肩颈线条",
+    "性感",
+    "近景",
+    "长发",
+    "角落极小网址水印"
+   ],
+   "message_id": 8355,
+   "sent_at": "2026-12-24T14:22:34.806673+00:00",
+   "sha256": "0a33faed02512c8701c291422d8c5d5e321af87c26167ddc24204417135ad579"
+  },
+  "8276": {
+   "person": "迪丽热巴",
+   "styleTags": [
+    "抹胸",
+    "肩颈线条",
+    "性感",
+    "贴身",
+    "长发"
+   ],
+   "message_id": 8356,
+   "sent_at": "2026-12-24T14:22:40.582153+00:00",
+   "sha256": "32cb92c42032e5e833fa516c31e6876d9d981589f602b66e2c9160c5c378f666"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T13:54:55.684594+00:00"
+   "at": "2026-12-24T14:21:42.251327+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -94047,55 +94087,51 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T13:54:59.952825+00:00"
+   "at": "2026-12-24T14:21:46.498824+00:00"
   },
   "1369": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T13:55:04.039692+00:00"
+   "at": "2026-12-24T14:21:50.590737+00:00"
   },
   "2769": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T13:54:55.782702+00:00"
+   "at": "2026-12-24T14:21:42.338004+00:00"
   },
   "4014": {
    "error": "HTTPError: HTTP Error 404: Not Found",
-   "at": "2026-12-24T13:55:08.238030+00:00"
+   "at": "2026-12-24T14:21:54.792905+00:00"
   },
   "5514": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T13:55:12.342563+00:00"
+   "at": "2026-12-24T14:21:58.873147+00:00"
   },
   "6029": {
    "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 32-37: ordinal not in range(128)",
-   "at": "2026-12-24T13:55:16.426336+00:00"
+   "at": "2026-12-24T14:22:02.959106+00:00"
   },
   "6471": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T13:55:20.524467+00:00"
+   "at": "2026-12-24T14:22:07.081246+00:00"
   },
   "6610": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T13:55:24.594794+00:00"
+   "at": "2026-12-24T14:22:11.184309+00:00"
   },
   "7785": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T13:55:28.738362+00:00"
+   "at": "2026-12-24T14:22:15.316221+00:00"
   },
   "7797": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T13:55:28.774628+00:00"
+   "at": "2026-12-24T14:22:15.360375+00:00"
   },
   "7986": {
    "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 32-34: ordinal not in range(128)",
-   "at": "2026-12-24T13:55:04.039999+00:00"
+   "at": "2026-12-24T14:21:50.591005+00:00"
   },
   "8061": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T13:55:32.839020+00:00"
-  },
-  "8269": {
-   "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T13:56:03.178370+00:00"
+   "at": "2026-12-24T14:22:19.463109+00:00"
   }
  }
 }
