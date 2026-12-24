@@ -90786,12 +90786,276 @@
    "message_id": 8102,
    "sent_at": "2026-12-24T07:43:04.725460+00:00",
    "sha256": "207cbb5b813d6b8ffae5b0608524470c304abbc6f83c2cbfe7fa2c0d21d9b891"
+  },
+  "8022": {
+   "person": "Jennie",
+   "styleTags": [
+    "一字肩",
+    "露肩",
+    "肩颈线条",
+    "性感",
+    "黑白",
+    "长发"
+   ],
+   "message_id": 8103,
+   "sent_at": "2026-12-24T07:59:04.319694+00:00",
+   "sha256": "69526e1151b0fcdcfac6dc9891a0c73b2a98a127a28cea5459ae9fa126fe51b0"
+  },
+  "8023": {
+   "person": "Jennie",
+   "styleTags": [
+    "吊带",
+    "露腰",
+    "牛仔裤",
+    "躺姿",
+    "性感",
+    "床边",
+    "肩颈线条"
+   ],
+   "message_id": 8104,
+   "sent_at": "2026-12-24T07:59:04.319694+00:00",
+   "sha256": "53f425c0ce75ebbb4e789e9b96e446756289eca7f840ce8f283a48cfbdc0115c"
+  },
+  "8024": {
+   "person": "Jennie",
+   "styleTags": [
+    "CK品牌",
+    "牛仔裤",
+    "躺姿",
+    "白T恤",
+    "角落极小署名"
+   ],
+   "message_id": 8105,
+   "sent_at": "2026-12-24T07:59:04.319694+00:00",
+   "sha256": "2b38a263cb7512bb949057a725c38d6b226c14106c5bbac6130251913381a3ca"
+  },
+  "8025": {
+   "person": "Jennie",
+   "styleTags": [
+    "吊带",
+    "牛仔裤",
+    "躺姿",
+    "性感",
+    "肩颈线条"
+   ],
+   "message_id": 8106,
+   "sent_at": "2026-12-24T07:59:04.319694+00:00",
+   "sha256": "6b94b359940a4a5ebf6ef81717a8d3bafbd8537f419266c107964195e084e7d8"
+  },
+  "8040": {
+   "person": "Jennie",
+   "styleTags": [
+    "CK品牌",
+    "短款上衣",
+    "露腰",
+    "性感",
+    "角落极小署名"
+   ],
+   "message_id": 8107,
+   "sent_at": "2026-12-24T07:59:04.319694+00:00",
+   "sha256": "d2d82a063028e97489711d28916f0262c3dea9b651f326336bbf4c8fd8aec67e"
+  },
+  "8026": {
+   "person": "Lisa",
+   "styleTags": [
+    "泳装",
+    "比基尼",
+    "露背",
+    "腰线",
+    "性感",
+    "海边"
+   ],
+   "message_id": 8108,
+   "sent_at": "2026-12-24T07:59:16.393619+00:00",
+   "sha256": "75dc485384ce84631ea300df4207dd02dd90ad012dd9e7b28fb618778c1f985d"
+  },
+  "8027": {
+   "person": "Lisa",
+   "styleTags": [
+    "短款上衣",
+    "露腰",
+    "性感",
+    "街道",
+    "长发"
+   ],
+   "message_id": 8109,
+   "sent_at": "2026-12-24T07:59:16.393619+00:00",
+   "sha256": "85e89c618e5ae94be13ae44bbe26010154c7e7a5e3259f4f3a1dfa7bf0654f28"
+  },
+  "8028": {
+   "person": "Lisa",
+   "styleTags": [
+    "抹胸",
+    "露腰",
+    "肩颈线条",
+    "性感",
+    "黑白",
+    "自然笑"
+   ],
+   "message_id": 8110,
+   "sent_at": "2026-12-24T07:59:16.393619+00:00",
+   "sha256": "7d5a88af1101dc83e858e57c3056df4666934dce475c448744b1bafa57721773"
+  },
+  "8029": {
+   "person": "Lisa",
+   "styleTags": [
+    "抹胸",
+    "束身",
+    "肩颈线条",
+    "性感",
+    "近景",
+    "暗调"
+   ],
+   "message_id": 8111,
+   "sent_at": "2026-12-24T07:59:16.393619+00:00",
+   "sha256": "1405dfb888078e55a0ff5b5d7bc8f022a0d6ab1c5de9054580c1850f95115fcd"
+  },
+  "8041": {
+   "person": "Lisa",
+   "styleTags": [
+    "吊带",
+    "肩颈线条",
+    "近景",
+    "长发",
+    "性感"
+   ],
+   "message_id": 8112,
+   "sent_at": "2026-12-24T07:59:16.393619+00:00",
+   "sha256": "21149f7c7e0b6326d4dd80deac9ef67264f0219a9d28feae86fef109332af311"
+  },
+  "8030": {
+   "person": "Rosé",
+   "styleTags": [
+    "露肩",
+    "肩颈线条",
+    "迷你裙",
+    "性感",
+    "长发"
+   ],
+   "message_id": 8113,
+   "sent_at": "2026-12-24T07:59:24.206069+00:00",
+   "sha256": "2eb5ef995f1afc43752ca493d988968eab61638b1951b526a81feb93ddfdd6e5"
+  },
+  "8031": {
+   "person": "Rosé",
+   "styleTags": [
+    "近景",
+    "肩颈线条",
+    "亮片",
+    "长发"
+   ],
+   "message_id": 8114,
+   "sent_at": "2026-12-24T07:59:24.206069+00:00",
+   "sha256": "db5c87930d030f17b3fb3a265e351a814460e5ac658bff18191d0e40bf0fa5fb"
+  },
+  "8032": {
+   "person": "Rosé",
+   "styleTags": [
+    "蕾丝",
+    "迷你裙",
+    "腿部线条",
+    "性感",
+    "束身"
+   ],
+   "message_id": 8115,
+   "sent_at": "2026-12-24T07:59:24.206069+00:00",
+   "sha256": "25a0f9bb73bde13b99c1749323718718c25d7268e64ee0cf08c229bc6efaa215"
+  },
+  "8033": {
+   "person": "Rosé",
+   "styleTags": [
+    "短款上衣",
+    "露腰",
+    "性感",
+    "皮革"
+   ],
+   "message_id": 8116,
+   "sent_at": "2026-12-24T07:59:24.206069+00:00",
+   "sha256": "ac4b1efd6019ddeeab3cdcb8435648c038a7510d896ed183f92e63ab6069bde2"
+  },
+  "8034": {
+   "person": "Rosé",
+   "styleTags": [
+    "露肩",
+    "肩颈线条",
+    "性感",
+    "近景",
+    "长发"
+   ],
+   "message_id": 8117,
+   "sent_at": "2026-12-24T07:59:24.206069+00:00",
+   "sha256": "f5af1dafa207e4a5ac3cb75396d38c1bd57fcdc77af70aacedc7fd5e2ff594fb"
+  },
+  "8035": {
+   "person": "金智秀",
+   "styleTags": [
+    "蕾丝",
+    "束身",
+    "性感",
+    "坐姿",
+    "角落极小署名",
+    "杂志大片"
+   ],
+   "message_id": 8118,
+   "sent_at": "2026-12-24T07:59:32.306127+00:00",
+   "sha256": "e1cebc3a4fbfb7d7386e739f208f4708e1205ce357c32d9433968948ffe52bf7"
+  },
+  "8036": {
+   "person": "金智秀",
+   "styleTags": [
+    "短裙",
+    "腿部线条",
+    "性感",
+    "街道",
+    "夜晚"
+   ],
+   "message_id": 8119,
+   "sent_at": "2026-12-24T07:59:32.306127+00:00",
+   "sha256": "f7407df04f7376afe676d422da067ad9ccf97878fd7aeb6f650d435f7d3da3d5"
+  },
+  "8037": {
+   "person": "金智秀",
+   "styleTags": [
+    "短款上衣",
+    "露腰",
+    "露脐",
+    "牛仔裤",
+    "性感"
+   ],
+   "message_id": 8120,
+   "sent_at": "2026-12-24T07:59:32.306127+00:00",
+   "sha256": "99c101324c79e05ace70ab8d1bebf18254451d84ae6dbd5968c7bae726f1cb39"
+  },
+  "8038": {
+   "person": "金智秀",
+   "styleTags": [
+    "挂脖",
+    "短款上衣",
+    "迷你裙",
+    "性感",
+    "肩颈线条"
+   ],
+   "message_id": 8121,
+   "sent_at": "2026-12-24T07:59:32.306127+00:00",
+   "sha256": "6df1a36a1305388ec4f2f058b841813a23a227b146206060f89828d617b07515"
+  },
+  "8039": {
+   "person": "金智秀",
+   "styleTags": [
+    "白衬衣",
+    "近景",
+    "长发",
+    "清透淡妆"
+   ],
+   "message_id": 8122,
+   "sent_at": "2026-12-24T07:59:32.306127+00:00",
+   "sha256": "7bd2c8daf3c652ac9ee58b450462d4b3fb4f5fec70fc9c24fa69078b6e74b5bb"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T07:43:34.934038+00:00"
+   "at": "2026-12-24T07:58:25.406997+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -90799,47 +91063,47 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T07:43:39.044014+00:00"
+   "at": "2026-12-24T07:58:29.512713+00:00"
   },
   "1369": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T07:43:43.109717+00:00"
+   "at": "2026-12-24T07:58:33.577229+00:00"
   },
   "2769": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T07:43:34.956545+00:00"
+   "at": "2026-12-24T07:58:25.441789+00:00"
   },
   "4014": {
    "error": "HTTPError: HTTP Error 404: Not Found",
-   "at": "2026-12-24T07:43:47.178685+00:00"
+   "at": "2026-12-24T07:58:37.739017+00:00"
   },
   "5514": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T07:43:51.241111+00:00"
+   "at": "2026-12-24T07:58:41.814429+00:00"
   },
   "6029": {
    "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 32-37: ordinal not in range(128)",
-   "at": "2026-12-24T07:43:55.280424+00:00"
+   "at": "2026-12-24T07:58:45.872139+00:00"
   },
   "6471": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T07:43:59.343987+00:00"
+   "at": "2026-12-24T07:58:49.965463+00:00"
   },
   "6610": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T07:44:03.405666+00:00"
+   "at": "2026-12-24T07:58:54.023736+00:00"
   },
   "7785": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T07:44:07.481023+00:00"
+   "at": "2026-12-24T07:59:08.525946+00:00"
   },
   "7797": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T07:44:07.504973+00:00"
+   "at": "2026-12-24T07:59:08.543847+00:00"
   },
   "7986": {
    "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 32-34: ordinal not in range(128)",
-   "at": "2026-12-24T07:43:43.109978+00:00"
+   "at": "2026-12-24T07:58:33.577407+00:00"
   }
  }
 }
