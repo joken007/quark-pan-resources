@@ -93889,12 +93889,157 @@
    "message_id": 8342,
    "sent_at": "2026-12-24T13:23:42.042197+00:00",
    "sha256": "bd122c3b9b00c675994ba128d8671c4094efe81271966365d14e2b0f5608c40a"
+  },
+  "8263": {
+   "person": "孔雪儿",
+   "styleTags": [
+    "吊带",
+    "缎面",
+    "肩颈线条",
+    "性感",
+    "长裙"
+   ],
+   "message_id": 8343,
+   "sent_at": "2026-12-24T13:55:55.480923+00:00",
+   "sha256": "1e1ef5a45022a5bd111c45d5ed6ed558a1dbb79ac5185cbd3f7ed45bb11044b9"
+  },
+  "8264": {
+   "person": "孔雪儿",
+   "styleTags": [
+    "迷你裙",
+    "过膝靴",
+    "腿部线条",
+    "性感",
+    "皮革"
+   ],
+   "message_id": 8344,
+   "sent_at": "2026-12-24T13:55:55.480923+00:00",
+   "sha256": "97c77eccd4ac472408152ece0b441bf50cc73cca1616828a067f2af67eae6b7e"
+  },
+  "8265": {
+   "person": "孔雪儿",
+   "styleTags": [
+    "蕾丝",
+    "束身",
+    "肩颈线条",
+    "性感",
+    "夜晚"
+   ],
+   "message_id": 8345,
+   "sent_at": "2026-12-24T13:55:55.480923+00:00",
+   "sha256": "d10549a260ade4c92507e14eeecd555a8caeb67a7fd0acd81e5af3beeca3ab71"
+  },
+  "8266": {
+   "person": "孔雪儿",
+   "styleTags": [
+    "短款上衣",
+    "露腰",
+    "迷你裙",
+    "腿部线条",
+    "性感",
+    "沙发"
+   ],
+   "message_id": 8346,
+   "sent_at": "2026-12-24T13:55:55.480923+00:00",
+   "sha256": "bb4e7bdb6f51f8ec8172c1201763b6e2e34fccd29d4f14466ffc6914973424dc"
+  },
+  "8267": {
+   "person": "孔雪儿",
+   "styleTags": [
+    "皮革",
+    "露肩",
+    "回眸",
+    "肩颈线条",
+    "性感"
+   ],
+   "message_id": 8347,
+   "sent_at": "2026-12-24T13:55:55.480923+00:00",
+   "sha256": "9791a0be49637ec2c8febc119a0695cb3c778532e7bbe309e5b59f681930ff48"
+  },
+  "8268": {
+   "person": "姜贞羽",
+   "styleTags": [
+    "针织",
+    "吊带",
+    "肩颈线条",
+    "性感",
+    "户外",
+    "伸懒腰"
+   ],
+   "message_id": 8348,
+   "sent_at": "2026-12-24T13:56:07.939804+00:00",
+   "sha256": "ac2c790993d6ef3b46aa5cce8650d120e3ad94826854fdc7430bfd91889ff278"
+  },
+  "8270": {
+   "person": "姜贞羽",
+   "styleTags": [
+    "亮片",
+    "吊带",
+    "肩颈线条",
+    "性感",
+    "近景"
+   ],
+   "message_id": 8349,
+   "sent_at": "2026-12-24T13:56:07.939804+00:00",
+   "sha256": "9158d28a585498f0e86928d2bb598c70558a8254daffee14b4105f7b77c618c9"
+  },
+  "8271": {
+   "person": "杨超越",
+   "styleTags": [
+    "吊带",
+    "肩颈线条",
+    "性感",
+    "近景",
+    "居家"
+   ],
+   "message_id": 8350,
+   "sent_at": "2026-12-24T13:56:15.012450+00:00",
+   "sha256": "eeedda379b74c7b03ac855d651d05731054bf3786d20c8d900692af9b5956ddd"
+  },
+  "8272": {
+   "person": "杨超越",
+   "styleTags": [
+    "抹胸",
+    "高开衩",
+    "长裙",
+    "腿部线条",
+    "性感",
+    "缎面"
+   ],
+   "message_id": 8351,
+   "sent_at": "2026-12-24T13:56:15.012450+00:00",
+   "sha256": "99bea1b742b3e158393ee7c1f3ad759c2cf0320f5a720dca79ae8dd4985c4d22"
+  },
+  "8273": {
+   "person": "陈昊宇",
+   "styleTags": [
+    "露肩",
+    "肩颈线条",
+    "性感",
+    "近景",
+    "自然光"
+   ],
+   "message_id": 8352,
+   "sent_at": "2026-12-24T13:56:23.725685+00:00",
+   "sha256": "5faf725800371a0688a6fded87d53825619c826b6a8fe70eefd2ebb9723aa644"
+  },
+  "8274": {
+   "person": "陈昊宇",
+   "styleTags": [
+    "迷你裙",
+    "腿部线条",
+    "日常",
+    "长发"
+   ],
+   "message_id": 8353,
+   "sent_at": "2026-12-24T13:56:23.725685+00:00",
+   "sha256": "17b0431d3d9f4144e3f1c4da6a87f085acf73812f9bb06fe28b055555ee4e4a4"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T13:22:29.528651+00:00"
+   "at": "2026-12-24T13:54:55.684594+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -93902,51 +94047,55 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T13:22:33.635424+00:00"
+   "at": "2026-12-24T13:54:59.952825+00:00"
   },
   "1369": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T13:22:37.690898+00:00"
+   "at": "2026-12-24T13:55:04.039692+00:00"
   },
   "2769": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T13:22:29.562991+00:00"
+   "at": "2026-12-24T13:54:55.782702+00:00"
   },
   "4014": {
    "error": "HTTPError: HTTP Error 404: Not Found",
-   "at": "2026-12-24T13:22:41.756078+00:00"
+   "at": "2026-12-24T13:55:08.238030+00:00"
   },
   "5514": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T13:22:45.827160+00:00"
+   "at": "2026-12-24T13:55:12.342563+00:00"
   },
   "6029": {
    "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 32-37: ordinal not in range(128)",
-   "at": "2026-12-24T13:22:49.867298+00:00"
+   "at": "2026-12-24T13:55:16.426336+00:00"
   },
   "6471": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T13:22:53.940222+00:00"
+   "at": "2026-12-24T13:55:20.524467+00:00"
   },
   "6610": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T13:22:58.000234+00:00"
+   "at": "2026-12-24T13:55:24.594794+00:00"
   },
   "7785": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T13:23:02.101986+00:00"
+   "at": "2026-12-24T13:55:28.738362+00:00"
   },
   "7797": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T13:23:02.126649+00:00"
+   "at": "2026-12-24T13:55:28.774628+00:00"
   },
   "7986": {
    "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 32-34: ordinal not in range(128)",
-   "at": "2026-12-24T13:22:37.691133+00:00"
+   "at": "2026-12-24T13:55:04.039999+00:00"
   },
   "8061": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T13:23:06.185436+00:00"
+   "at": "2026-12-24T13:55:32.839020+00:00"
+  },
+  "8269": {
+   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "at": "2026-12-24T13:56:03.178370+00:00"
   }
  }
 }
