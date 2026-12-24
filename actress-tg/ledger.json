@@ -93569,12 +93569,112 @@
    "message_id": 8316,
    "sent_at": "2026-12-24T12:49:38.841067+00:00",
    "sha256": "a448ee02b542900f51f210a9ba22dd415bf312807457ab8a95c843cb60032f6f"
+  },
+  "8237": {
+   "person": "蔡文静",
+   "styleTags": [
+    "近景",
+    "肩颈线条",
+    "清透淡妆"
+   ],
+   "message_id": 8317,
+   "sent_at": "2026-12-24T13:06:55.095384+00:00",
+   "sha256": "5367bd7d15e492f968350d998f02dcc78caf98fe689ac7488f5663adbfb1f12d"
+  },
+  "8238": {
+   "person": "蔡文静",
+   "styleTags": [
+    "吊带",
+    "露腰",
+    "性感",
+    "肩颈线条",
+    "回眸"
+   ],
+   "message_id": 8318,
+   "sent_at": "2026-12-24T13:06:55.095384+00:00",
+   "sha256": "95b94a91f52a3374c912c8f28233af64797320ea6ab944e5362dc8b8d0ba13d8"
+  },
+  "8239": {
+   "person": "蔡文静",
+   "styleTags": [
+    "露肩",
+    "海边",
+    "性感",
+    "躺姿",
+    "肩颈线条"
+   ],
+   "message_id": 8319,
+   "sent_at": "2026-12-24T13:06:55.095384+00:00",
+   "sha256": "46f340ed04583c9699fbb777c85b095642a97cbb4badfae0479c81dd7488bdd5"
+  },
+  "8240": {
+   "person": "毛晓彤",
+   "styleTags": [
+    "改良旗袍",
+    "迷你裙",
+    "性感",
+    "腿部线条"
+   ],
+   "message_id": 8320,
+   "sent_at": "2026-12-24T13:07:17.325616+00:00",
+   "sha256": "9403287568d562cb3bcf31411b48dcec50069dd30c7f1bf00e67a5e4ae16b4f5"
+  },
+  "8241": {
+   "person": "毛晓彤",
+   "styleTags": [
+    "长裙",
+    "海边",
+    "性感",
+    "坐姿",
+    "腿部线条"
+   ],
+   "message_id": 8321,
+   "sent_at": "2026-12-24T13:07:17.325616+00:00",
+   "sha256": "654d92f74883615d09f5ca410462a62504882ada15a7e55681cf537e8eb390a1"
+  },
+  "8242": {
+   "person": "王玉雯",
+   "styleTags": [
+    "露背",
+    "长裙",
+    "性感",
+    "背影",
+    "肩颈线条"
+   ],
+   "message_id": 8322,
+   "sent_at": "2026-12-24T13:07:25.055356+00:00",
+   "sha256": "91d1d96432ae52523e38efbe6e5d3677c86e2a8fc8a66a687ae54ada10d053b8"
+  },
+  "8243": {
+   "person": "王玉雯",
+   "styleTags": [
+    "吊带",
+    "性感",
+    "肩颈线条",
+    "近景"
+   ],
+   "message_id": 8323,
+   "sent_at": "2026-12-24T13:07:25.055356+00:00",
+   "sha256": "90a70307dc25ee5bb9b11ae2cb2fb694ea76d662ec8bd1217f3f6974c1f62982"
+  },
+  "8244": {
+   "person": "周洁琼",
+   "styleTags": [
+    "蕾丝",
+    "迷你裙",
+    "性感",
+    "舞台",
+    "腿部线条"
+   ],
+   "message_id": 8324,
+   "sent_at": "2026-12-24T13:07:30.961014+00:00",
+   "sha256": "10eb75003adf45e6766eb921a7369363602453aec0585336eb2d7ebfe126ee52"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T12:48:11.484046+00:00"
+   "at": "2026-12-24T13:06:08.644067+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -93582,51 +93682,51 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T12:48:15.753729+00:00"
+   "at": "2026-12-24T13:06:12.907019+00:00"
   },
   "1369": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T12:48:19.855438+00:00"
+   "at": "2026-12-24T13:06:17.011671+00:00"
   },
   "2769": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T12:48:11.606823+00:00"
+   "at": "2026-12-24T13:06:08.756304+00:00"
   },
   "4014": {
    "error": "HTTPError: HTTP Error 404: Not Found",
-   "at": "2026-12-24T12:48:24.003213+00:00"
+   "at": "2026-12-24T13:06:21.209249+00:00"
   },
   "5514": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T12:48:28.129135+00:00"
+   "at": "2026-12-24T13:06:25.275899+00:00"
   },
   "6029": {
    "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 32-37: ordinal not in range(128)",
-   "at": "2026-12-24T12:48:32.180936+00:00"
+   "at": "2026-12-24T13:06:29.336884+00:00"
   },
   "6471": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T12:48:36.317755+00:00"
+   "at": "2026-12-24T13:06:33.435334+00:00"
   },
   "6610": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T12:48:40.406871+00:00"
+   "at": "2026-12-24T13:06:37.499858+00:00"
   },
   "7785": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T12:48:44.549490+00:00"
+   "at": "2026-12-24T13:06:41.635131+00:00"
   },
   "7797": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T12:48:44.575674+00:00"
+   "at": "2026-12-24T13:06:41.680015+00:00"
   },
   "7986": {
    "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 32-34: ordinal not in range(128)",
-   "at": "2026-12-24T12:48:19.855693+00:00"
+   "at": "2026-12-24T13:06:17.011828+00:00"
   },
   "8061": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T12:48:48.669661+00:00"
+   "at": "2026-12-24T13:06:45.745241+00:00"
   }
  }
 }
