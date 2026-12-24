@@ -95743,12 +95743,151 @@
    "message_id": 8502,
    "sent_at": "2026-12-24T19:39:34.732230+00:00",
    "sha256": "281b16f6c1f83a17304ffa8aae9463b30a2fe389e17983d6fdbca559745081b7"
+  },
+  "20261225073101": {
+   "person": "金高银",
+   "styleTags": [
+    "西装",
+    "短发",
+    "坐姿"
+   ],
+   "message_id": 8503,
+   "sent_at": "2026-12-24T23:59:43.446927+00:00",
+   "sha256": "44dbc0b7646db7dca210f0eebe56784935633a2d21b89b970f33ed1ff74347ad"
+  },
+  "20261225073102": {
+   "person": "金高银",
+   "styleTags": [
+    "西装",
+    "白衬衣",
+    "短发"
+   ],
+   "message_id": 8504,
+   "sent_at": "2026-12-24T23:59:43.446927+00:00",
+   "sha256": "96599b01ecdacc6b8171dcdc847ec489aba0e722cbcab79984da26629bac5437"
+  },
+  "20261225073103": {
+   "person": "金高银",
+   "styleTags": [
+    "连衣裙",
+    "长发",
+    "自然笑"
+   ],
+   "message_id": 8505,
+   "sent_at": "2026-12-24T23:59:43.446927+00:00",
+   "sha256": "9a058e54ec9b74597b04cb47391604637e15816fb3dbbcd5594ed69098c5d1bd"
+  },
+  "20261225073104": {
+   "person": "金高银",
+   "styleTags": [
+    "针织",
+    "围巾",
+    "自然笑"
+   ],
+   "message_id": 8506,
+   "sent_at": "2026-12-24T23:59:43.446927+00:00",
+   "sha256": "c62c8a5e03e32162e74c4846016e31766d80e0fb08bdd6bc449ed611b31d6bc4"
+  },
+  "20261225073105": {
+   "person": "朴恩斌",
+   "styleTags": [
+    "夹克",
+    "长发",
+    "近景"
+   ],
+   "message_id": 8507,
+   "sent_at": "2026-12-24T23:59:58.258164+00:00",
+   "sha256": "5a465f370710dbb3ab36a5a6402c2805ccc70e27673b685b682fb2658b7245c9"
+  },
+  "20261225073106": {
+   "person": "朴恩斌",
+   "styleTags": [
+    "夹克",
+    "夜景",
+    "长发"
+   ],
+   "message_id": 8508,
+   "sent_at": "2026-12-24T23:59:58.258164+00:00",
+   "sha256": "3d0b98cbc8bcbed870c3bd0f5c64dc87ab43b16aa9eadaaa46835341310d9367"
+  },
+  "20261225073107": {
+   "person": "朴恩斌",
+   "styleTags": [
+    "白衬衣",
+    "长发"
+   ],
+   "message_id": 8509,
+   "sent_at": "2026-12-24T23:59:58.258164+00:00",
+   "sha256": "61dadc13a48eeff7e44db655cf09faf3a45c37d9dc0ac2fd05cf6223b26e2f9b"
+  },
+  "20261225073108": {
+   "person": "朴恩斌",
+   "styleTags": [
+    "西装",
+    "长发",
+    "近景"
+   ],
+   "message_id": 8510,
+   "sent_at": "2026-12-24T23:59:58.258164+00:00",
+   "sha256": "61c7f6821f013fb00d01924f71cb6af6eca18e21c95aac4ecc11e7afc7bf34bd"
+  },
+  "20261225073109": {
+   "person": "朴恩斌",
+   "styleTags": [
+    "夹克",
+    "长发"
+   ],
+   "message_id": 8511,
+   "sent_at": "2026-12-24T23:59:58.258164+00:00",
+   "sha256": "adeb2a8478a5862d6d33bf74337cef14cf05e878e2a8d87336054606c4e83f85"
+  },
+  "20261225073110": {
+   "person": "朴恩斌",
+   "styleTags": [
+    "针织外套",
+    "夜景"
+   ],
+   "message_id": 8512,
+   "sent_at": "2026-12-24T23:59:58.258164+00:00",
+   "sha256": "928e9f806a17f38d6193b568f32a7f0ee261942f4a7e53cd5bb258aabdff4562"
+  },
+  "20261225073111": {
+   "person": "朴恩斌",
+   "styleTags": [
+    "西装",
+    "短发",
+    "自然笑"
+   ],
+   "message_id": 8513,
+   "sent_at": "2026-12-24T23:59:58.258164+00:00",
+   "sha256": "cce7f3b1134295f4605f380568bed5fd96477213208408668fb577781cb2d195"
+  },
+  "20261225073112": {
+   "person": "朴恩斌",
+   "styleTags": [
+    "西装",
+    "短发",
+    "户外"
+   ],
+   "message_id": 8514,
+   "sent_at": "2026-12-24T23:59:58.258164+00:00",
+   "sha256": "d847239c51024d8639d12c3fde8f2157b9745d540ea4df7bb5e171eaf675c5b1"
+  },
+  "20261225073113": {
+   "person": "朴恩斌",
+   "styleTags": [
+    "西装",
+    "短发"
+   ],
+   "message_id": 8515,
+   "sent_at": "2026-12-24T23:59:58.258164+00:00",
+   "sha256": "bd5bb43a9c12b32b31bad6c6236a10d318984ebb1c72f069c52223efbdb1c023"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T20:47:11.823373+00:00"
+   "at": "2026-12-24T23:58:52.527602+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -95756,51 +95895,51 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T20:47:16.014173+00:00"
+   "at": "2026-12-24T23:58:56.805680+00:00"
   },
   "1369": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T20:47:20.115643+00:00"
+   "at": "2026-12-24T23:59:00.902173+00:00"
   },
   "2769": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T20:47:11.863448+00:00"
+   "at": "2026-12-24T23:58:52.620115+00:00"
   },
   "4014": {
    "error": "HTTPError: HTTP Error 404: Not Found",
-   "at": "2026-12-24T20:47:24.214591+00:00"
+   "at": "2026-12-24T23:59:05.115835+00:00"
   },
   "5514": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T20:47:28.324531+00:00"
+   "at": "2026-12-24T23:59:09.246862+00:00"
   },
   "6029": {
    "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 32-37: ordinal not in range(128)",
-   "at": "2026-12-24T20:47:32.372181+00:00"
+   "at": "2026-12-24T23:59:13.290174+00:00"
   },
   "6471": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T20:47:36.467238+00:00"
+   "at": "2026-12-24T23:59:17.413379+00:00"
   },
   "6610": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T20:47:40.558579+00:00"
+   "at": "2026-12-24T23:59:21.502264+00:00"
   },
   "7785": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T20:47:44.685370+00:00"
+   "at": "2026-12-24T23:59:25.667956+00:00"
   },
   "7797": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T20:47:44.720222+00:00"
+   "at": "2026-12-24T23:59:25.725539+00:00"
   },
   "7986": {
    "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 32-34: ordinal not in range(128)",
-   "at": "2026-12-24T20:47:20.115904+00:00"
+   "at": "2026-12-24T23:59:00.902354+00:00"
   },
   "8061": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T20:47:48.852324+00:00"
+   "at": "2026-12-24T23:59:29.821432+00:00"
   }
  }
 }
