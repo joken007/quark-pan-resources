@@ -89804,12 +89804,128 @@
    "message_id": 8024,
    "sent_at": "2026-12-24T05:59:01.382544+00:00",
    "sha256": "8a8fead65d0c9c7ec890ac80e2cf3a19dc2fd5794e74bd141c1573fb796db321"
+  },
+  "7943": {
+   "person": "孙珍妮",
+   "styleTags": [
+    "抹胸",
+    "薄纱",
+    "花",
+    "性感",
+    "肩颈线条"
+   ],
+   "message_id": 8025,
+   "sent_at": "2026-12-24T06:15:19.120810+00:00",
+   "sha256": "1c1358ebf6de4d5f3d6c365fbb773790e0521e9eaa7e6a9dca3179f636914ffa"
+  },
+  "7944": {
+   "person": "孙珍妮",
+   "styleTags": [
+    "白衬衣",
+    "牛仔裤",
+    "露肩",
+    "吊带",
+    "性感"
+   ],
+   "message_id": 8026,
+   "sent_at": "2026-12-24T06:15:19.120810+00:00",
+   "sha256": "914d5682589e95636599981711a88ea259f0b3e440a02dedb0e1f4e6f8e0e637"
+  },
+  "7945": {
+   "person": "孙珍妮",
+   "styleTags": [
+    "露背",
+    "背影",
+    "回眸",
+    "长裙",
+    "性感"
+   ],
+   "message_id": 8027,
+   "sent_at": "2026-12-24T06:15:19.120810+00:00",
+   "sha256": "29377abf5cbe3a0b433378927f2c2184fd32ff8a1383e0a33da8ac707438b883"
+  },
+  "7946": {
+   "person": "孙珍妮",
+   "styleTags": [
+    "蕾丝",
+    "近景",
+    "自然笑",
+    "肩颈线条"
+   ],
+   "message_id": 8028,
+   "sent_at": "2026-12-24T06:15:19.120810+00:00",
+   "sha256": "a0ad02a26549aea82caf50736ae5f944c193e55a72b8160bee6caa993701fb5a"
+  },
+  "7947": {
+   "person": "蔡文静",
+   "styleTags": [
+    "抹胸",
+    "缎面",
+    "长裙",
+    "坐姿",
+    "性感"
+   ],
+   "message_id": 8029,
+   "sent_at": "2026-12-24T06:16:08.321190+00:00",
+   "sha256": "f828e295d3faed9ef9061e70cda0d75511c130ff3444984e5f4f85b80780d064"
+  },
+  "7948": {
+   "person": "蔡文静",
+   "styleTags": [
+    "改良旗袍",
+    "收腰",
+    "贴身",
+    "性感",
+    "肩颈线条"
+   ],
+   "message_id": 8030,
+   "sent_at": "2026-12-24T06:16:08.321190+00:00",
+   "sha256": "89296db4c30cc4be99802cda04e7f96b727977b56eca5d8fa66349521a67aed1"
+  },
+  "7950": {
+   "person": "徐若晗",
+   "styleTags": [
+    "改良旗袍",
+    "挂脖",
+    "露肩",
+    "性感",
+    "全身"
+   ],
+   "message_id": 8031,
+   "sent_at": "2026-12-24T06:16:15.713604+00:00",
+   "sha256": "c1ae90af90cd3c330bfdaa2612332d45ce0a4369029ba24455aae7ef4b1634ad"
+  },
+  "7951": {
+   "person": "代露娃",
+   "styleTags": [
+    "无袖",
+    "露肩",
+    "自然光",
+    "自然笑",
+    "性感"
+   ],
+   "message_id": 8032,
+   "sent_at": "2026-12-24T06:16:24.308274+00:00",
+   "sha256": "ce3d5a3dd6d8b8e3c8687997bd8201495e7e9c502e0a46febdc51f99c1cd60bb"
+  },
+  "7952": {
+   "person": "代露娃",
+   "styleTags": [
+    "吊带",
+    "缎面",
+    "贴身",
+    "性感",
+    "肩颈线条"
+   ],
+   "message_id": 8033,
+   "sent_at": "2026-12-24T06:16:24.308274+00:00",
+   "sha256": "0f1fee8782c624fb804fab792ed7783b2b4ae48fd1a750d5e89d558bcb86bce5"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T05:57:56.076695+00:00"
+   "at": "2026-12-24T06:14:30.271662+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -89817,43 +89933,47 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T05:58:00.305561+00:00"
+   "at": "2026-12-24T06:14:34.375324+00:00"
   },
   "1369": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T05:58:04.365664+00:00"
+   "at": "2026-12-24T06:14:38.432862+00:00"
   },
   "2769": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T05:57:56.164669+00:00"
+   "at": "2026-12-24T06:14:30.303481+00:00"
   },
   "4014": {
    "error": "HTTPError: HTTP Error 404: Not Found",
-   "at": "2026-12-24T05:58:08.562823+00:00"
+   "at": "2026-12-24T06:14:42.505960+00:00"
   },
   "5514": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T05:58:12.631525+00:00"
+   "at": "2026-12-24T06:14:46.574552+00:00"
   },
   "6029": {
    "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 32-37: ordinal not in range(128)",
-   "at": "2026-12-24T05:58:16.662342+00:00"
+   "at": "2026-12-24T06:14:50.612541+00:00"
   },
   "6471": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T05:58:20.782730+00:00"
+   "at": "2026-12-24T06:14:54.667659+00:00"
   },
   "6610": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T05:58:24.851603+00:00"
+   "at": "2026-12-24T06:14:58.720052+00:00"
   },
   "7785": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T05:58:29.065699+00:00"
+   "at": "2026-12-24T06:15:02.778583+00:00"
   },
   "7797": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T05:58:29.095862+00:00"
+   "at": "2026-12-24T06:15:02.811491+00:00"
+  },
+  "7949": {
+   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "at": "2026-12-24T06:16:12.652834+00:00"
   }
  }
 }
