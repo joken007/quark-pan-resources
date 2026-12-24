@@ -90791,7 +90791,7 @@
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T07:41:51.050241+00:00"
+   "at": "2026-12-24T07:43:34.934038+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -90799,47 +90799,47 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T07:41:55.258194+00:00"
+   "at": "2026-12-24T07:43:39.044014+00:00"
   },
   "1369": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T07:42:09.361046+00:00"
+   "at": "2026-12-24T07:43:43.109717+00:00"
   },
   "2769": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T07:41:51.140348+00:00"
+   "at": "2026-12-24T07:43:34.956545+00:00"
   },
   "4014": {
    "error": "HTTPError: HTTP Error 404: Not Found",
-   "at": "2026-12-24T07:42:13.477275+00:00"
+   "at": "2026-12-24T07:43:47.178685+00:00"
   },
   "5514": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T07:42:17.564126+00:00"
+   "at": "2026-12-24T07:43:51.241111+00:00"
   },
   "6029": {
    "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 32-37: ordinal not in range(128)",
-   "at": "2026-12-24T07:42:21.602608+00:00"
+   "at": "2026-12-24T07:43:55.280424+00:00"
   },
   "6471": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T07:42:25.711189+00:00"
+   "at": "2026-12-24T07:43:59.343987+00:00"
   },
   "6610": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T07:42:33.203876+00:00"
+   "at": "2026-12-24T07:44:03.405666+00:00"
   },
   "7785": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T07:42:37.312214+00:00"
+   "at": "2026-12-24T07:44:07.481023+00:00"
   },
   "7797": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-24T07:42:37.339389+00:00"
+   "at": "2026-12-24T07:44:07.504973+00:00"
   },
   "7986": {
    "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 32-34: ordinal not in range(128)",
-   "at": "2026-12-24T07:42:09.361273+00:00"
+   "at": "2026-12-24T07:43:43.109978+00:00"
   }
  }
 }
