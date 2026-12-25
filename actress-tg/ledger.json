@@ -96400,12 +96400,76 @@
    "message_id": 8560,
    "sent_at": "2026-12-25T10:24:05.252107+00:00",
    "sha256": "5b3ca71734cc8a42079e2a8f5923e75542baca870e08070fb88f9dda65ce5377"
+  },
+  "20261225183101": {
+   "person": "朴恩斌",
+   "styleTags": [
+    "抹胸裙",
+    "天鹅绒",
+    "肩颈线",
+    "坐姿",
+    "杂志大片",
+    "轻水印酌情"
+   ],
+   "message_id": 8561,
+   "sent_at": "2026-12-25T10:41:04.195577+00:00",
+   "sha256": "41f8f7fd5876acc577d25bb72e2c1449e84483849cdce2002e9ccb57bb1780e2"
+  },
+  "20261225183102": {
+   "person": "金高银",
+   "styleTags": [
+    "薄纱",
+    "迷你裙",
+    "短发",
+    "自然笑",
+    "轻水印酌情"
+   ],
+   "message_id": 8562,
+   "sent_at": "2026-12-25T10:41:12.879840+00:00",
+   "sha256": "bfa583c7fa8a12a38669eeccb0b5c3123d02c5361ae6dd12ffeeed42e7350861"
+  },
+  "20261225183103": {
+   "person": "金高银",
+   "styleTags": [
+    "缎面",
+    "收腰",
+    "短发",
+    "长裙"
+   ],
+   "message_id": 8563,
+   "sent_at": "2026-12-25T10:41:12.879840+00:00",
+   "sha256": "f1f64405958b959f4d83043670ba40665cc85263c3bf15d65ab066891d358858"
+  },
+  "20261225183104": {
+   "person": "金高银",
+   "styleTags": [
+    "长发",
+    "坐姿",
+    "近景",
+    "留白"
+   ],
+   "message_id": 8564,
+   "sent_at": "2026-12-25T10:41:12.879840+00:00",
+   "sha256": "0ffcbaac8e8d5941f12f7257786bd756d50f216390bdfe8a4f7b65c46dd4ee3b"
+  },
+  "20261225183105": {
+   "person": "金高银",
+   "styleTags": [
+    "睡衣家居服",
+    "坐姿",
+    "卧室",
+    "暖光",
+    "剧照"
+   ],
+   "message_id": 8565,
+   "sent_at": "2026-12-25T10:41:12.879840+00:00",
+   "sha256": "f75cd289eaa6639309ac4e046257d22dc47758dd329b7c64a90f367219166dee"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-25T10:22:24.015168+00:00"
+   "at": "2026-12-25T10:40:18.143443+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -96413,51 +96477,51 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-25T10:22:28.191774+00:00"
+   "at": "2026-12-25T10:40:22.354344+00:00"
   },
   "1369": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-25T10:22:32.256807+00:00"
+   "at": "2026-12-25T10:40:26.429816+00:00"
   },
   "2769": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-25T10:22:24.062327+00:00"
+   "at": "2026-12-25T10:40:18.256474+00:00"
   },
   "4014": {
    "error": "HTTPError: HTTP Error 404: Not Found",
-   "at": "2026-12-25T10:22:36.344111+00:00"
+   "at": "2026-12-25T10:40:30.552106+00:00"
   },
   "5514": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-25T10:23:02.822709+00:00"
+   "at": "2026-12-25T10:40:34.692814+00:00"
   },
   "6029": {
    "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 32-37: ordinal not in range(128)",
-   "at": "2026-12-25T10:23:06.855463+00:00"
+   "at": "2026-12-25T10:40:38.746550+00:00"
   },
   "6471": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-25T10:23:10.931442+00:00"
+   "at": "2026-12-25T10:40:42.866919+00:00"
   },
   "6610": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-25T10:23:14.978865+00:00"
+   "at": "2026-12-25T10:40:46.978376+00:00"
   },
   "7785": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-25T10:23:19.055359+00:00"
+   "at": "2026-12-25T10:40:51.098344+00:00"
   },
   "7797": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-25T10:23:19.082563+00:00"
+   "at": "2026-12-25T10:40:51.132683+00:00"
   },
   "7986": {
    "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 32-34: ordinal not in range(128)",
-   "at": "2026-12-25T10:22:32.256956+00:00"
+   "at": "2026-12-25T10:40:26.430045+00:00"
   },
   "8061": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-25T10:23:34.082503+00:00"
+   "at": "2026-12-25T10:40:55.204713+00:00"
   }
  }
 }
