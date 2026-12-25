@@ -96784,12 +96784,75 @@
    "message_id": 8592,
    "sent_at": "2026-12-25T11:27:38.265585+00:00",
    "sha256": "e509673d8833e138b48c8b196342dbc384746d980ad98c5e15b9cba6f96864f9"
+  },
+  "20261225191603": {
+   "person": "任敏",
+   "styleTags": [
+    "抹胸裙",
+    "露肩",
+    "坐姿",
+    "杂志写真"
+   ],
+   "message_id": 8593,
+   "sent_at": "2026-12-25T11:46:08.386788+00:00",
+   "sha256": "c6eb00928281a2806330d4f58a957df8d9bb116b10d51b12b9e7a4f4c6eb0472"
+  },
+  "20261225191606": {
+   "person": "关晓彤",
+   "styleTags": [
+    "露肩",
+    "短发",
+    "蝴蝶结",
+    "近景"
+   ],
+   "message_id": 8594,
+   "sent_at": "2026-12-25T11:46:16.776887+00:00",
+   "sha256": "602429c481b071c2c43efb9c25aab4734e751a03ef8cb04d86c32159410c23eb"
+  },
+  "20261225193101": {
+   "person": "金高银",
+   "styleTags": [
+    "牛仔衬衫",
+    "短发",
+    "自然笑",
+    "近景",
+    "清透淡妆"
+   ],
+   "message_id": 8595,
+   "sent_at": "2026-12-25T11:46:24.552927+00:00",
+   "sha256": "0b7942bec63ee446ca698e47f06fabab14be2ff3bd1652e4ff08ff99052c87e0"
+  },
+  "20261225193103": {
+   "person": "金高银",
+   "styleTags": [
+    "白衬衣",
+    "长发",
+    "自然笑",
+    "近景",
+    "肩颈线"
+   ],
+   "message_id": 8596,
+   "sent_at": "2026-12-25T11:46:24.552927+00:00",
+   "sha256": "6df3fc8e30c1d610dc0f0345e47a56fa4f34f5827c4d0617d560a147f89d77e7"
+  },
+  "20261225193102": {
+   "person": "朴恩斌",
+   "styleTags": [
+    "针织",
+    "长发",
+    "近景",
+    "清透淡妆",
+    "肩颈线"
+   ],
+   "message_id": 8597,
+   "sent_at": "2026-12-25T11:46:35.199035+00:00",
+   "sha256": "e6b61970d2517b249e92b32f2435fd1de66e3e105d8c47d6081d51358b502851"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-25T11:26:28.889468+00:00"
+   "at": "2026-12-25T11:45:21.743465+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -96797,59 +96860,51 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-25T11:26:33.152972+00:00"
+   "at": "2026-12-25T11:45:26.001194+00:00"
   },
   "1369": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-25T11:26:37.249221+00:00"
+   "at": "2026-12-25T11:45:30.092638+00:00"
   },
   "2769": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-25T11:26:28.993755+00:00"
+   "at": "2026-12-25T11:45:21.845051+00:00"
   },
   "4014": {
    "error": "HTTPError: HTTP Error 404: Not Found",
-   "at": "2026-12-25T11:26:41.410279+00:00"
+   "at": "2026-12-25T11:45:34.300630+00:00"
   },
   "5514": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-25T11:26:45.552048+00:00"
+   "at": "2026-12-25T11:45:38.435723+00:00"
   },
   "6029": {
    "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 32-37: ordinal not in range(128)",
-   "at": "2026-12-25T11:26:49.606641+00:00"
+   "at": "2026-12-25T11:45:42.469538+00:00"
   },
   "6471": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-25T11:26:53.736638+00:00"
+   "at": "2026-12-25T11:45:46.619545+00:00"
   },
   "6610": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-25T11:26:57.835516+00:00"
+   "at": "2026-12-25T11:45:50.715477+00:00"
   },
   "7785": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-25T11:27:01.988638+00:00"
+   "at": "2026-12-25T11:45:54.851350+00:00"
   },
   "7797": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-25T11:27:02.036625+00:00"
+   "at": "2026-12-25T11:45:54.909167+00:00"
   },
   "7986": {
    "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 32-34: ordinal not in range(128)",
-   "at": "2026-12-25T11:26:37.249488+00:00"
+   "at": "2026-12-25T11:45:30.092867+00:00"
   },
   "8061": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-25T11:27:06.136134+00:00"
-  },
-  "20261225191603": {
-   "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
-   "at": "2026-12-25T11:27:24.055798+00:00"
-  },
-  "20261225191606": {
-   "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
-   "at": "2026-12-25T11:27:33.856092+00:00"
+   "at": "2026-12-25T11:45:58.992637+00:00"
   }
  }
 }
