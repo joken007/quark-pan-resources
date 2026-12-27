@@ -109832,12 +109832,129 @@
    "message_id": 9825,
    "sent_at": "2026-12-27T10:06:39.993752+00:00",
    "sha256": "f5031f6d3128d6a94cd67edfa608b536529cee039ac16934c4de0ea456913c05"
+  },
+  "26271656487": {
+   "person": "张婧仪",
+   "styleTags": [
+    "蓝色吊带裙",
+    "吊带"
+   ],
+   "message_id": 9826,
+   "sent_at": "2026-12-27T10:07:39.376295+00:00",
+   "sha256": "e6d4be86d5a5293f1d8d5bf7df34d723d042c75a33d5fa62db8c3d3b78035fdf"
+  },
+  "26271696289": {
+   "person": "王紫璇",
+   "styleTags": [
+    "卷发特写"
+   ],
+   "message_id": 9827,
+   "sent_at": "2026-12-27T10:08:10.106505+00:00",
+   "sha256": "82636f78cb7249b860e3abdc4ac7b9c0d56f52139a370589738d519fdde248e8"
+  },
+  "26271696307": {
+   "person": "王紫璇",
+   "styleTags": [
+    "花卉抹胸裙",
+    "抹胸"
+   ],
+   "message_id": 9828,
+   "sent_at": "2026-12-27T10:08:10.106505+00:00",
+   "sha256": "afe38cc2ea4bb0fb7d2d7fc8c5f8ee9595a6558e04453fdb4e0d94851e124c00"
+  },
+  "26271696332": {
+   "person": "王紫璇",
+   "styleTags": [
+    "黑色吊带裙",
+    "沙发"
+   ],
+   "message_id": 9829,
+   "sent_at": "2026-12-27T10:08:10.106505+00:00",
+   "sha256": "a960323be388f68b5bd026b31ce64cb05ebdb139149f6b4b6de4e5b5527f9f70"
+  },
+  "26271716029": {
+   "person": "姜贞羽",
+   "styleTags": [
+    "白色针织吊带",
+    "吊带"
+   ],
+   "message_id": 9830,
+   "sent_at": "2026-12-27T10:08:27.201056+00:00",
+   "sha256": "1e0116788a337f7abd854bb9f097422cc18ffc84395d8721daed385128bf17fb"
+  },
+  "26271716037": {
+   "person": "姜贞羽",
+   "styleTags": [
+    "粉色羽毛短裙"
+   ],
+   "message_id": 9831,
+   "sent_at": "2026-12-27T10:08:27.201056+00:00",
+   "sha256": "5da88961e8f0693a536b1b0633b7c711214283a98f4c6d16c8ba53502e648e94"
+  },
+  "26271716042": {
+   "person": "姜贞羽",
+   "styleTags": [
+    "蕾丝衬衫"
+   ],
+   "message_id": 9832,
+   "sent_at": "2026-12-27T10:08:27.201056+00:00",
+   "sha256": "5e9197e57ea59dada8939c2313683be3c2ecec789ab8ebe2599243866b5789fc"
+  },
+  "26271657045": {
+   "person": "刘浩存",
+   "styleTags": [
+    "缎面吊带裙",
+    "吊带"
+   ],
+   "message_id": 9833,
+   "sent_at": "2026-12-27T10:08:35.001967+00:00",
+   "sha256": "394b28ddbabac815d860fe6aab24220a838bf5dc422e929afb23a1a0191a3230"
+  },
+  "26271656049": {
+   "person": "王楚然",
+   "styleTags": [
+    "黑色西装"
+   ],
+   "message_id": 9834,
+   "sent_at": "2026-12-27T10:08:42.667584+00:00",
+   "sha256": "e07959a6487904d362b244dd01739a4ad5b673efb974821fdcd4fbb607a66b64"
+  },
+  "26271676736": {
+   "person": "孙千",
+   "styleTags": [
+    "露腰上衣",
+    "露腰"
+   ],
+   "message_id": 9835,
+   "sent_at": "2026-12-27T10:08:50.827603+00:00",
+   "sha256": "54986ec6f18c189507a4df63c73545dfc2d9473d97ffcdcd7466a31514aad562"
+  },
+  "26271726047": {
+   "person": "张小婉",
+   "styleTags": [
+    "白色背心",
+    "牛仔裤"
+   ],
+   "message_id": 9836,
+   "sent_at": "2026-12-27T10:08:57.205570+00:00",
+   "sha256": "513aeb9527bd2a88a917db840ed6b362835a7d383cf00333c93d87538dbf4075"
+  },
+  "26271746021": {
+   "person": "张可盈",
+   "styleTags": [
+    "白色抹胸裙",
+    "抹胸",
+    "海边"
+   ],
+   "message_id": 9837,
+   "sent_at": "2026-12-27T10:09:03.286761+00:00",
+   "sha256": "80d38413ca1e876428b290cf3e9f5fb8e0a12fc81d37af03c88ee6ff3432fc19"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-27T10:04:26.464253+00:00"
+   "at": "2026-12-27T10:07:00.950924+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -109845,59 +109962,59 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-27T10:04:30.688996+00:00"
+   "at": "2026-12-27T10:07:05.171991+00:00"
   },
   "1369": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-27T10:04:34.788085+00:00"
+   "at": "2026-12-27T10:07:09.265106+00:00"
   },
   "2769": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-27T10:04:26.546788+00:00"
+   "at": "2026-12-27T10:07:01.035548+00:00"
   },
   "4014": {
    "error": "HTTPError: HTTP Error 404: Not Found",
-   "at": "2026-12-27T10:04:38.979845+00:00"
+   "at": "2026-12-27T10:07:13.399006+00:00"
   },
   "5514": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-27T10:04:43.105988+00:00"
+   "at": "2026-12-27T10:07:17.533935+00:00"
   },
   "6029": {
    "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 32-37: ordinal not in range(128)",
-   "at": "2026-12-27T10:04:47.162398+00:00"
+   "at": "2026-12-27T10:07:21.589739+00:00"
   },
   "6471": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-27T10:04:51.253357+00:00"
+   "at": "2026-12-27T10:07:25.727974+00:00"
   },
   "6610": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-27T10:04:56.973970+00:00"
+   "at": "2026-12-27T10:07:30.876204+00:00"
   },
   "7785": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-27T10:05:01.136076+00:00"
+   "at": "2026-12-27T10:07:35.028544+00:00"
   },
   "7797": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-27T10:05:01.176149+00:00"
+   "at": "2026-12-27T10:07:35.066345+00:00"
   },
   "7986": {
    "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 32-34: ordinal not in range(128)",
-   "at": "2026-12-27T10:04:34.788312+00:00"
+   "at": "2026-12-27T10:07:09.265297+00:00"
   },
   "8061": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-27T10:05:05.311102+00:00"
+   "at": "2026-12-27T10:07:43.469200+00:00"
   },
   "20261225210108": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-27T10:05:09.697289+00:00"
+   "at": "2026-12-27T10:07:48.100012+00:00"
   },
   "26271406401": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-27T10:04:52.889164+00:00"
+   "at": "2026-12-27T10:07:26.783423+00:00"
   }
  }
 }
