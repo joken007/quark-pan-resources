@@ -135125,8 +135125,39 @@
    "image_url": "https://10251025.xyz/weibo/wx2.sinaimg.cn/mw2000/008EUzs1ly1ijnv5ohalbj329n30uu0y.jpg",
    "file": null,
    "sha256": "3427ae592b13c4445558a7c7fe6cb15b01291655570f5c3bcdb27439cae7aec8"
+  },
+  {
+   "photo_id": 20261228020101,
+   "person": "IU",
+   "styleTags": [
+    "白T恤",
+    "笑容",
+    "腿部曲线",
+    "大长腿"
+   ],
+   "note": "02:01韩国批 真爱九类笑容线条优先",
+   "width": 2000,
+   "height": 3000,
+   "image_url": "https://legacy.kpopping.com/2d/4/IU-for-New-Balance-Nature-State-documents-8.jpeg",
+   "file": null,
+   "sha256": "f411e17731410917f199b641038a8da189195e66c7f5d2fb27c54a986c8a710f"
+  },
+  {
+   "photo_id": 20261228020102,
+   "person": "IU",
+   "styleTags": [
+    "白T恤",
+    "短裙",
+    "颈部线条"
+   ],
+   "note": "02:01韩国批 真爱九类笑容线条优先",
+   "width": 1638,
+   "height": 2048,
+   "image_url": "http://file3.instiz.net/data/cached_img/upload/2024/05/27/22/116dc066a418cec4f083ebb1ab8a92f3.jpg",
+   "file": null,
+   "sha256": "c3bb208eed2c50f80b209a33577d3daa3b1cf4ee38857fccdb0b883ad9dc4c5a"
   }
  ],
- "total": 8790,
- "generatedAt": "2026-12-27T17:40:34.938836+00:00"
+ "total": 8792,
+ "generatedAt": "2026-12-27T18:16:18.301678+00:00"
 }
