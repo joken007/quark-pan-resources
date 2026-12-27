@@ -111511,12 +111511,82 @@
    "message_id": 9981,
    "sent_at": "2026-12-27T22:41:59.298166+00:00",
    "sha256": "2ad9caa34dbf1cac9983d3216858bdb760ea80c1f8ef128cbb9f2b26e9b3275b"
+  },
+  "20261228070101": {
+   "person": "IU",
+   "styleTags": [
+    "针织",
+    "短裙",
+    "长靴",
+    "笑容",
+    "腿部线条",
+    "大长腿"
+   ],
+   "message_id": 9982,
+   "sent_at": "2026-12-27T23:16:03.953060+00:00",
+   "sha256": "272c6a0296d131c620fa24969d9fc3e8d812127e92baa3f9ca5e77f5f681703a"
+  },
+  "20261228070102": {
+   "person": "IU",
+   "styleTags": [
+    "衬衫",
+    "笑容",
+    "颈部线条"
+   ],
+   "message_id": 9983,
+   "sent_at": "2026-12-27T23:16:03.953060+00:00",
+   "sha256": "6463c177709c5a23dea920bac035f4b6850ece5dc3d8e9582707e175d71ae972"
+  },
+  "20261228070103": {
+   "person": "IU",
+   "styleTags": [
+    "白T恤",
+    "宽松白T"
+   ],
+   "message_id": 9984,
+   "sent_at": "2026-12-27T23:16:03.953060+00:00",
+   "sha256": "c04dbdbd0a8b83a5c6cf4911c2e1d82659ae748020f10fb397fa2dc2c7ee454a"
+  },
+  "20261228070104": {
+   "person": "高允真",
+   "styleTags": [
+    "针织开衫",
+    "牛仔裤",
+    "颈部线条"
+   ],
+   "message_id": 9985,
+   "sent_at": "2026-12-27T23:16:53.834423+00:00",
+   "sha256": "abf626f9343e9112e0166fd5e96a616a12d1e0f0a5824a6004379f167715a691"
+  },
+  "20261228070105": {
+   "person": "高允真",
+   "styleTags": [
+    "卫衣",
+    "短裙",
+    "腿部线条",
+    "大长腿",
+    "颈部线条"
+   ],
+   "message_id": 9986,
+   "sent_at": "2026-12-27T23:16:53.834423+00:00",
+   "sha256": "cd1eab29d0fe0922af00faa20def32646a761efc99d811874ef9935cf26efce0"
+  },
+  "20261228070106": {
+   "person": "林允儿",
+   "styleTags": [
+    "衬衫",
+    "牛仔裤",
+    "颈部线条"
+   ],
+   "message_id": 9987,
+   "sent_at": "2026-12-27T23:17:00.873537+00:00",
+   "sha256": "840304abc0b46a1aa12fa3eda04831e81dbe5654a70122b5cdbb98ac90d91914"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-27T22:40:45.690562+00:00"
+   "at": "2026-12-27T23:15:57.484233+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -111524,59 +111594,59 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-27T22:40:49.939425+00:00"
+   "at": "2026-12-27T23:16:08.071778+00:00"
   },
   "1369": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-27T22:40:54.048574+00:00"
+   "at": "2026-12-27T23:16:12.163354+00:00"
   },
   "2769": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-27T22:40:45.794635+00:00"
+   "at": "2026-12-27T23:15:57.519304+00:00"
   },
   "4014": {
    "error": "HTTPError: HTTP Error 404: Not Found",
-   "at": "2026-12-27T22:40:58.214395+00:00"
+   "at": "2026-12-27T23:16:16.249108+00:00"
   },
   "5514": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-27T22:41:02.364594+00:00"
+   "at": "2026-12-27T23:16:20.330770+00:00"
   },
   "6029": {
    "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 32-37: ordinal not in range(128)",
-   "at": "2026-12-27T22:41:06.475461+00:00"
+   "at": "2026-12-27T23:16:24.378879+00:00"
   },
   "6471": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-27T22:41:10.639772+00:00"
+   "at": "2026-12-27T23:16:28.465366+00:00"
   },
   "6610": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-27T22:41:16.175891+00:00"
+   "at": "2026-12-27T23:16:33.778337+00:00"
   },
   "7785": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-27T22:41:20.347262+00:00"
+   "at": "2026-12-27T23:16:37.882392+00:00"
   },
   "7797": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-27T22:41:20.415610+00:00"
+   "at": "2026-12-27T23:16:37.916032+00:00"
   },
   "7986": {
    "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 32-34: ordinal not in range(128)",
-   "at": "2026-12-27T22:40:54.048755+00:00"
+   "at": "2026-12-27T23:16:12.163625+00:00"
   },
   "8061": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-27T22:41:24.526534+00:00"
+   "at": "2026-12-27T23:16:41.995372+00:00"
   },
   "20261225210108": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-27T22:41:29.000954+00:00"
+   "at": "2026-12-27T23:16:46.382460+00:00"
   },
   "26271406401": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-27T22:41:12.064571+00:00"
+   "at": "2026-12-27T23:16:29.691546+00:00"
   }
  }
 }
