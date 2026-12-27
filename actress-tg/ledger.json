@@ -111415,12 +111415,108 @@
    "message_id": 9972,
    "sent_at": "2026-12-27T22:17:07.821758+00:00",
    "sha256": "42a24c569be29cbad2f241dcc0b7c8859a61917d60f3d38aa12cc98d318db05e"
+  },
+  "20261228063101": {
+   "person": "李兰迪",
+   "styleTags": [
+    "白T恤",
+    "牛仔裤",
+    "笑容"
+   ],
+   "message_id": 9973,
+   "sent_at": "2026-12-27T22:41:37.844888+00:00",
+   "sha256": "f1752313a8ef4dae3074077c3a6129ce6bfc6beabc7f95772007db08fd544566"
+  },
+  "20261228063102": {
+   "person": "李兰迪",
+   "styleTags": [
+    "衬衫",
+    "眼镜",
+    "锁骨",
+    "颈部线条"
+   ],
+   "message_id": 9974,
+   "sent_at": "2026-12-27T22:41:37.844888+00:00",
+   "sha256": "151cecad0a62ed31e8412c20d0e75f1b325381ba87b27f2bfead89a024e4f49f"
+  },
+  "20261228063108": {
+   "person": "李兰迪",
+   "styleTags": [
+    "笑容"
+   ],
+   "message_id": 9975,
+   "sent_at": "2026-12-27T22:41:37.844888+00:00",
+   "sha256": "733830d3bf11e05270af7aac4acc88cf19fe782fceeb2995b0e10c1477024952"
+  },
+  "20261228063103": {
+   "person": "宋祖儿",
+   "styleTags": [
+    "白T恤",
+    "牛仔裤",
+    "腿部曲线"
+   ],
+   "message_id": 9976,
+   "sent_at": "2026-12-27T22:41:45.074993+00:00",
+   "sha256": "2e0d012986a59dac27a9b86692b5b9dbdd1c58ec27c1e80aa7fd97852af84727"
+  },
+  "20261228063106": {
+   "person": "宋祖儿",
+   "styleTags": [
+    "背心",
+    "锁骨",
+    "颈部线条"
+   ],
+   "message_id": 9977,
+   "sent_at": "2026-12-27T22:41:45.074993+00:00",
+   "sha256": "811febab86f0a2ed66d5241c5d8005f3403fc262c8fba6b0b2fd5e6f344800be"
+  },
+  "20261228063104": {
+   "person": "白鹿",
+   "styleTags": [
+    "白T恤",
+    "牛仔裤"
+   ],
+   "message_id": 9978,
+   "sent_at": "2026-12-27T22:41:52.150564+00:00",
+   "sha256": "c885d39cde8e9fc9d44d26f544f6452647d5fa7e162d598edcb477d5ba719caf"
+  },
+  "20261228063109": {
+   "person": "白鹿",
+   "styleTags": [
+    "颈部线条"
+   ],
+   "message_id": 9979,
+   "sent_at": "2026-12-27T22:41:52.150564+00:00",
+   "sha256": "39cd2bc3843bd6e4cf712f41642e916ebbea938416fd757caef7c2a4bc6ac1a5"
+  },
+  "20261228063105": {
+   "person": "梁洁",
+   "styleTags": [
+    "泳装",
+    "露腰",
+    "腿部曲线",
+    "大长腿",
+    "笑容"
+   ],
+   "message_id": 9980,
+   "sent_at": "2026-12-27T22:41:59.298166+00:00",
+   "sha256": "8bc8360ea7226873d1b27bab1a34d6cef4c08ba4e25d7dbdfdb8b776c138fc40"
+  },
+  "20261228063107": {
+   "person": "梁洁",
+   "styleTags": [
+    "笑容",
+    "锁骨"
+   ],
+   "message_id": 9981,
+   "sent_at": "2026-12-27T22:41:59.298166+00:00",
+   "sha256": "2ad9caa34dbf1cac9983d3216858bdb760ea80c1f8ef128cbb9f2b26e9b3275b"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-27T22:16:04.793121+00:00"
+   "at": "2026-12-27T22:40:45.690562+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -111428,59 +111524,59 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-27T22:16:12.989696+00:00"
+   "at": "2026-12-27T22:40:49.939425+00:00"
   },
   "1369": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-27T22:16:17.092048+00:00"
+   "at": "2026-12-27T22:40:54.048574+00:00"
   },
   "2769": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-27T22:16:04.846977+00:00"
+   "at": "2026-12-27T22:40:45.794635+00:00"
   },
   "4014": {
    "error": "HTTPError: HTTP Error 404: Not Found",
-   "at": "2026-12-27T22:16:21.223904+00:00"
+   "at": "2026-12-27T22:40:58.214395+00:00"
   },
   "5514": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-27T22:16:25.343480+00:00"
+   "at": "2026-12-27T22:41:02.364594+00:00"
   },
   "6029": {
    "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 32-37: ordinal not in range(128)",
-   "at": "2026-12-27T22:16:29.404669+00:00"
+   "at": "2026-12-27T22:41:06.475461+00:00"
   },
   "6471": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-27T22:16:33.510772+00:00"
+   "at": "2026-12-27T22:41:10.639772+00:00"
   },
   "6610": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-27T22:16:38.908060+00:00"
+   "at": "2026-12-27T22:41:16.175891+00:00"
   },
   "7785": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-27T22:16:43.038968+00:00"
+   "at": "2026-12-27T22:41:20.347262+00:00"
   },
   "7797": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-27T22:16:43.078966+00:00"
+   "at": "2026-12-27T22:41:20.415610+00:00"
   },
   "7986": {
    "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 32-34: ordinal not in range(128)",
-   "at": "2026-12-27T22:16:17.092320+00:00"
+   "at": "2026-12-27T22:40:54.048755+00:00"
   },
   "8061": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-27T22:16:47.178409+00:00"
+   "at": "2026-12-27T22:41:24.526534+00:00"
   },
   "20261225210108": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-27T22:16:51.554762+00:00"
+   "at": "2026-12-27T22:41:29.000954+00:00"
   },
   "26271406401": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-27T22:16:34.805728+00:00"
+   "at": "2026-12-27T22:41:12.064571+00:00"
   }
  }
 }
