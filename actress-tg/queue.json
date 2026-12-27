@@ -135247,8 +135247,83 @@
    "image_url": "https://10251025.xyz/weibo/wx2.sinaimg.cn/mw2000/006KKdwJgy1ik8n6t9gzoj30u01hctfg.jpg",
    "file": null,
    "sha256": "3d8f1335028f17fe7306d0bf9ec5db9a957c9cbfef219bea5a14cb49cbc46298"
+  },
+  {
+   "photo_id": 20261228030101,
+   "person": "IU",
+   "styleTags": [
+    "衬衫",
+    "牛仔裤",
+    "笑容"
+   ],
+   "note": "03:01韩国批 真爱九类笑容线条优先",
+   "width": 2580,
+   "height": 3600,
+   "image_url": "https://legacy.kpopping.com/92/4/IU-Documentary-Photobook-Scans-documents-16(4).jpeg",
+   "file": null,
+   "sha256": "5374a02e828a9a03dcc057b8c77f7ea3b64885c51d7fd3f0f74a674f116abc1b"
+  },
+  {
+   "photo_id": 20261228030102,
+   "person": "IU",
+   "styleTags": [
+    "白T恤",
+    "笑容"
+   ],
+   "note": "03:01韩国批 真爱九类笑容线条优先",
+   "width": 2316,
+   "height": 3088,
+   "image_url": "https://cdn.kpopping.com/kpics/2026/08/1786060568878-z8y3w7-13.jpg",
+   "file": null,
+   "sha256": "4248d47910f8204234111345dc55558a0524e36e03dfaf03f28cfcb98d4ed080"
+  },
+  {
+   "photo_id": 20261228030103,
+   "person": "IU",
+   "styleTags": [
+    "一字肩",
+    "锁骨",
+    "颈部线条",
+    "笑容"
+   ],
+   "note": "03:01韩国批 真爱九类笑容线条优先",
+   "width": 2316,
+   "height": 3088,
+   "image_url": "https://cdn.kpopping.com/kpics/2026/08/1786060568878-wgmorr-19.jpg",
+   "file": null,
+   "sha256": "0fdf2b090f40d4cc35b0d880847efeddb197d1d0f0da5ad6abbbe8284eb668e4"
+  },
+  {
+   "photo_id": 20261228030104,
+   "person": "韩素希",
+   "styleTags": [
+    "背心",
+    "牛仔裤",
+    "笑容"
+   ],
+   "note": "03:01韩国批 真爱九类笑容线条优先",
+   "width": 1366,
+   "height": 2048,
+   "image_url": "https://www.stars-hk.com/wp-content/uploads/2025/09/IMG-20250909-WA0062.jpg",
+   "file": null,
+   "sha256": "ada0718e0b5d58890e5b932fd52ecae8200acd34e6bc75f2e8070f01795b4cde"
+  },
+  {
+   "photo_id": 20261228030105,
+   "person": "林允儿",
+   "styleTags": [
+    "背心",
+    "锁骨",
+    "颈部线条"
+   ],
+   "note": "03:01韩国批 真爱九类笑容线条优先",
+   "width": 1366,
+   "height": 2048,
+   "image_url": "https://pbs.twimg.com/media/D7QqBxzUcAAZKeh.jpg?format=jpg&name=orig",
+   "file": null,
+   "sha256": "4e70d92f068a970e4cfaf6adcad9c83dc92ad2d610bdc8b9ced5036c1735b416"
   }
  ],
- "total": 8798,
- "generatedAt": "2026-12-27T18:42:05.702528+00:00"
+ "total": 8803,
+ "generatedAt": "2026-12-27T19:15:38.104759+00:00"
 }
