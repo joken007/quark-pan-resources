@@ -109287,12 +109287,23 @@
    "message_id": 9770,
    "sent_at": "2026-12-27T05:07:51.322454+00:00",
    "sha256": "c1b7b11997e9103800eef177f128d6a062d94e6d8df59d1293216ba402b226c9"
+  },
+  "26271303405": {
+   "person": "朴恩斌",
+   "styleTags": [
+    "无袖针织",
+    "露肩",
+    "肩颈线"
+   ],
+   "message_id": 9771,
+   "sent_at": "2026-12-27T05:17:55.237049+00:00",
+   "sha256": "ca93be2f7974c29bcdd0148d38ce8825145850c28666ce01f7f6c4ada12491e2"
   }
  },
  "failed": {
   "716": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-27T05:05:00.555431+00:00"
+   "at": "2026-12-27T05:17:09.014942+00:00"
   },
   "1080": {
    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
@@ -109300,59 +109311,59 @@
   },
   "1251": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-27T05:05:04.767007+00:00"
+   "at": "2026-12-27T05:17:13.217047+00:00"
   },
   "1369": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-27T05:05:08.865112+00:00"
+   "at": "2026-12-27T05:17:17.323484+00:00"
   },
   "2769": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-27T05:05:00.626531+00:00"
+   "at": "2026-12-27T05:17:09.085388+00:00"
   },
   "4014": {
    "error": "HTTPError: HTTP Error 404: Not Found",
-   "at": "2026-12-27T05:05:12.981265+00:00"
+   "at": "2026-12-27T05:17:21.442476+00:00"
   },
   "5514": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-27T05:05:17.084616+00:00"
+   "at": "2026-12-27T05:17:25.569999+00:00"
   },
   "6029": {
    "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 32-37: ordinal not in range(128)",
-   "at": "2026-12-27T05:05:21.152114+00:00"
+   "at": "2026-12-27T05:17:29.637878+00:00"
   },
   "6471": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-27T05:05:25.286793+00:00"
+   "at": "2026-12-27T05:17:33.743303+00:00"
   },
   "6610": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-27T05:05:29.369506+00:00"
+   "at": "2026-12-27T05:17:37.850174+00:00"
   },
   "7785": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-27T05:05:33.500727+00:00"
+   "at": "2026-12-27T05:17:41.980944+00:00"
   },
   "7797": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-27T05:05:33.517347+00:00"
+   "at": "2026-12-27T05:17:42.010662+00:00"
   },
   "7986": {
    "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 32-34: ordinal not in range(128)",
-   "at": "2026-12-27T05:05:08.865340+00:00"
+   "at": "2026-12-27T05:17:17.323717+00:00"
   },
   "8061": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-27T05:05:37.615199+00:00"
+   "at": "2026-12-27T05:17:46.110984+00:00"
   },
   "20261225210108": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-27T05:05:42.020320+00:00"
+   "at": "2026-12-27T05:17:53.150121+00:00"
   },
   "26271346057": {
    "error": "URLError: <urlopen error timed out>",
-   "at": "2026-12-27T05:15:56.125882+00:00"
+   "at": "2026-12-27T05:25:59.799258+00:00"
   }
  }
 }
