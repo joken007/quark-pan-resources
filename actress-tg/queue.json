@@ -138298,8 +138298,72 @@
    "image_url": "https://10251025.xyz/weibo/wx1.sinaimg.cn/mw2000/006fXddWly1ijpc0u0l3bj33xa5hs7wq.jpg",
    "file": null,
    "sha256": "b2993a71f534f7039c21d86a3367b34b4091d0a71f0e8c1353435a6c183895fb"
+  },
+  {
+   "photo_id": 20261228160101,
+   "person": "IU",
+   "styleTags": [
+    "衬衫",
+    "颈部线条",
+    "笑容"
+   ],
+   "note": "16:01韩国批 真爱九类笑容线条优先",
+   "width": 3600,
+   "height": 2250,
+   "image_url": "https://legacy.kpopping.com/08/2/230426-IU-documents-4(4).jpeg",
+   "file": null,
+   "sha256": "02832fb20f99fc7a9854c9b1b5f1057f1cdfcf3a41715742dab3f88d845dc05f"
+  },
+  {
+   "photo_id": 20261228160102,
+   "person": "韩素希",
+   "styleTags": [
+    "背心",
+    "白袜",
+    "锁骨",
+    "颈部线条",
+    "腿部曲线",
+    "大长腿"
+   ],
+   "note": "16:01韩国批 真爱九类笑容线条优先",
+   "width": 2000,
+   "height": 3000,
+   "image_url": "https://www.fila.co.kr/cdn/shop/files/fila-sohee-echappe-slide-3-20261012.png?v=1791795422&width=2000",
+   "file": null,
+   "sha256": "4b994348b74dae2415d1e0ad653c05918181cd0ede30432e73d2cc4e2df54e33"
+  },
+  {
+   "photo_id": 20261228160103,
+   "person": "IU",
+   "styleTags": [
+    "白T恤",
+    "牛仔裤",
+    "颈部线条"
+   ],
+   "note": "16:01韩国批 真爱九类笑容线条优先",
+   "width": 2047,
+   "height": 2048,
+   "image_url": "https://hit-channel.com/wp-content/uploads/2026/11/iu.jpg",
+   "file": null,
+   "sha256": "a2bdb949befd439ecc08e6037db704ab4eee1237febc29fad92d327138f484e0"
+  },
+  {
+   "photo_id": 20261228160104,
+   "person": "林允儿",
+   "styleTags": [
+    "白T恤",
+    "露腰",
+    "颈部线条",
+    "笑容"
+   ],
+   "note": "16:01韩国批 真爱九类笑容线条优先",
+   "width": 1538,
+   "height": 2048,
+   "image_url": "https://files.bepick.co/bbs/2026/05/edaefe60-eda9-4c4e-b6f5-b1cb70f055d6_003.jpg",
+   "file": null,
+   "sha256": "29f6901181e83184fb0c2adb9ecbc7a1a5ae3b899aa8410d41749c36af456ed0"
   }
  ],
- "total": 8999,
- "generatedAt": "2026-12-28T07:43:25.994369+00:00"
+ "total": 9003,
+ "generatedAt": "2026-12-28T08:32:10.372969+00:00"
 }
